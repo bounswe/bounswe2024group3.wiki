@@ -1,0 +1,4 @@
+- **Who:** Everyone
+- **Where:** Online via Google Meet
+- **Purpose:** Progress update and weekly sync
+- **When:** Will be decided with another poll.
