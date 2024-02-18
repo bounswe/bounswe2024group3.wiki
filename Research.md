@@ -25,3 +25,14 @@ Ordinals is a protocol built on Bitcoin that allows people to "inscribe" and tra
 You can check out the ord repo [here](https://github.com/ordinals/ord).
 
 - Esad Yusuf Atik
+
+## Leo
+### About
+You can read more about the link below
+[Leo](https://github.com/AleoHQ/leo) 
+<img align="right" src = "https://github.com/bounswe/bounswe2024group3/assets/108425372/71094328-79dd-4e53-93dd-4fdf104ff794" width="200" height="200">
+
+Leo is a cool programming language it simplifies the integration of privacy-focused applications by abstracting complex cryptographic operations. It creates zero-knowledge proofs by compiling into circuits, so making such proofs more accessible and practical for developers. They have cool stuffs for enhancing privacy through zero-knowledge proofs. It is mainly for zero-knowledge appliacations. It has a good documentation page. There are 4.7k stars and 44 contributers. I like this repo becuse it introduces innovations and its really simple.
+
+
+-Batuhan Solmaz
