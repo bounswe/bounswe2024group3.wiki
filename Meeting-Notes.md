@@ -1,1 +1,1 @@
-### Here we log our weekly meeting notes
+### Meeting Notes
