@@ -19,7 +19,7 @@ Refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/w
 - [Enes Sait Besler](http://example.com/enes-sait-besler)
 - [Onur Dilsiz](https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz)
 - [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F)
-- [Ahmet Burak Kınık](https://github.com/bounswe/bounswe2024group3/wiki/Ahmet-Burkay-K%C4%B1n%C4%B1k)
+- [Ahmet Burkay Kınık](https://github.com/bounswe/bounswe2024group3/wiki/Ahmet-Burkay-K%C4%B1n%C4%B1k)
 - [Yusuf Suat Polat](http://example.com/yusuf-suat-polat)
 - [Batuhan Solmaz](http://example.com/batuhan-solmaz)
 
