@@ -1,1 +1,1 @@
-## * 18.02.24
+* [Meeting 1 - 18.02.24](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
