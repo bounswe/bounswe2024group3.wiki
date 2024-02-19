@@ -9,7 +9,7 @@ Information about the project will be added soon.
 - [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like) 
 
 ## 📝 Meeting Notes
-- Meeting #1 - 18.02.2024
+- [Meeting #1 - 18.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
 
 ## 👥 Who We Are
 - [Abdurrahman Aslan](http://example.com/abdurrahman-aslan)
