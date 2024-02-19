@@ -1,0 +1,26 @@
+<html>
+<body>
+
+<h2><a href="https://github.com/bounswe/bounswe2024group3/wiki">Home</a></h2>
+
+<details><summary><h3>Research</h3></summary>
+ <ul>
+  <li>
+    <a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a>
+  </li>
+ </ul>
+</details>
+<details><summary><h3>Meeting Notes</h3></summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
+  </ul>
+</details>
+
+<details><summary><h3>Templates</h3></summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template">Personal Effort Template</a></li>
+  </ul>
+</details>
+
+</body>
+</html>
