@@ -1,4 +1,4 @@
-# Here we list some repositories that we like
+# Here we list our favourite repositories.
 
 
 
