@@ -1,1 +1,26 @@
-Welcome to the bounswe2024group3 wiki!
+# Welcome to the bounswe2024group3 wiki!
+
+## 📌 General Project Info
+Information about the project will be added soon.
+
+## 🗣️ Weekly Communication Plan
+
+## 📚 Documentation
+- [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like) 
+
+## 📝 Meeting Notes
+- Meeting #1 - 18.02.2024
+
+## 👥 Who We Are
+- [Abdurrahman Aslan](http://example.com/abdurrahman-aslan)
+- [Esad Yusuf Atik](http://example.com/esad-yusuf-atik)
+- [Ekrem Bal](http://example.com/ekrem-bal)
+- [Enes Sait Besler](http://example.com/enes-sait-besler)
+- [Onur Dilsiz](https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz)
+- [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F)
+- [Ahmet Burak Kınık](http://example.com/ahmet-burak-kinik)
+- [Yusuf Suat Polat](http://example.com/yusuf-suat-polat)
+- [Batuhan Solmaz](http://example.com/batuhan-solmaz)
+
+## 📄 Templates
+- [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
