@@ -42,3 +42,8 @@ Leo is a cool programming language it simplifies the integration of privacy-focu
 [scikit-learn](https://github.com/scikit-learn/scikit-learn) is probably the most used machine learning library for Python. The toolbox includes a wide range of techniques for classification, regression, and clustering, including k-means, DBSCAN, gradient boosting, support-vector machines, and random forests. It is designed to work seamlessly with NumPy and SciPy, two of Python's scientific and numerical modules. The repository has a beneficial readme file which contains anything you may look for such as installation guide and development guide. Since an international community contributes the repository, there are more than 1k open issues and more than 600 open issues which makes the repository difficult to manage. 
 
 - Onur Dilsiz
+
+## CCXT
+[CCXT](https://github.com/ccxt/ccxt) (CryptoCurrency eXchange Trading Library) is a library used to connect with cryptocurrency exchagnes. It provides an easy way of trading in the exchanges and getting market and user data. It unifies tens of exchanges' APIs, which enables the traders/developers and researchers to develop once and scale to many exchanges easily. It has a good [documentation page](https://docs.ccxt.com/), a comprehensive [wiki page](https://github.com/ccxt/ccxt/wiki), many [examples](https://github.com/ccxt/ccxt/tree/master/examples) and a very comprehensive README file. Also, it has more than 700 open issues and 30k stars. 
+
+- Ahmet Burkay Kınık
