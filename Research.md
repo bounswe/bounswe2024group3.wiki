@@ -35,7 +35,7 @@ You can read more about the link below
 Leo is a cool programming language it simplifies the integration of privacy-focused applications by abstracting complex cryptographic operations. It creates zero-knowledge proofs by compiling into circuits, so making such proofs more accessible and practical for developers. They have cool stuffs for enhancing privacy through zero-knowledge proofs. It is mainly for zero-knowledge appliacations. It has a good documentation page. There are 4.7k stars and 44 contributers. I like this repo becuse it introduces innovations and its really simple.
 
 
--Batuhan Solmaz
+- Batuhan Solmaz
 
 ## scikit-learn
 
@@ -47,3 +47,18 @@ Leo is a cool programming language it simplifies the integration of privacy-focu
 [CCXT](https://github.com/ccxt/ccxt) (CryptoCurrency eXchange Trading Library) is a library used to connect with cryptocurrency exchagnes. It provides an easy way of trading in the exchanges and getting market and user data. It unifies tens of exchanges' APIs, which enables the traders/developers and researchers to develop once and scale to many exchanges easily. It has a good [documentation page](https://docs.ccxt.com/), a comprehensive [wiki page](https://github.com/ccxt/ccxt/wiki), many [examples](https://github.com/ccxt/ccxt/tree/master/examples) and a very comprehensive README file. Also, it has more than 700 open issues and 30k stars. 
 
 - Ahmet Burkay Kınık
+
+## pandas
+### About
+<img align="right" src="https://pandas.pydata.org/static/img/pandas_white.svg" width="200" height="200">
+Pandas is a powerful Python library used for data manipulation and analysis, providing key structures like DataFrames and Series that make it easy to handle complex data sets. It's like a Swiss Army knife for data scientists, offering tools for cleaning, filtering, and transforming data, making it ideal for tasks ranging from simple data aggregation to complex time series analysis. Whether you're merging datasets, handling missing values, or crunching numbers for statistical analysis, Pandas offers a user-friendly interface that integrates seamlessly with other Python libraries, making it an essential tool for anyone looking to dive into data science or enhance their data manipulation capabilities. Its ability to work with different data formats (like CSV, Excel, and SQL databases) and its powerful data analysis functions streamline the process of turning raw data into insightful information, making data analysis tasks more efficient and accessible.
+
+### What I like about pandas
+* I love the name pandas.
+* It is really intuitive and easy to use pandas while manipulating and cleaning data.
+* Super easy to import and export data.
+* Works well with data visualisation libraries.
+
+You can check out the pandas repo [here](https://github.com/pandas-dev/pandas).
+
+- Abdullah Enes Güleş
