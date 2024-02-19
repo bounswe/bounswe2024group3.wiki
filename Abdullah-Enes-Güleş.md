@@ -1,0 +1,8 @@
+## Weekly Effort
+ * ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attend meeting | 1 hour |
+ | Study git | 3 hours  |
+ | Explore and document pandas  | 1 hour |
+ | Write weekly effort| 5 mins |
