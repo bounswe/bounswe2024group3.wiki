@@ -3,6 +3,6 @@
  | Task  | Duration |
  | ------------- | ------------- |
  | Attend meeting | 1 hour |
- | Study git | 3 hours  |
+ | Study git | 2 hours  |
  | Explore and document pandas  | 1 hour |
  | Write weekly effort| 5 mins |
