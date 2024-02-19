@@ -1,0 +1,1 @@
+* [Onur Dilsiz](https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz)
