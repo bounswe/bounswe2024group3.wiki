@@ -6,7 +6,7 @@ Information about the project will be added soon.
 ## 🗣️ Weekly Communication Plan
 Refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) page.
 
-## 📚 Documentation
+## 📚 Research
 - [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like) 
 
 ## 📝 Meeting Notes
