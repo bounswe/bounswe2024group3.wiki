@@ -1,0 +1,21 @@
+<img align="right" width="300" height="300" src="https://github.com/bounswe/bounswe2024group3/assets/65054425/34f03f97-2da0-489e-87d2-bf03d5020c1f">
+
+## About Me
+Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi University. Regarding my experience, I worked at Scoutium as an intern in the Data Department for 7 months. I also worked at our department as a student assistant of CMPE140 - CMPE 140 Introduction to Computing for Economics and Management - in the spring 2022 term. Besides computer science, I am interested in digital marketing and project management. I enjoy spending time at the gym.
+## Skills
+* Java
+* R
+* Python
+* SQL
+## Contact
+* Email - yusuf.polat1@std.bogazici.edu.tr
+* Github - [YSP](https://github.com/carmend)
+* LinkedIn - [My page](https://www.linkedin.com/in/yusufsuatp/)
+## Personal Effort
+## Weekly Effort
+ * ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending the Meeting| 1 hour |
+ | Studying git | 1 hour  |
+ | Contributing the Wiki Section (Meeting Notes, Personal Page, Sidebar...) | 2 hours  |
