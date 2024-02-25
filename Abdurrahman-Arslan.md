@@ -1,7 +1,7 @@
 Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi University. I'm ready to learn a lot and of course work a lot.
 
-##Contact
-*abdarslan.9.8@gmail.com
+Contact
+-abdarslan.9.8@gmail.com
 
 ## Weekly Effort
  * ### Week 1
