@@ -96,11 +96,11 @@ With a focus on cross-platform compatibility, PyOpenGL ensures that applications
 
 Echarts is a library that offers a variety of visualization tools from survey charts, pie charts, bar charts to animated racing lines. All the options are well designed and easy to use. Plus, these are all free. You can access the repo from [here](https://github.com/apache/echarts)
 
-### Why I like echarts
-*It has a proper readme page with a brief explanation and links to different parts of the repo.
-*Issues are actively used. It has lots of recently opened or closed issues and the ratio of opened over closed issues is very good.
-*Wiki page is well organized.
-*There are pathways on the wiki page to make pull requests or setup the dev environment.
-*Welcome page is also included.
+## Why I like echarts
+* It has a proper readme page with a brief explanation and links to different parts of the repo.
+* Issues are actively used. It has lots of recently opened or closed issues and the ratio of opened over closed issues is very good.
+* Wiki page is well organized.
+* There are pathways on the wiki page to make pull requests or setup the dev environment.
+* Welcome page is also included.
 
 - Abdurrahman Arslan
