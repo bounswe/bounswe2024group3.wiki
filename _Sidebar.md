@@ -20,6 +20,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan">Abdurrahman Arslan</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F">Abdullah Enes Güleş</a></li>
+     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz">Batuhan Solmaz</a></li>
 
   </ul>
 </details>
