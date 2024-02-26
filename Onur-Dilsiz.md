@@ -1,3 +1,18 @@
+
+## About Me
+Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici University, and I had an exchange semester as a Technical Computer Science student at University of Twente. Currently, I am working as a full-stack software engineer at Intertech. 
+
+## Skills
+* Java
+* Javascript
+* Python
+* SQL
+* Solidity
+
+## Contact
+* Email - onurdilsiz0@gmail.com
+* Github - [https://github.com/onurdilsiz](https://github.com/onurdilsiz)
+* LinkedIn - [Link to my profile](https://www.linkedin.com/in/onurdilsiz/)
 ## Weekly Effort
  * ### Week 1
  | Task  | Duration |
@@ -6,5 +21,17 @@
  | Study git | 3 hours  |
  | Explore and document fav repo  | 1 hour |
  | Create a personal page template| 10 mins |
+
+ * ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 20 mins|
+ | Creating the personal page | 30 mins|
+ | Reviewing past content of the course| 2 hour |
+
+
+
+
+
 
 
