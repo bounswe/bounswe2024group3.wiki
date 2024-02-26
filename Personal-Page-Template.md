@@ -1,9 +1,10 @@
 ## Weekly Effort
  * ### Week 1
- | Task  | Duration |
- | ------------- | ------------- |
- | Task1 | 30 mins|
- | Task2| 1 hours  |
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Task 1 | 30 min | 20 min |
+ | Task 2 | 10 h | 20 min |
+ | Task 3| 5 min | 5 min |
 
 
 
