@@ -13,18 +13,18 @@ Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering 
 * LinkedIn - [My page](https://www.linkedin.com/in/abdullah-enes-g%C3%BCle%C5%9F/)
 ## Personal Effort
  * ### Week 1
- | Task  | Duration |
- | ------------- | ------------- |
- | Attend meeting | 1 hour |
- | Study git | 2 hours  |
- | Explore and document pandas  | 1 hour |
- | Create home page for wiki  | 30 mins |
- | Write weekly effort| 5 mins |
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Attend meeting | 1 hour | 1 hour |
+ | Study git | NA | 2 hours |
+ | Explore and document pandas  | 30 mins | 1 hour |
+ | Create home page for wiki  | 15 mins | 30 mins |
+ | Write weekly effort| NA | 5 mins |
  * ### Week 2
- | Task  | Duration |
- | ------------- | ------------- |
- | Attend meeting | 20 mins |
- | Study git | 1 hour  |
- | Create meeting notes template | 30 mins |
- | Modify personal page | 20 mins |
- | Write weekly effort| 5 mins |
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Attend meeting | 1 hour | 20 mins |
+ | Study git | NA | 1 hour  |
+ | Create meeting notes template | 15 mins| 30 mins |
+ | Modify personal page | 15 mins | 20 mins |
+ | Write weekly effort | NA | 5 mins |
