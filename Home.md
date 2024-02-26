@@ -21,7 +21,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F)
 - [Ahmet Burkay Kınık](https://github.com/bounswe/bounswe2024group3/wiki/Ahmet-Burkay-K%C4%B1n%C4%B1k)
 - [Yusuf Suat Polat](https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat)
-- [Batuhan Solmaz](http://example.com/batuhan-solmaz)
+- [Batuhan Solmaz](- [Batuhan Solmaz](https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)
 
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
