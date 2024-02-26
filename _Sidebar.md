@@ -27,6 +27,8 @@
 <details><summary><h3>Templates</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template">Personal Effort Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
+
   </ul>
 </details>
 
