@@ -1,4 +1,4 @@
-- **Who:** Everyone.
-- **Where:** Online via Google Meet.
-- **Purpose:** Progress update and weekly sync.
-- **When:** Every Thursday between 8 and 9 PM.
+- **Who:** Everyone
+- **Where:** Online via Google Meet
+- **Purpose:** Progress update and weekly sync
+- **When:** Every Thursday between 8 and 9 PM
