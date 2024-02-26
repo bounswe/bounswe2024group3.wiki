@@ -19,6 +19,8 @@
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan">Abdurrahman Arslan</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F">Abdullah Enes Güleş</a></li>
+
   </ul>
 </details>
 <details><summary><h3>Templates</h3></summary>
