@@ -2,8 +2,8 @@
 
 ## 📝 Basic Information
 
-- **Date:** [Insert Date] 🗓️
-- **Location:** [Insert Location or Mention if Online with Platform Details] 📍
+- **🗓️ Date:** [Insert Date] 
+- **📍 Location:** [Insert Location or Mention if Online with Platform Details] 
 
 ## 🗣️ Topics Discussed
 
@@ -24,6 +24,6 @@
 - [List action items identified during the meeting, including who is responsible and any deadlines.]
 
 #### Example Action Item
-- **Task:** [Describe the task.] 📝
-- **Responsible Person:** [Name the person(s) responsible.] 👤
-- **Deadline:** [Insert deadline if applicable.] ⏳
+- **📝 Task:** [Describe the task.] 
+- **👤 Responsible Person:** [Name the person(s) responsible.] 
+- **⏳ Deadline:** [Insert deadline if applicable.] 
