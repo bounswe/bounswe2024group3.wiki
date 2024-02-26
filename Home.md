@@ -15,7 +15,7 @@ Communication will be conducted via online meetings. For more information, refer
 ## 👥 Who We Are
 - [Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)
 - [Esad Yusuf Atik](http://example.com/esad-yusuf-atik)
-- [Ekrem Bal](http://example.com/ekrem-bal)
+- [Ekrem Bal](https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-BAL)
 - [Enes Sait Besler](http://example.com/enes-sait-besler)
 - [Onur Dilsiz](https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz)
 - [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F)
