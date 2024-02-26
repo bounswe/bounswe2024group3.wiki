@@ -13,7 +13,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Meeting #1 - 18.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
 
 ## 👥 Who We Are
-- [Abdurrahman Aslan](http://example.com/abdurrahman-aslan)
+- [Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)
 - [Esad Yusuf Atik](http://example.com/esad-yusuf-atik)
 - [Ekrem Bal](http://example.com/ekrem-bal)
 - [Enes Sait Besler](http://example.com/enes-sait-besler)
