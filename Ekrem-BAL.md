@@ -1,5 +1,3 @@
-<img align="right" width="300" height="300" src="https://github.com/bounswe/bounswe2024group3/assets/65054425/34f03f97-2da0-489e-87d2-bf03d5020c1f">
-
 ## About Me
 Hi, i am Ekrem BAL, you can find more on ekrembal.com
 
