@@ -15,7 +15,11 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
   </ul>
 </details>
-
+<details><summary><h3>Personal Pages</h3></summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
+  </ul>
+</details>
 <details><summary><h3>Templates</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template">Personal Effort Template</a></li>
