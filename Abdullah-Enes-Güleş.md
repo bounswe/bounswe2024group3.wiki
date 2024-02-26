@@ -1,4 +1,4 @@
-<img align="right" width="300" height="300" src="https://github.com/bounswe/bounswe2024group3/assets/65054425/34f03f97-2da0-489e-87d2-bf03d5020c1f">
+<img align="right" width="300" height="300" src="https://media.licdn.com/dms/image/D4D03AQG8TLSZCJHSJQ/profile-displayphoto-shrink_800_800/0/1698230589693?e=1714608000&v=beta&t=9MYs8A8q0aQ5iPRq7U_5OZT_C2UtZ07mxbN50TbEM7g">
 
 ## About Me
 Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering student at Boğaziçi University. I am passionate about data science and game development within the field of computer science. I have interned as a Unity Developer at Mayadem and as a Data Scientist at Simpplr. Currently, I am working as a Software Engineer at Architecht. I enjoy playing basketball and listening to American hip hop and R&B. Additionally, I have a keen interest in gastronomy and cuisines from around the world.
