@@ -1,12 +1,31 @@
-Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi University. I'm ready to learn a lot and of course work a lot.
+<img align="center" width="210" height="195" src="https://github.com/bounswe/bounswe2024group3/assets/74787992/20503f2e-44f1-492c-b3c6-332ae1606b3b">
 
-Contact -> abdarslan.9.8@gmail.com
+## About Me
+Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi University. This is another step in this journey and I'm ready to learn a lot and of course work a lot and see where this team can get.
+
+## Skills
+* Java
+* C++
+* Python
+* SQL
+
+## Contact
+* Email - abdarslan.9.8@gmail.com
+* Github - https://github.com/abdarslan
+* LinkedIn - https://www.linkedin.com/in/abdurrahman-arslan-51a30021b/
 
 ## Weekly Effort
  * ### Week 1
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
- | Attend Meeting | 1 hour | 1 hour |
- | Find my repo and document  | 20 minutes | 1 hour |
- | Study git | 2 hours | 2.5 hours |
- | Write weekly effort | 5 minutes | 5 minutes |
+ | Attend Meeting | 1 h | 1 h |
+ | Find my repo and document  | 20 min | 1 h |
+ | Study git | 2 h | 2.5 h |
+ | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 2
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting | 30 min | 20 min |
+ | Create Personal Page | 10 h | 20 min |
+ | Write weekly effort | 5 min | 5 min |
