@@ -26,10 +26,4 @@
 #### Example Action Item
 - **Task:** [Describe the task.]
 - **Responsible Person:** [Name the person(s) responsible.]
-- **Deadline:** [Specify the deadline.]
-
-## Next Meeting
-
-- **Scheduled Date and Time:** [Insert when the next meeting is planned, if applicable.]
-- **Agenda Items:** [List preliminary agenda items for the next meeting.]
 
