@@ -26,5 +26,5 @@ Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering 
  | Attend meeting | 20 mins |
  | Study git | 1 hour  |
  | Create meeting notes template | 30 mins |
- | Modify personal page | 15 mins |
+ | Modify personal page | 20 mins |
  | Write weekly effort| 5 mins |
