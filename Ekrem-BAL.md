@@ -1,6 +1,8 @@
 ## About Me
 Hi, i am Ekrem BAL, 
-Computer Enginnering and Mathematics student at Bogazici University and co-founder at chainway
+
+Computer Enginnering and Mathematics student at Bogazici University and co-founder at [Chainway](https://chainway.xyz/)
+
 
 ## Skills
 
@@ -8,7 +10,7 @@ Computer Enginnering and Mathematics student at Bogazici University and co-found
 * circom
 
 ## Contact
-* Email - ekrem@chainway.xyz
+* Email - ekrem [at] chainway.xyz
 * Github - [ekrembal](https://github.com/ekrembal)
 * LinkedIn - [ekrembal](https://www.linkedin.com/in/ekrembal/)
 * Personal Page - [ekrembal.com](https://ekrembal.com/)
