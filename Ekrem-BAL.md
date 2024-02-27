@@ -10,7 +10,7 @@ Computer Enginnering and Mathematics student at Bogazici University and co-found
 * circom
 
 ## Contact
-* Email - ekrem [at] chainway.xyz
+* Email - ekrem.bal [at] std.bogazici.edu.tr
 * Github - [ekrembal](https://github.com/ekrembal)
 * LinkedIn - [ekrembal](https://www.linkedin.com/in/ekrembal/)
 * Personal Page - [ekrembal.com](https://ekrembal.com/)
