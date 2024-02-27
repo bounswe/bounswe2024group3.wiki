@@ -1,5 +1,6 @@
 ## About Me
-Hi, i am Ekrem BAL, you can find more on ekrembal.com
+Hi, i am Ekrem BAL, 
+Computer Enginnering and Mathematics student at Bogazici University and co-founder at chainway
 
 ## Skills
 
@@ -24,4 +25,5 @@ Hi, i am Ekrem BAL, you can find more on ekrembal.com
  | Task  | Duration |
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
+ | Update wiki| 1 hour |
 
