@@ -23,8 +23,7 @@
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz">Batuhan Solmaz</a></li>
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz">Onur Dilsiz</a></li>
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-Bal">Ekrem Bal</a></li>
-
-
+     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik">Esad Yusuf Atik</a></li>
   </ul>
 </details>
 <details><summary><h3>Templates</h3></summary>
