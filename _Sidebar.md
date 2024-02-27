@@ -13,7 +13,7 @@
 <details><summary><h3>Meeting Notes</h3></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/27.02.24-Meeting-Notes">Meeting 2 - 27.02.2024</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes">Meeting 2 - 26.02.2024</a></li>
   </ul>
 </details>
 <details><summary><h3>Personal Pages</h3></summary>
