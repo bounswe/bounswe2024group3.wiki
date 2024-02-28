@@ -5,9 +5,9 @@ Hi, I'm Ahmet Burkay Kınık. I am a senior Computer Engineering student at Boğ
 
 ## Skills
 * Python
-* Java
 * C/C++
 * CMake
+* Java
 
 ## Contact
 * Email - ahmet.kinik@std.bogazici.edu.tr
