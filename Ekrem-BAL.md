@@ -28,4 +28,9 @@ Computer Enginnering and Mathematics student at Bogazici University.
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
  | Update wiki| 1 hour |
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending the Meeting| 30 minutes |
+ | Collect emails and send calendar invite| 30 minutes |
 
