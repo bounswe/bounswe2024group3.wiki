@@ -28,3 +28,10 @@ Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering 
  | Create meeting notes template | 15 mins| 30 mins |
  | Modify personal page | 15 mins | 20 mins |
  | Write weekly effort | NA | 5 mins |
+ * ### Week 3
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Attend meeting | 1 hour | 50 mins |
+ | Write meeting notes | 30 mins | 30 mins |
+ | Research web application development | NA | 1 hour |
+ | Write weekly effort | NA | 5 mins |
