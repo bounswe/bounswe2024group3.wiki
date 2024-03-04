@@ -18,7 +18,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik)
 - [Ekrem Bal](https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-BAL)
-- [Enes Sait Besler](http://example.com/enes-sait-besler)
+- [Enes Sait Besler](https://github.com/bounswe/bounswe2024group3/wiki/Enes-Sait-Besler)
 - [Onur Dilsiz](https://github.com/bounswe/bounswe2024group3/wiki/Onur-Dilsiz)
 - [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-G%C3%BCle%C5%9F)
 - [Ahmet Burkay Kınık](https://github.com/bounswe/bounswe2024group3/wiki/Ahmet-Burkay-K%C4%B1n%C4%B1k)
