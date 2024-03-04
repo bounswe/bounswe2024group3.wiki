@@ -3,6 +3,7 @@
 ## 📝 Basic Information
 
 - **🗓️ Date:** [Insert Date] 
+- **⌚ Time:** [Insert Time] 
 - **📍 Location:** [Insert Location or Mention if Online with Platform Details] 
 
 ## 🗣️ Topics Discussed
