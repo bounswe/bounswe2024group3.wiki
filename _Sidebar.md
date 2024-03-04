@@ -28,7 +28,7 @@
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik">Esad Yusuf Atik</a></li>
   </ul>
 </details>
-<details><summary><h3>Templates</h3></summary>
+<details><summary><p><b>Templates</b></p></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template">Weekly Effort Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
