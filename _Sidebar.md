@@ -7,6 +7,10 @@
  <ul>
   <li>
     <a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a>
+    <a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a>
+  </li>
+  <li>
+    <a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a>
   </li>
  </ul>
 </details>
