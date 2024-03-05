@@ -3,14 +3,14 @@
 
 <h2><a href="https://github.com/bounswe/bounswe2024group3/wiki">Home</a></h2>
 
-<details><summary><h3>Research</h3></summary>
+<details><summary><b>Research<b></summary>
  <ul>
   <li>
     <a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a>
   </li>
  </ul>
 </details>
-<details><summary><h3>Meeting Notes</h3></summary>
+<details><summary><b>Meeting Notes<b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes">Meeting 2 - 26.02.2024</a></li>
@@ -18,7 +18,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/04.03.24-Meeting-Notes">Meeting 4 - 04.03.2024</a></li>
   </ul>
 </details>
-<details><summary><h3>Personal Pages</h3></summary>
+<details><summary><b>Personal Pages<b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan">Abdurrahman Arslan</a></li>
@@ -29,7 +29,7 @@
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik">Esad Yusuf Atik</a></li>
   </ul>
 </details>
-<details><summary><p><b>Templates</b></p></summary>
+<details><summary><b>Templates</b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template">Weekly Effort Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
