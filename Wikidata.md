@@ -1,11 +1,3 @@
-### Here we have our research based on the given keyboards in the domain of developing an semantic browse and search application: 
-Wikidata, Linked Data, SPARQL semantic queries, Wikidata API --- Learn and experiment. Put specific queries and responses in your Wiki under "research".
-
-Mobile application development
-
-Web application development
-
-Application Programming Interface (API) use and development
 # Wikidata
 In their own words, 
 
@@ -43,3 +35,53 @@ There are a number of ways to access Wikidata using built-in tools, external too
 ![image](https://github.com/bounswe/bounswe2024group3/assets/65054425/88166d1e-73fe-49a3-95c8-4646c7c40cbb)
 
 * One can (retrieve all data programmatically) [use different APIs and service](https://www.wikidata.org/wiki/Special:MyLanguage/Wikidata:Data_access).
+
+## Some example queries:
+
+### Capitals of European Countries
+
+`SELECT ?countryLabel ?capitalLabel WHERE {
+  ?country wdt:P31 wd:Q6256;  # Instance of country
+           wdt:P30 wd:Q46.  # Located in the continent of Europe
+ ?country wdt:P36 ?capital.  # Has capital
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} LIMIT 10`
+
+
+
+countryLabel | capitalLabel
+-- | --
+Kosovo | Prishtina
+Galicia | Santiago de Compostela
+Catalonia | Barcelona
+Kingdom of Iberia | Tbilisi
+Kingdom of Iberia | Armazi
+Kingdom of the Netherlands | Amsterdam
+Kingdom of Denmark | Copenhagen
+Norway | Oslo
+England | London
+Scotland | Edinburgh
+
+### Capitals of European Countries with Population
+`SELECT ?countryLabel ?capitalLabel ?population WHERE {
+  ?country wdt:P31 wd:Q6256;  # Instance of country
+           wdt:P36 ?capital.  # Has capital
+  ?capital wdt:P1082 ?population.  # Population
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+} ORDER BY DESC(?population)
+LIMIT 10
+`
+
+
+countryLabel | capitalLabel | population
+-- | -- | --
+People's Republic of China | Beijing | 21893095
+Bangladesh | Dhaka | 16800000
+Japan | Tokyo | 14264798
+Russia | Moscow | 12455682
+Democratic Republic of the Congo | Kinshasa | 11855000
+Indonesia | Jakarta | 10562088
+Peru | Lima | 9943800
+South Korea | Seoul | 9668465
+Egypt | Cairo | 9606916
+Mexico | Mexico City | 9209944
