@@ -7,7 +7,9 @@ Information about the project will be added soon.
 Communication will be conducted via online meetings. For more information, refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) page.
 
 ## 📚 Research
-- [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like) 
+- [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like)
+- [Wikidata](https://github.com/bounswe/bounswe2024group3/wiki/Wikidata)
+
 
 ## 📝 Meeting Notes
 - [Meeting #1 - 18.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
