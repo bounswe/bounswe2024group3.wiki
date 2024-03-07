@@ -28,3 +28,9 @@ Hi, I'm Esad. I develop blockchain stuff.
  | Task  | Duration |
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending the Meeting| 1 hour |
+ | Setting up Github Projects| 30 minutes |
+
