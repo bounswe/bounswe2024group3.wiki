@@ -1,6 +1,6 @@
 Source: [https://aws.amazon.com/mobile/mobile-application-development/](https://aws.amazon.com/mobile/mobile-application-development/)
 
-From the link above, there is 4 main mobile application development approaches:
+From the link above, there are 4 main mobile application development approaches:
 
 - Native Mobile Applications
 - Cross-Platform Native Mobile Applications
