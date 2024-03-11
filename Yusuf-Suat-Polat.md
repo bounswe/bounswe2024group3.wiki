@@ -25,4 +25,12 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Attending the class| 2 hour |
  | Creating the issue template | 1 hour |
  | Reviewing past content of the course| 2 hour |
+ * ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the class| 2 hour |
+ | Fixing the buggy sidebar | 30 minutes |
+ | Research about Wikidata & Documenting| 3 hour |
+ | Attending the Meeting| 30 minutes |
+
 
