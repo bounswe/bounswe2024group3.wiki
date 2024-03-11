@@ -29,6 +29,13 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  | Creating the personal page | 30 mins|
  | Reviewing past content of the course| 2 hour |
 
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+ | Learning about mobile application development| 30 mins|
+ | Updating the page about mobile application development| 30 mins|
+ | Reviewing past content of the course| 1 hour |
 
 
 
