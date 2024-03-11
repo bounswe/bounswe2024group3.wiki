@@ -32,5 +32,8 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Fixing the buggy sidebar | 30 minutes |
  | Research about Wikidata & Documenting| 3 hours |
  | Attending the Meeting| 30 minutes |
-
+ * ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Research about API Development & Documenting| 2 hours |
 
