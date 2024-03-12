@@ -36,4 +36,5 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Task  | Duration |
  | ------------- | ------------- |
  | Research about API Development & Documenting| 2 hours |
+ | Attending the class| 2 hours |
 
