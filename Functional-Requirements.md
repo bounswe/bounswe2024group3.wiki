@@ -28,3 +28,7 @@
 - - 4.1.1. Users shall be able to search for a book from a search bar. This search shall return a list of semantically similar book results.
 - 4.2 Results From Search
 - - 4.2.1. Users shall be able to see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.
+
+
+# Conclusion
+The User Requirements Specification outlines the functional requirements for the Domain-Specific Semantic Information Browser (SIB). These requirements serve as the basis for the design, development, and testing of the SIB system.
