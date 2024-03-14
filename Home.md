@@ -11,10 +11,13 @@ Communication will be conducted via online meetings. For more information, refer
 - [Wikidata](https://github.com/bounswe/bounswe2024group3/wiki/Wikidata)
 
 
+## 🛠️ Requirements
+- [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
+
+
 ## 📝 Meeting Notes
 - [Meeting #1 - 18.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
 - [Meeting #2 - 26.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes)
-
 
 ## 👥 Who We Are
 - [Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)
