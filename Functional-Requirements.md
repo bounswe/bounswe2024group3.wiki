@@ -27,6 +27,7 @@
 2.1 Profile Information
 <ul>
 <li>2.1.1 Users shall be able to view their profile information, namely, username and email.</li>
+<li>2.1.2 Users shall be able to customize their profiles with preferences such as favorite genres, authors, and book lists.</li>
 </ul>
 </li>
 <li>
@@ -73,6 +74,23 @@
 <li>3.4.4 Users shall be able to view posts written by another user from their profile page.</li>
 </ul>
 </li>
+<li>
+3.5 Rating
+<ul>
+<li>3.5.1 Users shall be able to rate books.</li>
+</ul>
+</li>
+</li>
+<li>
+3.6 Forum and Interaction
+<ul>
+<li>3.6.1 System should facilitate community discussions and forums around books, authors...</li>
+<li>3.6.1 System shall have a feature for users to create and share their reading lists, fostering a community of book recommendations and discussions.
+</li>
+
+</ul>
+</li>
+
 </ul>
 </details>
 
@@ -85,6 +103,10 @@
 4.1 Searching
 <ul>
 <li>4.1.1 Users shall be able to search for a book from a search bar. This search shall return a list of semantically similar book results.</li>
+<li>4.1.2 Search shall browse capabilities through categorizations like genres, authors, and new releases, facilitating easier discovery of books.
+</li>
+<li>4.1.3 System should feature advanced filtering options to refine search results, including by user ratings, languages, publication dates, and availability.
+</li>
 </ul>
 </li>
 <li>
