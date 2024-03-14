@@ -1,34 +1,97 @@
+<details>
+<summary>
 1. User Registration and Authentication
-- 1.1 User Registration
-- - 1.1.1. Users shall be able to register for an account by providing necessary information, namely, username, email, and password.
-- 1.2 User Authentication
-- - 1.2.1. Registered users shall be able to log in to the system using their username/email and password.
+</summary>
+<ul>
+<li>
+1.1 User Registration
+<ul>
+<li>1.1.1 Users shall be able to register for an account by providing necessary information, namely, username, email, and password.</li>
+</ul>
+</li>
+<li>
+1.2 User Authentication
+<ul>
+<li>1.2.1 Registered users shall be able to log in to the system using their username/email and password.</li>
+</ul>
+</li>
+</ul>
+</details>
+
+<details>
+<summary>
 2. User Profile Management
-- 2.1 Profile Information
-- - 2.1.1. Users shall be able to view their profile information, namely, username and email.
-- 2.2 Social Interactions
-- - 2.2.1. Users shall be able to view their followers/following lists.
-- - 2.2.2. Users shall be able to follow/unfollow other users to receive updates on their activities.
+</summary>
+<ul>
+<li>
+2.1 Profile Information
+<ul>
+<li>2.1.1 Users shall be able to view their profile information, namely, username and email.</li>
+</ul>
+</li>
+<li>
+2.2 Social Interactions
+<ul>
+<li>2.2.1 Users shall be able to view their followers/following lists.</li>
+<li>2.2.2 Users shall be able to follow/unfollow other users to receive updates on their activities.</li>
+</ul>
+</li>
+</ul>
+</details>
+
+<details>
+<summary>
 3. Content Interaction
-- 3.1 Posting
-- - 3.1.1. Users shall be able to create and publish short posts related to the specified book.
-- - 3.1.2. Users shall be able to write posts with text, images, and links.
-- 3.2 Bookmarking
-- - 3.2.1. Users shall be able to bookmark content for future reference.
-- 3.3 Liking
-- - 3.3.1. Users shall be able to like or dislike posts in order to voice their feelings.
-- - 3.3.2. Users shall be able to add any item to the favorite part of their profile.
-- 3.4 Viewing Activity
-- - 3.4.1. Users shall be able to view posts, bookmarks, and likes made by themselves and other users.
-- - 3.4.2. Users shall be able to view posts by the following users in the home page in the order of last posted first.
-- - 3.4.3. Users shall be able to view posts written for a book.
-- - 3.4.4. Users shall be able to view posts written by another user from their profile page.
+</summary>
+<ul>
+<li>
+3.1 Posting
+<ul>
+<li>3.1.1 Users shall be able to create and publish short posts related to the specified book.</li>
+<li>3.1.2 Users shall be able to write posts with text, images, and links.</li>
+</ul>
+</li>
+<li>
+3.2 Bookmarking
+<ul>
+<li>3.2.1 Users shall be able to bookmark content for future reference.</li>
+</ul>
+</li>
+<li>
+3.3 Liking
+<ul>
+<li>3.3.1 Users shall be able to like or dislike posts in order to voice their feelings.</li>
+<li>3.3.2 Users shall be able to add any item to the favorite part of their profile.</li>
+</ul>
+</li>
+<li>
+3.4 Viewing Activity
+<ul>
+<li>3.4.1 Users shall be able to view posts, bookmarks, and likes made by themselves and other users.</li>
+<li>3.4.2 Users shall be able to view posts by the following users in the home page in the order of last posted first.</li>
+<li>3.4.3 Users shall be able to view posts written for a book.</li>
+<li>3.4.4 Users shall be able to view posts written by another user from their profile page.</li>
+</ul>
+</li>
+</ul>
+</details>
+
+<details>
+<summary>
 4. Semantic Browsing
-- 4.1 Searching
-- - 4.1.1. Users shall be able to search for a book from a search bar. This search shall return a list of semantically similar book results.
-- 4.2 Results From Search
-- - 4.2.1. Users shall be able to see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.
-
-
-# Conclusion
-The User Requirements Specification outlines the functional requirements for the Domain-Specific Semantic Information Browser (SIB). These requirements serve as the basis for the design, development, and testing of the SIB system.
+</summary>
+<ul>
+<li>
+4.1 Searching
+<ul>
+<li>4.1.1 Users shall be able to search for a book from a search bar. This search shall return a list of semantically similar book results.</li>
+</ul>
+</li>
+<li>
+4.2 Results From Search
+<ul>
+<li>4.2.1 Users shall be able to see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.</li>
+</ul>
+</li>
+</ul>
+</details>
