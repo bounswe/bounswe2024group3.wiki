@@ -10,9 +10,15 @@
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development">API, Use and Development</a></li>
    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a>  </li>
  </ul>
-
-
 </details>
+
+
+<details><summary><b>Requirements<b></summary>
+  <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements">Functional Requirements</a></li>
+  </ul>
+</details>
+
 <details><summary><b>Meeting Notes<b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
@@ -22,6 +28,7 @@
    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/14.03.2024-Meeting-Notes">Meeting 5 - 14.03.2024</a></li>
   </ul>
 </details>
+
 <details><summary><b>Personal Pages<b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
@@ -33,13 +40,12 @@
      <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik">Esad Yusuf Atik</a></li>
   </ul>
 </details>
-<details><summary><b>Templates</b></summary>
+
+<details><summary><b>Templates<b></summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template">Weekly Effort Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template">Meeting Notes Template</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Personal-Information-Template">Personal Page Template</a></li>
-
-
   </ul>
 </details>
 
