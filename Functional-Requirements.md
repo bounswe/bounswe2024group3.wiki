@@ -6,7 +6,7 @@
 <li>
 1.1 User Registration
 <ul>
-<li>1.1.1 Users shall be able to register for an account by providing necessary information, namely, username, email, and password.</li>
+<li>1.1.1 Users shall be able to register for an account by providing necessary information, name, username, email, and password.</li>
 </ul>
 </li>
 <li>
@@ -26,7 +26,7 @@
 <li>
 2.1 Profile Information
 <ul>
-<li>2.1.1 Users shall be able to view their profile information, namely, username and email.</li>
+<li>2.1.1 Users shall be able to view their profile information, name, username and email.</li>
 <li>2.1.2 Users shall be able to customize their profiles with preferences such as favorite genres, authors, and book lists.</li>
 </ul>
 </li>
