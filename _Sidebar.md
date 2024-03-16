@@ -8,7 +8,9 @@
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development">API, Use and Development</a></li>
-   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a>  </li>
+  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a>  </li>
+  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development">Web Application Development</a>  </li>
+
  </ul>
 </details>
 
