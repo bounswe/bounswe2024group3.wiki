@@ -36,7 +36,8 @@ Hi, I'm Esad. I develop blockchain stuff.
  * ### Week 4
  | Task  | Duration |
  | ------------- | ------------- |
- | Organizing & Attending the Meeting| 1 hour |
+ | Organizing & Attending Meetings | 2 hour |
  | Writing non-functional requirements| 1 hour |
  | Researching and writing on DevOps  | 30 minutes |        
  | Reviewing and closing issues  | 30 minutes |
+ | Writing scenario  | 30 minutes |
