@@ -1,7 +1,7 @@
 # Welcome to the bounswe2024group3 wiki!
 
 ## 📌 General Project Info
-Our project Bibliosearch is dedicated to developing a platform that enables users to express their feelings and opinions on books, organize reading lists and explore posts about books by providing filters of authors, genres and etc.
+Our project Bibliosearch is dedicated to developing a platform that enables users to express their feelings and opinions on books, organize reading lists and explore posts about books by semantic search.
 ## 🗣️ Weekly Communication Plan
 Communication will be conducted via online meetings. For more information, refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) page.
 
