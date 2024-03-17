@@ -29,6 +29,10 @@
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Searching-Books">Searching Books</a></li>
   </ul>
+<ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books"> Favorite Books</a></li>
+  </ul>
+
 </details>
 
 <details><summary><b>Meeting Notes<b></summary>
