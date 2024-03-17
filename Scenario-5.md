@@ -2,11 +2,12 @@
 <img src="https://github.com/bounswe/bounswe2024group3/assets/101020733/21524c1c-6adf-4ce1-90db-8333352ffa78" width="300px" />
 
 ## Persona
-**Name:** Emily Johnson  
-**Age:** 32  
-**Occupation:** High school English teacher  
-**Interests:** Literature, historical fiction, teaching  
-**Story:** Emily is passionate about literature and enjoys exploring different genres, with a particular fondness for historical fiction. As a teacher, she also looks for books to recommend to her students. She wants to use an app to easily find highly rated books in her favorite genre.
+- Age: 32  
+- Job: High school English teacher  
+- Interests: Literature, historical fiction, teaching  
+
+## Story
+Emily is passionate about literature and enjoys exploring different genres, with a particular fondness for historical fiction. As a teacher, she also looks for books to recommend to her students. She wants to use an app to easily find highly rated books in her favorite genre.
 
 ## Goals
 - Emily wants to find a book in the historical fiction genre with a rating above 4.0.
@@ -39,3 +40,6 @@
 - 2.2.2: The app should enable Emily to follow and interact with other users.
 - 3.6.1: The app should facilitate community discussions and forums around books.
 - 3.4.2: The app should update Emily's homepage with the latest posts from followed users.
+
+### Author
+[Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-Güleş)
