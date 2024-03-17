@@ -33,7 +33,6 @@ Sam, always on the lookout for new books, finds the task of discovering engaging
 - The app must allow Alex to customize his profile according to his reading preferences.
 - Sam must be able to follow friends and view their favorite books and comments.
 - The system should enable Sam to contribute comments and add books to his "To Read" list based on friends' recommendations.
-- Community forums should be accessible for Sam to engage with broader discussions and find more book suggestions.
 
 ### Author
 [Batuhan Solmaz](https://github.com/batuhansolmaz)
