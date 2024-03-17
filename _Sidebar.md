@@ -27,10 +27,9 @@
 
 <details><summary><b>Scenarios<b></summary>
   <ul>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Searching-Books">Searching Books</a></li>
-  </ul>
-<ul>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books"> Favorite Books</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Searching-Books">Scenario 1 - Searching Books</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books">Scenario 4 - Favorite Books</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Filter-Genre-and-Rating">Scenario 5 - Filter Genre and Rating</a></li>
   </ul>
 
 </details>
