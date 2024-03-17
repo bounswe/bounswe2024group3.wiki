@@ -8,7 +8,7 @@
 
 ## Story
 Tuğçe has been waiting for the new book of A Song of Ice and Fire for a decade. George R.R. Martin constantly pushes deadlines and the fans are worried that he will die before ending the series. That's why some readers decided to take on the work and write fan fiction. Though the old George hates fan fiction, nobody cares about his feelings anymore.
-One day, while searching through the books of A Song of Ice and Fire, Tuğçe sees that a story of a new fan fiction coming up soon and people are getting excited in the comments, so she decides to bookmark this page to check later if the new fan fiction is published.
+One day, while searching through the books of A Song of Ice and Fire, Tuğçe sees that a story of a new fan fiction coming up soon and people are getting excited in the comments. So she decides to bookmark this page to check later if the new fan fiction is published.
 
 ## Goals
 
