@@ -38,4 +38,5 @@ Hi, I'm Esad. I develop blockchain stuff.
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
  | Writing non-functional requirements| 1 hour |
- | Researching and writing on DevOps  | 30 minutes        
+ | Researching and writing on DevOps  | 30 minutes |        
+ | Reviewing and closing issues  | 30 minutes |
