@@ -41,3 +41,13 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
  | Write meeting notes | 30 mins | 30 mins |
  | Research web application development | NA | 1 hour |
  | Write weekly effort | NA | 5 mins |
+ * ### Week 4
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Write weekly effort | NA | 5 mins |
+ * ### Week 5
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Document web application development | 30 mins | 1 hour |
+ | Review requirements and fix minor mistakes | 10 mins | 15 mins |
+ | Write weekly effort | NA | 5 mins |
