@@ -1,91 +1,91 @@
-Advanced Filtering: Using multiple criteria to refine search results.
+* Advanced Filtering: Using multiple criteria to refine search results.
 
-Authentication: Verification of user identity.
+* Authentication: Verification of user identity.
 
-Authentication Mechanisms: Processes to verify user identity.
+* Authentication Mechanisms: Processes to verify user identity.
 
-Author: Writer of a book.
+* Author: Writer of a book.
 
-Bookmarking: Saving content for later reference.
+* Bookmarking: Saving content for later reference.
 
-Book Lists: Collections of books.
+* Book Lists: Collections of books.
 
-Bugs: Errors or flaws in the system.
+* Bugs: Errors or flaws in the system.
 
-Community Discussions: Group conversations about common interests.
+* Community Discussions: Group conversations about common interests.
 
-Content: Information posted by users.
+* Content: Information posted by users.
 
-Failover: Switching to a backup system upon failure.
+* Failover: Switching to a backup system upon failure.
 
-Favorite Genres: Preferred literature categories.
+* Favorite Genres: Preferred literature categories.
 
-Future Reference: Content saved for later use.
+* Future Reference: Content saved for later use.
 
-Genre: Category of literature.
+* Genre: Category of literature.
 
-Images: Visual content.
+* Images: Visual content.
 
-ISBN-13: 13-digit International Standard Book Number.
+* ISBN-13: 13-digit International Standard Book Number.
 
-Languages: The linguistic system for content or search.
+* Languages: The linguistic system for content or search.
 
-Liking: Expressing approval of content.
+* Liking: Expressing approval of content.
 
-Links: Hyperlinks to other web pages.
+* Links: Hyperlinks to other web pages.
 
-Logging: Recording system activities.
+* Logging: Recording system activities.
 
-Main Subject: Primary focus or topic of a book.
+* Main Subject: Primary focus or topic of a book.
 
-Monitoring Capabilities: Tools or methods to track system performance.
+* Monitoring Capabilities: Tools or methods to track system performance.
 
-Performance: System's operational effectiveness.
+* Performance: System's operational effectiveness.
 
-Posting: Creating and publishing content.
+* Posting: Creating and publishing content.
 
-Profile Management: User's ability to view and edit personal information.
+* Profile Management: User's ability to view and edit personal information.
 
-Publication Year: Year a book was published.
+* Publication Year: Year a book was published.
 
-Queries: Requests for information from the database.
+* Queries: Requests for information from the database.
 
-Rating: Assigning value to content based on preference.
+* Rating: Assigning value to content based on preference.
 
-Reading Lists: Lists of books recommended or planned for reading.
+* Reading Lists: Lists of books recommended or planned for reading.
 
-Redundancy Mechanisms: Systems in place to provide backup functionalities.
+* Redundancy Mechanisms: Systems in place to provide backup functionalities.
 
-Reliability: Consistency of system performance.
+* Reliability: Consistency of system performance.
 
-Scheduled Maintenance: Planned system checks or updates.
+* Scheduled Maintenance: Planned system checks or updates.
 
-Scalability: Ability to handle growth.
+* Scalability: Ability to handle growth.
 
-Searching: Locating information using keywords.
+* Searching: Locating information using keywords.
 
-Security: Protection of system and data.
+* Security: Protection of system and data.
 
-Security Audits: Evaluations of system security.
+* Security Audits: Evaluations of system security.
 
-Semantic Browsing: Search based on content meaning and relations.
+* Semantic Browsing: Search based on content meaning and relations.
 
-Short Posts: Brief user-generated content.
+* Short Posts: Brief user-generated content.
 
-Social Interactions: Exchanges between users on the platform.
+* Social Interactions: Exchanges between users on the platform.
 
-Text: Written words.
+* Text: Written words.
 
-Updates: Notifications of new content.
+* Updates: Notifications of new content.
 
-Usability: Ease of system use.
+* Usability: Ease of system use.
 
-User Interface: Part of the system with which users interact.
+* User Interface: Part of the system with which users interact.
 
-User Ratings: Evaluations made by users.
+* User Ratings: Evaluations made by users.
 
-User Registration: Process for users to create an account.
+* User Registration: Process for users to create an account.
 
-Viewing Activity: Users viewing their own or others' content.
+* Viewing Activity: Users viewing their own or others' content.
 
-Wikidata API: Interface for accessing structured data from Wikidata.
+* Wikidata API: Interface for accessing structured data from Wikidata.
