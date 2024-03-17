@@ -9,7 +9,10 @@ Communication will be conducted via online meetings. For more information, refer
 ## 📚 Research
 - [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like)
 - [Wikidata](https://github.com/bounswe/bounswe2024group3/wiki/Wikidata)
-
+- [API](https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development)
+- [Mobile Application Development](https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development)
+- [Web Application Development](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development)
+- [DevOps](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)
 
 ## 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
