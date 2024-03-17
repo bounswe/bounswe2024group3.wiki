@@ -1,4 +1,5 @@
 # Tuğçe Allahverdi
+<img src="https://github.com/bounswe/bounswe2024group3/assets/19624533/093709af-21f3-4225-b75e-bf5124a326c1" width="300px"/>
 
 ## Persona
  * Age: 28
