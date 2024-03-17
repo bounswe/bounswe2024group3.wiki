@@ -22,3 +22,11 @@
  | Attending the class| 2 hour |
  | Reviewing content of the course| 1 hour |
 
+* ### Week 3
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Attend meeting | 1 hour | 50 mins |
+ | Research web application development | NA | 1 hour |
+ | Write weekly effort | NA | 5 mins |
+ 
+ 
