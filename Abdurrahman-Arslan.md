@@ -29,3 +29,17 @@ Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi Univer
  | Attend Meeting | 30 min | 20 min |
  | Create Personal Page | 10 h | 20 min |
  | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 3
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting | 60 min | 50 min |
+ | Research about DevOps | 40 min | 1 h |
+ | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 4
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting | 60 min | 60 min |
+ | Review the Requirements | 15 min | 10 min |
+ | Write weekly effort | 5 min | 5 min |
