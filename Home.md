@@ -13,8 +13,7 @@ Communication will be conducted via online meetings. For more information, refer
 
 ## 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
-
-
+- [Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)
 ## 📝 Meeting Notes
 - [Meeting #1 - 18.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes)
 - [Meeting #2 - 26.02.2024](https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes)
