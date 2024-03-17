@@ -28,5 +28,13 @@
  | Attend meeting | 1 hour | 50 mins |
  | Research web application development | NA | 1 hour |
  | Write weekly effort | NA | 5 mins |
+
+* ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending Meetings | 3 hour |
+ | Writing system requirements of functional requirements| 1 hour |       
+ | Reviewing and closing issues  | 30 minutes |
+ | Writing scenario  | 45 minutes |
  
  
