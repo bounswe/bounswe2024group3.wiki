@@ -18,7 +18,7 @@ Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi Univer
  * ### Week 1
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
- | Attend Meeting | 1 h | 1 h |
+ | Attend Meeting 1 | 1 h | 1 h |
  | Find my repo and document  | 20 min | 1 h |
  | Study git | 2 h | 2.5 h |
  | Write weekly effort | 5 min | 5 min |
@@ -26,20 +26,30 @@ Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi Univer
  * ### Week 2
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
- | Attend Meeting | 30 min | 20 min |
+ | Attend Meeting 2 | 30 min | 20 min |
  | Create Personal Page | 10 h | 20 min |
  | Write weekly effort | 5 min | 5 min |
 
  * ### Week 3
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
- | Attend Meeting | 60 min | 50 min |
+ | Attend Meeting 3 | 60 min | 50 min |
  | Research about DevOps | 40 min | 1 h |
  | Write weekly effort | 5 min | 5 min |
 
  * ### Week 4
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
- | Attend Meeting | 60 min | 60 min |
+ | Attend Meeting 4 | 60 min | 60 min |
  | Review the Requirements | 15 min | 10 min |
+ | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 5
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting 5 | 60 min | 60 min |
+ | Renew the home page | 5 min | 5 min |
+ | Review the Requirements | 15 min | 10 min |
+ | Attend Meeting 6 | 60 min | 60 min |
+ | Review Scenarios | 5 min | 5 min |
  | Write weekly effort | 5 min | 5 min |
