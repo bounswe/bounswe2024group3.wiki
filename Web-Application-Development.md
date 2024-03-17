@@ -71,6 +71,26 @@ Vue.js is a progressive JavaScript framework used for building user interfaces a
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Node.js_logo.svg/1200px-Node.js_logo.svg.png" align="right" width="100">
 Node.js is a JavaScript runtime built on Chrome's V8 JavaScript engine. It allows developers to use JavaScript on the server-side to build scalable network applications.
 
+## APIs and Microservices
+
+### API
+
+APIs (Application Programming Interfaces) play a crucial role in modern web development, allowing different software applications to communicate with each other. They enable the integration of third-party services and data, enriching the functionality of web applications.
+
+### Microservices
+Microservices: This architectural style structures an application as a collection of small, autonomous services modeled around a business domain. Microservices allow for more scalable and manageable web applications, making it easier to develop and deploy new features.
+
+## Latest Trends In Web Development
+
+Web development is evolving field with new technologies. We should be adapted to this and staying updated with the latest trends. 
+
+### Serverless Architecture
+
+Serverless computing allows developers to build and run applications without managing servers. This model can reduce operational complexities and costs while improving scalability.
+
+### GraphQL
+
+GraphQL is a query language for APIs that provides a more efficient, powerful, and flexible alternative to REST. It allows clients to request exactly the data they need, making it ideal for complex systems and mobile applications.
 
 ## Resources 📖
 
