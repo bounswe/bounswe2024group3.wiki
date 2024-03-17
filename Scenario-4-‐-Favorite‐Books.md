@@ -1,5 +1,6 @@
 # Discovering New Reads Through Friends' Favorites
 
+<img src="https://github.com/bounswe/bounswe2024group3/assets/108425372/066929d2-9b3a-48f1-aaef-9ebd425468c2" width="300px" />
 
 
 ## Persona
