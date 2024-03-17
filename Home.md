@@ -38,3 +38,5 @@ Communication will be conducted via online meetings. For more information, refer
 
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
+- [Weekly Effort Template](https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template)
+- [Meeting Notes Template](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template)
