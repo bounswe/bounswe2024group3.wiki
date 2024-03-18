@@ -1,6 +1,5 @@
 C-Contributor 🟩
 R-Reviewer 🟦
-M-Moderator 🟥
 A-Attendee 🟧
 L-Lead 🟨
 N-No Contribution ⬛
@@ -13,5 +12,6 @@ N-No Contribution ⬛
 | Add a Sidebar | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | ⬛ | 🟩 | ⬛ |
 | Add Favorite Repository | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
 | Study Git | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 | 🟩 |
+
 
 
