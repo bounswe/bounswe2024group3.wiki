@@ -1,5 +1,5 @@
 # Osayi
-<img src="https://github.com/bounswe/bounswe2024group3/assets/73773593/ace624bf-c2b9-4bf6-a192-f5aea81f8a9e" width="300px" />
+<img src="https://github.com/bounswe/bounswe2024group3/assets/73773593/cd3ccd98-7bda-4e2a-bea4-c7ef87514db5" width="300px" />
 
 ## Persona 1
 - Age: 28
