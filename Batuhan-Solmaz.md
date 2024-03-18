@@ -1,7 +1,7 @@
 
 
 ## About Me
-
+* I am a computer engineering student who loves programming. I also like doing sports.
 ## Skills
 *Everything
 ## Contact
