@@ -15,12 +15,14 @@ Communication will be conducted via online meetings. For more information, refer
 - [DevOps](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)
 - [git as a VMS](https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System)
 
+## 🚀 Project
 ### 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary)
-## 🛠️ Requirements
+### 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
 - [Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)
-
 ### ❓ [Elicitation Questions](https://github.com/bounswe/bounswe2024group3/wiki/Elicitation-Questions)
+### 🎨 [Mockups](https://github.com/bounswe/bounswe2024group3/wiki/Mockups)
+
 
 ## Scenarios📖
   
