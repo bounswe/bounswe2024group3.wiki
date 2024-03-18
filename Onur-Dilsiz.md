@@ -44,7 +44,7 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  | Learning about user requirements and preparing them|2 hours|
  | Preparing Elicitation Questions| 1 hour|
  | Updating the readme file| 10 mins |
-
+ | Reviewing issues| 20 mins |
 
 
 
