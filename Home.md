@@ -13,6 +13,8 @@ Communication will be conducted via online meetings. For more information, refer
 - [Mobile Application Development](https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development)
 - [Web Application Development](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development)
 - [DevOps](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)
+- [git as a VMS](https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System)
+
 
 ## 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
