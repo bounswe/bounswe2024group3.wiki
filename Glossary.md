@@ -24,23 +24,9 @@
 
 * Genre: Category of literature.
 
-* Images: Visual content.
-
 * ISBN-13: 13-digit International Standard Book Number.
 
-* Languages: The linguistic system for content or search.
-
-* Liking: Expressing approval of content.
-
-* Links: Hyperlinks to other web pages.
-
-* Logging: Recording system activities.
-
 * Main Subject: Primary focus or topic of a book.
-
-* Monitoring Capabilities: Tools or methods to track system performance.
-
-* Performance: System's operational effectiveness.
 
 * Posting: Creating and publishing content.
 
@@ -58,14 +44,6 @@
 
 * Reliability: Consistency of system performance.
 
-* Scheduled Maintenance: Planned system checks or updates.
-
-* Scalability: Ability to handle growth.
-
-* Searching: Locating information using keywords.
-
-* Security: Protection of system and data.
-
 * Security Audits: Evaluations of system security.
 
 * Semantic Browsing: Search based on content meaning and relations.
@@ -74,18 +52,4 @@
 
 * Social Interactions: Exchanges between users on the platform.
 
-* Text: Written words.
-
 * Updates: Notifications of new content.
-
-* Usability: Ease of system use.
-
-* User Interface: Part of the system with which users interact.
-
-* User Ratings: Evaluations made by users.
-
-* User Registration: Process for users to create an account.
-
-* Viewing Activity: Users viewing their own or others' content.
-
-* Wikidata API: Interface for accessing structured data from Wikidata.
