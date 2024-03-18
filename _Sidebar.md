@@ -5,13 +5,13 @@
 
 <details><summary><b>Research</b> 🔍</summary>
  <ul>
+  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System">git as a VMS</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development">API, Use and Development</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development">Web Application Development</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/DevOps">DevOps</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System">git as a VMS</a></li>
 
  </ul>
 </details>
@@ -23,7 +23,7 @@
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements">Functional Requirements</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements">Nonfunctional Requirements</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mockups">Mockups</a></li>
-
+  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix">Responsibility Matrix</a></li>
 
  </ul>
 </details>
