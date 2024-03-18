@@ -21,7 +21,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
 
 * ### Week 3
  | Task | Duration | 
- | ------------- | ------------- | ------------- |
+ | ------------- | ------------- |
  | Attend meeting | 50 mins |
  | Research web application development | 1 hour |
 
