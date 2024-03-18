@@ -2,6 +2,8 @@
 
 ## About Me
 Hi I am Enes Sait Besler. I am a computer engineering student who loves programming.
+<img src="https://github.com/bounswe/bounswe2024group3/assets/73773593/6f7a261b-f49c-44a1-8c14-f35d6bb4d80f" width="300px" />
+
 ## Skills
 
 ## Contact
