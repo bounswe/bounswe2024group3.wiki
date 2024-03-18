@@ -29,6 +29,7 @@
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Searching-Books">Scenario 1 - Searching Books</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2-%E2%80%90-Creating-a-bookmark">Scenario 2 - Create Bookmark</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments">Scenario 2 - Comments</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books">Scenario 4 - Favorite Books</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Reading-List">Scenario 5 - Reading List</a</li>
   </ul>
