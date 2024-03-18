@@ -1,8 +1,8 @@
 # Osayi
-
+![image](https://github.com/bounswe/bounswe2024group3/assets/73773593/ace624bf-c2b9-4bf6-a192-f5aea81f8a9e)
 
 ## Persona 1
-- Age: 38
+- Age: 28
 - Job: Software Developer
 - Interests: Coding, Cooking, Non-fiction, Self-improvement books
 
