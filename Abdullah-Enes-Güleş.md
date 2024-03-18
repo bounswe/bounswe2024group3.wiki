@@ -52,4 +52,6 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
  | Review requirements and fix minor mistakes | 10 mins | 15 mins |
  | Write scenario | 20 mins | 20 mins |
  | Fix sidebar and home page | 10 mins | 10 mins |
+ | Split functional requirements as user and system | 15 mins | 20 mins |
+ | Create mockups | 1 hour | 90 mins |
  | Write weekly effort | NA | 5 mins |
