@@ -9,6 +9,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
 ## Contact
 * Mail - enes.besler@std.bogazici.edu.tr
 * Github - [Enestst](https://github.com/Enestst)
+* [LinkedIn](https://www.linkedin.com/in/enessaitbesler/)
 ## Personal Effort
 ## Weekly Effort
  * ### Week 1
