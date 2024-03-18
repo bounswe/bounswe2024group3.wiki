@@ -1,5 +1,3 @@
-# Mockups
-
 ## Scenario 1
 ![image](https://github.com/bounswe/bounswe2024group3/assets/101020733/c933b530-78e2-4b68-b851-74427b3eea42)
 
