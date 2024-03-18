@@ -40,4 +40,4 @@
 
 **4. Semantic Browsing**
 - 4.1 The system shall implement a search functionality with browsing capabilities through categorizations like genres, authors, and new releases.
-- 4.2 The system shall feature advanced filtering options to refine search results, including by user ratings, languages, publication dates, and availability.
+- 4.2 The system shall feature advanced filtering options to refine search results, including by user ratings, languages, publication dates, genres, and authors.
