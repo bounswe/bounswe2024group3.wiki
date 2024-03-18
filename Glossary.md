@@ -1,22 +1,14 @@
 * Advanced Filtering: Using multiple criteria to refine search results.
 
-* Authentication: Verification of user identity.
-
-* Authentication Mechanisms: Processes to verify user identity.
-
 * Author: Writer of a book.
 
 * Bookmarking: Saving content for later reference.
 
 * Book Lists: Collections of books.
 
-* Bugs: Errors or flaws in the system.
-
 * Community Discussions: Group conversations about common interests.
 
 * Content: Information posted by users.
-
-* Failover: Switching to a backup system upon failure.
 
 * Favorite Genres: Preferred literature categories.
 
