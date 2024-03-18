@@ -11,6 +11,8 @@
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development">Web Application Development</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/DevOps">DevOps</a></li>
+  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System">git as a VMS</a></li>
+
  </ul>
 </details>
 
