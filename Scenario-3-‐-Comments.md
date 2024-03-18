@@ -31,8 +31,9 @@ Osayi is a software developer who is devoted to his work and loves to work. Osay
 - 3.5.2 The system should notify users when someone replies to their comments.
 
 # Tomtom
+https://github.com/bounswe/bounswe2024group3/assets/73773593/f1f504e2-33bc-4915-bb20-a65b015de406
 
-
+<img src="https://github.com/bounswe/bounswe2024group3/assets/73773593/f1f504e2-33bc-4915-bb20-a65b015de406" width="300px" />
 ## Persona 2
 - Age: 29
 - Job: Graphic Designer
