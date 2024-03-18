@@ -37,6 +37,13 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  | Updating the page about mobile application development| 30 mins|
  | Reviewing past content of the course| 1 hour |
 
+ * ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+ | Learning about user requirements and preparing them|2 hours|
+ | Preparing Elicitation Questions| 1 hour|
+ | Updating the readme file| 10 mins |
 
 
 
