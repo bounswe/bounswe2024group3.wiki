@@ -156,6 +156,18 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | Revised the home page to fix some missing links etc. |
 | Attended meetings and contributed to discussions |
 
+| Yusuf Suat Polat |
+|----------------|
+| I took and logged Meeting-1 Notes to Wiki. [Issue](https://github.com/bounswe/bounswe2024group3/issues/1), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes).|
+| Looked for a good repository and picked echarts as favorite. |
+| Created personal page and have written weekly efforts. Personal Page is [here](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)|
+| Learned about DevOps and then documented findings with [Esad Yusuf Atik.](https://github.com/eyusufatik) [Link](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)|
+| We created responsibility assignment matrix with eyusufatik, burkaykinik, ekrembal. |
+| Reviewed the requierements and check for missing or wrong parts with [Abdullah Enes Güleş.](https://github.com/Abdusshh) |
+| Came up with one of the scenario ideas and reviewed them. |
+| Revised the home page to fix some missing links etc. |
+| Attended meetings and contributed to discussions |
+
 # 4: Communication and Collaboration Tools Evaluation
 
 ## WhatsApp
