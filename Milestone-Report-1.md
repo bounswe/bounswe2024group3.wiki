@@ -145,6 +145,17 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | I separated functional requirements into user and system categories for better organization and understanding. The resulting page can be found in [this document](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements). |
 | I created mockups for the user interface to visualize and refine the design of our web application. The resulting mockups can be found in [this document](https://github.com/bounswe/bounswe2024group3/wiki/Mockups). |
 
+| Abdurrahman Arslan |
+|----------------|
+| Studied git as a version management system from various sources. |
+| Looked for a good repository and picked echarts as favorite. |
+| Created personal page and have written weekly efforts. Personal Page is [here](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)|
+| Learned about DevOps and then documented findings with [Esad Yusuf Atik.](https://github.com/eyusufatik) [Link](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)|
+| We created responsibility assignment matrix with eyusufatik, burkaykinik, ekrembal. |
+| Reviewed the requierements and check for missing or wrong parts with [Abdullah Enes Güleş.](https://github.com/Abdusshh) |
+| Came up with one of the scenario ideas and reviewed them. |
+| Revised the home page to fix some missing links etc. |
+| Attended meetings and contributed to discussions |
 
 # 4: Communication and Collaboration Tools Evaluation
 
