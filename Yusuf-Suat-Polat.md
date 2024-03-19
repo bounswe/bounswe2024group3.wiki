@@ -41,6 +41,8 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Organizing the requirement assignment| 30 min|
  | Writing & revising nonfunctional requirements| 90 min|
  * ### Week 5
+ | Task  | Duration |
+ | ------------- | ------------- |
  | Attending the class | 1 hour |
  | Contributing the report (1.d and 3)| 1.5 hour |
 
