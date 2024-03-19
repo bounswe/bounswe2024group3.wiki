@@ -15,7 +15,7 @@ We have created a few scenarios and mockups. We have written functional and non-
 | Issues                 | Closed 63 issues | [link](https://github.com/bounswe/bounswe2024group3/issues)                                        |
 | Wiki                   | In progress      | [link](https://github.com/bounswe/bounswe2024group3/wiki)                                                                           |
 | Communication plan     | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) |
-| Project plan           | Done             |                                                                                                    |
+| Project plan           | Done             | [link](https://github.com/orgs/bounswe/projects/28/views/6)                                                                                                 |
 | Functional Requirements| Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)                  |
 | Non-functional Requirements| Done        | [link](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)               |
 | Scenarios           | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki#scenarios)      |
