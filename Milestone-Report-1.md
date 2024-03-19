@@ -10,11 +10,11 @@ We have created a few scenarios and mockups. We have written functional and non-
 
 | Task                   | Status           | Link                                                                                               |
 |------------------------|------------------|----------------------------------------------------------------------------------------------------|
-| Milestone report       | Done             | [link](Done)                                                                                       |
-| Project repository     | In progress      | [https://github.com/bounswe/bounswe2024group3](https://github.com/bounswe/bounswe2024group3)       |
+| Milestone report       | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1)                                                                                 |
+| Project repository     | In progress      | [link](https://github.com/bounswe/bounswe2024group3)       |
 | Issues                 | Closed 63 issues | [link](https://github.com/bounswe/bounswe2024group3/issues)                                        |
-| Wiki                   | In progress      | link (https://github.com/bounswe/bounswe2024group3/wiki)                                                                           |
-| Communication plan     | Done             | [https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) |
+| Wiki                   | In progress      | [link](https://github.com/bounswe/bounswe2024group3/wiki)                                                                           |
+| Communication plan     | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) |
 | Project plan           | Done             |                                                                                                    |
 | Functional Requirements| Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)                  |
 | Non-functional Requirements| Done        | [link](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)               |
@@ -26,16 +26,16 @@ We have created a few scenarios and mockups. We have written functional and non-
 
 # 1.c 
 ## Meetings:
-To decide on the meeting time, we used when2meet, the link can be found here: https://www.when2meet.com/?23735398-NJZB7
+To decide on the meeting time, we used when2meet, the link can be found [here.](https://www.when2meet.com/?23735398-NJZB7)
 
 We extensively used Google Meet for our meetings, created a calendar invite for our weekly recurring meeting to easily manage our time and use automatically generated meeting links.
 ## Issue Management:
 Our first issues were closed by the creator. But later we concluded that assigning someone else to review by mentioning them in the issue comments made everything easier.
-We also made our own issue template that can be found here: https://github.com/bounswe/bounswe2024group3/blob/main/.github/ISSUE_TEMPLATE/issue_template.yaml
+We also made our own issue template that can be found [here.](https://github.com/bounswe/bounswe2024group3/blob/main/.github/ISSUE_TEMPLATE/issue_template.yaml)
 With this issue template, it was easier to use a unified structure to find relevant issues later easily.
 ## Domain:
 To decide we used starpoll, the issue we created to decide on our domain: https://github.com/bounswe/bounswe2024group3/issues/48 
-Where anyone can see the poll result here https://strawpoll.com/Q0ZpRABN9nM/results
+Where anyone can see the poll result [here](https://strawpoll.com/Q0ZpRABN9nM/results)
 ## Project Name:
 To decide on the project name we created an issue first: https://github.com/bounswe/bounswe2024group3/issues/49
 Then in our weekly meeting we resolved this issue by collectively selecting a name that satisfies everyone.
@@ -48,22 +48,6 @@ One of the main problems of our group was organizing the meetings. We met challe
  Another difficulty we met was the nonfamiliarity with the tools that we needed to use such as Github Roadmaps. Not knowing when, why or how to use such tools was challenging sometimes. We tried to overcome this issue by splitting the issues into learning and implementing parts.
 Another difficulty was mainly about the concepts that the course covers. Since the content of the class is quite different from the classes we are used to, there were moments when we didn't have a clear idea about what we should do. 
 Additionally we had problems stem from everyone being responsible more or less for everything. We believe it will change with the process since we will be specializing in the future.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 # 2
 | Ekrem BAL |
@@ -79,10 +63,6 @@ Additionally we had problems stem from everyone being responsible more or less f
 | Wrote about my work done. (*#TODO: Add link*) |
 | Created a responsibility matrix with Abdarslan, Burkaykinik, and Eyusufatik. (*#TODO: Add link*) |
 
-
-
-
-
 | Esad Yusuf Atik |
 |----------------|
 | Set up initial Readme |
@@ -94,8 +74,6 @@ Additionally we had problems stem from everyone being responsible more or less f
 | Did maintenance on old issues. (Adding them to GitHub projects and setting fields) |
 | Contributed to the creation of responsibility assignment matrix |
 
-
-
 | Ahmet Burkay Kınık |
 |----------------|
 | I created a scenario showcasing how a users will bookmark a page and see their bookmarks. The scenario can be scene in this [page](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2-%E2%80%90-Creating-a-bookmark) |
@@ -105,24 +83,16 @@ Additionally we had problems stem from everyone being responsible more or less f
 | I created the responsibility matrix along with (Esad)[https://github.com/eyusufatik] and (Ekrem)[[https://github.com/ekremba](https://github.com/ekrembal)]
 
 
-
-
-
-
-
-
 | Enes Sait Besler |
 |----------------|
 | Created a user scenario on comments section. [Link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments) |
-| Studied Back End Development and wrote findings with [Abdurrahman Enes Gules](https://github.com/Abdusshh). [Link](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development) |
+| Studied Back End Development and wrote findings with [Abdullah Enes Gules](https://github.com/Abdusshh). [Link](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development) |
 | Wrote non-functional requirements with [Yusuf Suat Polat](https://github.com/carmendetroit) and [Esad Yusuf Atik](https://github.com/esadyusufatik). |
 | I was with group while creating responsibility assignment matrix and reviewed it with [Batuhan Solmaz](https://github.com/batuhansolmaz).|
 | Wrote evolution of tools part of the milestone report documentation with [Batuhan Solmaz](https://github.com/batuhansolmaz). |
 | Created Personal Page |
 | Researched pyopengl repository. |
 | Attended all meetings and contributed to discussions, taking notes of Meeting 6. |
-
-
 
 
 | Batuhan Solmaz|
@@ -135,8 +105,6 @@ Additionally we had problems stem from everyone being responsible more or less f
 | Created Personal Page and wrote weakly efforts  [Batuhan Solmaz] (https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)  |
 | Researched Leo repository for favorite repositories. |
 | Attended all meetings and contributed to discussions. |
-
-
 
 
 |                                                               |                                                        |                                                                                                                                                                                                                          |
@@ -152,10 +120,6 @@ Additionally we had problems stem from everyone being responsible more or less f
 | Study git as version management system                        | https://github.com/bounswe/bounswe2024group3/issues/14 | I have watched the�video�that is advised in assignment file. I have also practiced with a very useful visualization tool on�this link.                                                                                   |
 | Update Research with a repository that you like               | https://github.com/bounswe/bounswe2024group3/issues/5  | I have added brief scikit-learn summary to the page for favorites repositories on the wiki.                                                                                                                              |
 | [Report]: List the status of the deliverables                 | https://github.com/bounswe/bounswe2024group3/issues/66 | I have prepared a table that show every deliverable we done and their links. Then , I put it into our report.                                                                                                            |
-
-
-
-
 
 
 
