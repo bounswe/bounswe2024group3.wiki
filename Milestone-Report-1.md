@@ -110,11 +110,11 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | Batuhan Solmaz|
 |----------------|
 | Created a user scenario for following section. [Page](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books) |
-| Studied web development and git as a version management system. [link] (https://github.com/bounswe/bounswe2024group3/issues/12)|
+| Studied web development and git as a version management system. [link](https://github.com/bounswe/bounswe2024group3/issues/12)|
 | researched and wrote system requirements. The results can be found in the System Requirements part of [this document](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements) |
 | I was with group while creating responsibility assignment matrix and reviewed it with [Enes Sait Besler](https://github.com/Enestst).|
 | Wrote evolution of tools part of the milestone report documentation with [Enes Sait Besler](https://github.com/Enestst). |
-| Created Personal Page and wrote weakly efforts  [Batuhan Solmaz] (https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)  |
+| Created Personal Page and wrote weakly efforts  [Batuhan Solmaz](https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)  |
 | Researched Leo repository for favorite repositories. [link](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like)|
 | Argued and picked a domain and a name for project with my teammates. [link](https://github.com/bounswe/bounswe2024group3/issues/48) |
 | Attended all meetings and contributed to discussions. |
