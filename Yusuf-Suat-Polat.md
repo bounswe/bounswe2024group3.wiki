@@ -37,4 +37,10 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | ------------- | ------------- |
  | Research about API Development & Documenting| 2 hours |
  | Attending the class| 2 hours |
+ | Attending the meeting| 1 hour |
+ | Organizing the requirement assignment| 30 min|
+ | Writing & revising nonfunctional requirements| 90 min|
+ * ### Week 5
+ | Attending the class | 1 hour |
+ | Contributing the report (1.d and 3)| 1.5 hour |
 
