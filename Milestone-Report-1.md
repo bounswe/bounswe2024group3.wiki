@@ -161,14 +161,22 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | Yusuf Suat Polat |
 |----------------|
 | I took and logged Meeting-1 Notes to Wiki. [Issue](https://github.com/bounswe/bounswe2024group3/issues/1), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes).|
-| Looked for a good repository and picked echarts as favorite. |
-| Created personal page and have written weekly efforts. Personal Page is [here](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)|
-| Learned about DevOps and then documented findings with [Esad Yusuf Atik.](https://github.com/eyusufatik) [Link](https://github.com/bounswe/bounswe2024group3/wiki/DevOps)|
-| We created responsibility assignment matrix with eyusufatik, burkaykinik, ekrembal. |
-| Reviewed the requierements and check for missing or wrong parts with [Abdullah Enes Güleş.](https://github.com/Abdusshh) |
-| Came up with one of the scenario ideas and reviewed them. |
-| Revised the home page to fix some missing links etc. |
-| Attended meetings and contributed to discussions |
+| I studied git as a Version Management System and documented what I have learned. [Issue](https://github.com/bounswe/bounswe2024group3/issues/15), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System).|
+| I added a repository I like. [Issue](https://github.com/bounswe/bounswe2024group3/issues/16), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Research#turkish-chatbot).|
+| I created an issue template that we will use when opening issues throughout the project.[Issue](https://github.com/bounswe/bounswe2024group3/issues/21), [Outcomes](https://github.com/bounswe/bounswe2024group3/tree/main/.github/ISSUE_TEMPLATE).|
+| I added the sidebar to our Wiki page.[Issue](https://github.com/bounswe/bounswe2024group3/issues/22), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki).|
+| I created the personal wiki page template.[Issue](https://github.com/bounswe/bounswe2024group3/issues/26), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Information-Template).|
+| I made a research about API development and documented it.[Issue](https://github.com/bounswe/bounswe2024group3/issues/37), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development).|
+| I fixed the bug that causes a problem in the appearance of the sidebar.[Issue](https://github.com/bounswe/bounswe2024group3/issues/38).|
+| I made a research about Wikidata and documented it.[Issue](https://github.com/bounswe/bounswe2024group3/issues/40), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Wikidata).|
+| I created the glossary for our requirements.[Issue](https://github.com/bounswe/bounswe2024group3/issues/43), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Glossary).|
+| I assigned the number of people for the tasks of determining requirements for each kind of requirement. I opened the issues 43, 44, 45, and 46 for this task.[Issue](https://github.com/bounswe/bounswe2024group3/issues/47).|
+| I was in the group that is responsible for determining the nonfunctional requirements.[Issue](https://github.com/bounswe/bounswe2024group3/issues/46), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements).|
+| I contributed the decision process for deciding the domain.[Issue](https://github.com/bounswe/bounswe2024group3/issues/48).|
+| I contributed the decision process for deciding the brand name.[Issue](https://github.com/bounswe/bounswe2024group3/issues/49).|
+| I revised the nonfunctional requirements according to functional requirements.[Issue](https://github.com/bounswe/bounswe2024group3/issues/51), [Outcomes](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements).|
+| I opened the issue for mockup scenario creation assignment. I was assigned as a reviewer.[Issue](https://github.com/bounswe/bounswe2024group3/issues/53).|
+| I reviewed the mockup scenarios.[Issue](https://github.com/bounswe/bounswe2024group3/issues/56).|
 
 # 4: Communication and Collaboration Tools Evaluation
 
