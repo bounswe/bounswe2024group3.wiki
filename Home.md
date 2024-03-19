@@ -16,6 +16,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [git as a VMS](https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System)
 
 ## 🚀 Project
+### 🎯 [Milestone Report 1 ](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1)
 ### 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary)
 ### 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
