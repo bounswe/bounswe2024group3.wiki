@@ -58,7 +58,7 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | Researched Mobile Application Development with Onur. The resulting research can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development). |
 | Wrote functional requirements with Burkay and Onur, resulting requirements can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements). |
 | Created a poll for domain selection; we selected Books. The poll results can be found [here](https://strawpoll.com/Q0ZpRABN9nM/results). |
-| Wrote our decisions and their results in our Milestone report. (*#TODO: Add link*) |
+| Wrote our decisions and their results in our Milestone report can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1#1c) |
 | Researched on repositories I've starred, decided on Torando Cash repository, and wrote about it. It can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Research#tornado-core). |
 | Created a personal page for myself. It can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-Bal). |
 | Studied git and using it from the UI in Visual Studio Code. |
