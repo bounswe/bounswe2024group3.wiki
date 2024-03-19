@@ -33,4 +33,11 @@ Computer Enginnering and Mathematics student at Bogazici University.
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 30 minutes |
  | Collect emails and send calendar invite| 30 minutes |
+ * ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+ | Wrote functional user requirements|2 hours|
+ | Wrote about our decisions| 1 hour|
+ | Reviewing issues| 20 mins |
 
