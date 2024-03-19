@@ -45,8 +45,11 @@ We decided to go with simple mobile app mockups to demonstrate the functionality
 
 # 1.d
 One of the main problems of our group was organizing the meetings. We met challenges while deciding a time for the meetings for the deliverables, so most of the time it was harder to get together than to take the necessary actions. To solve this problem, we started to plan the meetings in a way that the people who cannot attend will accept the responsibilities assigned by the attendees.
- Another difficulty we met was the nonfamiliarity with the tools that we needed to use such as Github Roadmaps. Not knowing when, why or how to use such tools was challenging sometimes. We tried to overcome this issue by splitting the issues into learning and implementing parts.
+ 
+Another difficulty we met was the nonfamiliarity with the tools that we needed to use such as Github Roadmaps. Not knowing when, why or how to use such tools was challenging sometimes. We tried to overcome this issue by splitting the issues into learning and implementing parts.
+
 Another difficulty was mainly about the concepts that the course covers. Since the content of the class is quite different from the classes we are used to, there were moments when we didn't have a clear idea about what we should do. 
+
 Additionally we had problems stem from everyone being responsible more or less for everything. We believe it will change with the process since we will be specializing in the future.
 # 2
 Our project plan is on Github Projects at [this link](https://github.com/orgs/bounswe/projects/28/views/6).
