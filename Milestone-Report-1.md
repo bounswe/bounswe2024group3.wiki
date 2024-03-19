@@ -86,14 +86,21 @@ Additionally we had problems stem from everyone being responsible more or less f
 
 | Enes Sait Besler |
 |----------------|
-| Created a user scenario on comments section. [Link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments) |
-| Studied Back End Development and wrote findings with [Abdullah Enes Gules](https://github.com/Abdusshh). [Link](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development) |
-| Wrote non-functional requirements with [Yusuf Suat Polat](https://github.com/carmendetroit) and [Esad Yusuf Atik](https://github.com/esadyusufatik). |
-| I was with group while creating responsibility assignment matrix and reviewed it with [Batuhan Solmaz](https://github.com/batuhansolmaz).|
+
+| I wrote a scenario about two users exchanging information in comments section. Here's the [Link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments). |
+| Studied Back End Development and wrote findings with [Abdurrahman Enes Gules](https://github.com/Abdusshh). The page can be found [Here](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development). |
+| Argued and Wrote non-functional requirements with [Yusuf Suat Polat](https://github.com/carmendetroit) and [Esad Yusuf Atik](https://github.com/Enestst). [Link](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements). |
+| I was with group while creating responsibility assignment matrix and reviewed it with [Batuhan Solmaz](https://github.com/batuhansolmaz). You can see the [page](https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix).|
 | Wrote evolution of tools part of the milestone report documentation with [Batuhan Solmaz](https://github.com/batuhansolmaz). |
-| Created Personal Page |
-| Researched pyopengl repository. |
-| Attended all meetings and contributed to discussions, taking notes of Meeting 6. |
+| Created Personal Wiki Page. You can see my [work](https://github.com/bounswe/bounswe2024group3/wiki/Enes-Sait-Besler). |
+| I did research about pyopengl and wrote about the parts that were informative and interesting to me. Here's my [work](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like). |
+| Argued and picked a domain and a name for project with my teammates. |
+| Argued scenarious with group and reviewed scenario of [Esad Yusuf Atik](https://github.com/Enestst). |
+| Studied git as version management system. [Link](https://github.com/bounswe/bounswe2024group3/issues/24). |
+| Attended all meetings and contributed to discussions, taking notes of Meeting 6. You can see the [report](https://github.com/bounswe/bounswe2024group3/wiki/17.03.24-Meeting-Notes).|
+
+
+
 
 
 | Batuhan Solmaz|
