@@ -1,3 +1,4 @@
+# Milestone Report 1
 # 1.a
 ## Summary:
 The main focus of our project is to enable semantic search for books. It also has other features for users, such as following other users, posting short content for specific book pages, liking/disliking posts, and bookmarking book pages. These social features will facilitate community discussions about books and also enable users to meet each other. Each book page will contain information about the book that was searched, such as its title, cover, number of pages, and author. The users will need to register to the platform and will be able to log in using their email/username and password. 
