@@ -32,6 +32,13 @@
 * ### Week 4
  | Task  | Duration |
  | ------------- | ------------- |
+ | Organizing & Attending Meetings | 2 hour |
+ | Writing System requirements| 1 hour |
+
+* ### Week 5
+ | Task  | Duration |
+ | ------------- | ------------- |
+ |Reviewing responsiiblitiy matrix and contributed to the milestone report | 4 hour |
  | Organizing & Attending Meetings | 3 hour |
  | Writing system requirements of functional requirements| 1 hour |       
  | Reviewing and closing issues  | 30 minutes |
