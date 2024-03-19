@@ -62,8 +62,8 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | Researched on repositories I've starred, decided on Torando Cash repository, and wrote about it. It can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Research#tornado-core). |
 | Created a personal page for myself. It can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-Bal). |
 | Studied git and using it from the UI in Visual Studio Code. |
-| Wrote about my work done. (*#TODO: Add link*) |
-| Created a responsibility matrix with Abdarslan, Burkaykinik, and Eyusufatik. (*#TODO: Add link*) |
+| Wrote about my work done. Can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1#3) |
+| Created a responsibility matrix with Abdarslan, Burkaykinik, and Eyusufatik, can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix) |
 
 | Esad Yusuf Atik |
 |----------------|
