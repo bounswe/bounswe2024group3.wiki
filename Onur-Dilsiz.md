@@ -46,6 +46,14 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  | Updating the readme file| 10 mins |
  | Reviewing issues| 20 mins |
 
+ * ### Week 5
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Listing the status of the deliverables| 30 mins |
+ | Reviewing the issues|10 mins|
+ | Updating wiki landing page| 10 mins |
+ | Writing work done by me part| 40 mins |
+
 
 
 
