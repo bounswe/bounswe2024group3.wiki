@@ -80,10 +80,11 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 |----------------|
 | I created a scenario showcasing how a users will bookmark a page and see their bookmarks. The scenario can be scene in this [page](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2-%E2%80%90-Creating-a-bookmark) |
 | I wrote User Requirements part along with [Ekrem](https://github.com/ekrembal) and [Onur](https://github.com/onurdilsiz). The results can be found in the User Requirements part of [this document](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements) |
-| I reviewed [Yusuf](https://github.com/carmendetroit)’s documentation of his API research. This document can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development)'s. |
-| I researched (CCXT)[https://github.com/ccxt/ccxt] repository and wrote my findings to [here](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like). |
+| I reviewed [Yusuf](https://github.com/carmendetroit)’s documentation of his API research. This document can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development). |
+| I researched [CCXT](https://github.com/ccxt/ccxt) repository and wrote my findings to [here](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like). |
 | I created the responsibility matrix along with [Esad](https://github.com/eyusufatik) and [Ekrem](https://github.com/ekrembal) |
 | I studied git as a version management system. [Link to issue](https://github.com/bounswe/bounswe2024group3/issues/8) |
+| I attended all the meetings and wrote the meeting notes for the meeting on 26.02.24. Notes can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes) |
 
 
 | Enes Sait Besler |
