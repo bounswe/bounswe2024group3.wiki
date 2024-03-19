@@ -111,7 +111,7 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | I was with group while creating responsibility assignment matrix and reviewed it with [Enes Sait Besler](https://github.com/Enestst).|
 | Wrote evolution of tools part of the milestone report documentation with [Enes Sait Besler](https://github.com/Enestst). |
 | Created Personal Page and wrote weakly efforts  [Batuhan Solmaz] (https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)  |
-| Researched Leo repository for favorite repositories. |
+| Researched Leo repository for favorite repositories. [link](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like)|
 | Attended all meetings and contributed to discussions. |
 
 
