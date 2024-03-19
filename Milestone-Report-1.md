@@ -87,7 +87,6 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 
 | Enes Sait Besler |
 |----------------|
-
 | I wrote a scenario about two users exchanging information in comments section. Here's the [Link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments). |
 | Studied Back End Development and wrote findings with [Abdurrahman Enes Gules](https://github.com/Abdusshh). The page can be found [Here](https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development). |
 | Argued and Wrote non-functional requirements with [Yusuf Suat Polat](https://github.com/carmendetroit) and [Esad Yusuf Atik](https://github.com/Enestst). [Link](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements). |
