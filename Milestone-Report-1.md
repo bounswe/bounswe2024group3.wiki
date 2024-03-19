@@ -18,7 +18,7 @@ We have created a few scenarios and mockups. We have written functional and non-
 | Project plan           | Done             |                                                                                                    |
 | Functional Requirements| Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)                  |
 | Non-functional Requirements| Done        | [link](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)               |
-| Scenario 1             | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki#scenarios)      |
+| Scenarios           | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki#scenarios)      |
 | Research               | In progress      | [link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Reading-List)        |
 | Meeting notes          | Done for all 6 meetings| [link](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Reading-List)      |
 
