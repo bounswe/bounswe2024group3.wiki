@@ -85,7 +85,6 @@ Our project plan is on Github Projects at [this link](https://github.com/orgs/bo
 | I created the responsibility matrix along with [Esad](https://github.com/eyusufatik) and [Ekrem](https://github.com/ekrembal) |
 | I studied git as a version management system. [Link to issue](https://github.com/bounswe/bounswe2024group3/issues/8) |
 | I attended all the meetings and wrote the meeting notes for the meeting on 26.02.24. Notes can be found [here](https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes) |
-| I |
 
 
 | Enes Sait Besler |
