@@ -48,8 +48,9 @@ One of the main problems of our group was organizing the meetings. We met challe
  Another difficulty we met was the nonfamiliarity with the tools that we needed to use such as Github Roadmaps. Not knowing when, why or how to use such tools was challenging sometimes. We tried to overcome this issue by splitting the issues into learning and implementing parts.
 Another difficulty was mainly about the concepts that the course covers. Since the content of the class is quite different from the classes we are used to, there were moments when we didn't have a clear idea about what we should do. 
 Additionally we had problems stem from everyone being responsible more or less for everything. We believe it will change with the process since we will be specializing in the future.
-
 # 2
+
+# 3
 | Ekrem BAL |
 |----------------|
 | Tried creating a Project on Github, created it, and added several tables. |
@@ -139,7 +140,7 @@ Additionally we had problems stem from everyone being responsible more or less f
 | I created mockups for the user interface to visualize and refine the design of our web application. The resulting mockups can be found in [this document](https://github.com/bounswe/bounswe2024group3/wiki/Mockups). |
 
 
-# 3: Communication and Collaboration Tools Evaluation
+# 4: Communication and Collaboration Tools Evaluation
 
 ## WhatsApp
 
