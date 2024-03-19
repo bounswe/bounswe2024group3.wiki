@@ -33,11 +33,18 @@ Hi, I'm Esad. I develop blockchain stuff.
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
  | Setting up Github Projects| 30 minutes |
- * ### Week 4
+* ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending Meetings | 2 hour |
+ | Writing non-functional requirements| 1 hour |
+ * ### Week 5
  | Task  | Duration |
  | ------------- | ------------- |
  | Organizing & Attending Meetings | 2 hour |
  | Writing non-functional requirements| 1 hour |
  | Researching and writing on DevOps  | 30 minutes |        
  | Reviewing and closing issues  | 30 minutes |
+ | Adding old issues to GitHub Projects | 1 hour |
  | Writing scenario  | 30 minutes |
+ | Creating the responsibility matrix | 1 hour |
