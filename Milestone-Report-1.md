@@ -12,7 +12,7 @@ We have created a few scenarios and mockups. We have written functional and non-
 |------------------------|------------------|----------------------------------------------------------------------------------------------------|
 | Milestone report       | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1)                                                                                 |
 | Project repository     | In progress      | [link](https://github.com/bounswe/bounswe2024group3)       |
-| Issues                 | Closed 63 issues | [link](https://github.com/bounswe/bounswe2024group3/issues)                                        |
+| Issues                 | Closed 78 issues | [link](https://github.com/bounswe/bounswe2024group3/issues)                                        |
 | Wiki                   | In progress      | [link](https://github.com/bounswe/bounswe2024group3/wiki)                                                                           |
 | Communication plan     | Done             | [link](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) |
 | Project plan           | Done             | [link](https://github.com/orgs/bounswe/projects/28/views/6)                                                                                                 |
