@@ -7,7 +7,7 @@
 **2. User Profile Management**
 - 2.1 Users shall view their profile information, including name, username, and email.
 - 2.2 Users should be able to customize their profiles with preferences such as favorite genres, authors, and book lists.
-- 2.3 Users can view their followers/following lists.
+- 2.3 Users shall view their followers/following lists.
 - 2.4 Users should be able to follow/unfollow other users to receive updates on their activities.
 
 **3. Content Interaction**
