@@ -16,7 +16,7 @@
 - 3.3 Users should be able to like or dislike posts in order to voice their feelings.
 - 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
 - 3.5 Users shall rate books.
-- 3.6 The system should facilitate community discussions and forums around books, authors, etc.
+- 3.6 Users should be able to participate in community discussions and forums around books, authors, etc.
 
 **4. Semantic Browsing**
 - 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
