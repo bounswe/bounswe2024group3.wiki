@@ -1,26 +1,26 @@
 ### User Requirements:
 
 **1. User Registration and Authentication**
-- 1.1 Users can register for an account by providing necessary information, such as name, username, email, and password.
-- 1.2 Registered users can log in to the system using their username/email and password.
+- 1.1 Users shall register for an account by providing necessary information, such as name, username, email, and password.
+- 1.2 Registered users shall log in to the system using their username/email and password.
 
 **2. User Profile Management**
-- 2.1 Users can view their profile information, including name, username, and email.
-- 2.2 Users can customize their profiles with preferences such as favorite genres, authors, and book lists.
+- 2.1 Users shall view their profile information, including name, username, and email.
+- 2.2 Users should be able to customize their profiles with preferences such as favorite genres, authors, and book lists.
 - 2.3 Users can view their followers/following lists.
-- 2.4 Users can follow/unfollow other users to receive updates on their activities.
+- 2.4 Users should be able to follow/unfollow other users to receive updates on their activities.
 
 **3. Content Interaction**
-- 3.1 Users can create and publish short posts related to the specified book.
-- 3.2 Users can bookmark content for future reference.
-- 3.3 Users can like or dislike posts in order to voice their feelings.
-- 3.4 Users can view posts, bookmarks, and likes made by themselves and other users.
-- 3.5 Users can rate books.
+- 3.1 Users shall create and publish short posts related to the specified book.
+- 3.2 Users shall bookmark content for future reference.
+- 3.3 Users should be able to like or dislike posts in order to voice their feelings.
+- 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
+- 3.5 Users shall rate books.
 - 3.6 The system should facilitate community discussions and forums around books, authors, etc.
 
 **4. Semantic Browsing**
-- 4.1 Users can search for a book from a search bar. This search shall return a list of semantically similar book results.
-- 4.2 Users can see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.
+- 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
+- 4.2 Users shall see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.
 
 ### System Requirements:
 
