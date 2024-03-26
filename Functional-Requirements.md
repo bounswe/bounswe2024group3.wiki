@@ -6,14 +6,14 @@
 
 **2. User Profile Management**
 - 2.1 Users shall view their profile information, including name, username, and email.
-- 2.2 Users should be able to customize their profiles with preferences such as favorite genres, authors, and book lists.
+- 2.2 Users shall be able to customize their profiles with preferences such as favorite genres, authors, and book lists.
 - 2.3 Users shall view their followers/following lists.
-- 2.4 Users should be able to follow/unfollow other users to receive updates on their activities.
+- 2.4 Users shall be able to follow/unfollow other users to receive updates on their activities.
 
 **3. Content Interaction**
 - 3.1 Users shall create and publish short posts related to the specified book.
 - 3.2 Users shall bookmark content for future reference.
-- 3.3 Users should be able to like or dislike posts in order to voice their feelings.
+- 3.3 Users shall be able to like or dislike posts in order to voice their feelings.
 - 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
 - 3.5 Users shall rate books.
 - 3.6 Users should be able to participate in community discussions and forums around books, authors, etc.
