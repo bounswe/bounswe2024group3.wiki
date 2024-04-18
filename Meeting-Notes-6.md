@@ -26,6 +26,6 @@
 
 ## 📈 Outcomes
 
-= Determined the groups about mobile, backend, frontend
+- Determined the groups about mobile, backend, frontend
 - We created roadmap about the diagrams and assigned tasks.
 - We prepared questions to ask to the assistant
