@@ -25,6 +25,7 @@
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mockups">Mockups</a></li>
   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix">Responsibility Matrix</a></li>
  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1">Milestone Report 1</a></li>
+ <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams">Class Diagram</a></li>
 
 
  </ul>
