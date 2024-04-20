@@ -24,3 +24,67 @@ flowchart TB
     style Login fill:#333,stroke:#fff,stroke-width:1px,color:#fff
     style LoginValidations fill:#444,stroke:#fff,stroke-width:1px,color:#fff
     style AccessFeed fill:#555,stroke:#fff,stroke-width:1px,color:#fff
+```
+
+## Diagram 1.2.1: Home User Profile Management
+```mermaid
+flowchart TB
+    UserProfile["User Profile"]
+    ViewProfileInfo["View Profile Information - name, username, email"]
+    CustomizeProfile["Customize Profile - (genres, authors) that is liked, book lists"]
+    ViewFollowers["View Followers"]
+    ViewFollowing["View Following"]
+    DeleteAccount["Delete Account"]
+
+    User --> UserProfile
+    UserProfile --> ViewProfileInfo
+    UserProfile --> CustomizeProfile
+    UserProfile --> ViewFollowers
+    UserProfile --> ViewFollowing
+    UserProfile --> DeleteAccount
+
+    style User fill:#666,stroke:#fff,stroke-width:2px,color:#fff
+    style UserProfile fill:#333,stroke:#fff,stroke-width:1px,color:#fff
+```
+## 1.2.2: Interacting with Other Users' Profiles
+```mermaid
+
+flowchart TB
+    OtherUserProfile["Other User's Profile"]
+    Follow["Follow User"]
+    Unfollow["Unfollow User"]
+    DisplayProfilePic["Display Profile Picture"]
+
+    User --> OtherUserProfile
+    OtherUserProfile --> Follow
+    OtherUserProfile --> Unfollow
+    OtherUserProfile --> DisplayProfilePic
+    OtherUserProfile --> SeeFollowers
+    OtherUserProfile --> SeeFollowing
+
+    style User fill:#666,stroke:#fff,stroke-width:2px,color:#fff
+    style OtherUserProfile fill:#333,stroke:#fff,stroke-width:1px,color:#fff
+```
+## 1.2.3: Content Interaction
+```mermaid
+flowchart TB
+    ContentInteraction["Content Interaction"]
+    CreatePosts["Create and Publish Posts"]
+    BookmarkContent["Bookmark Content"]
+    LikeDislike["Like/Dislike Posts"]
+    ViewOwnContent["View Own Posts, Bookmarks, Likes"]
+    RateBooks["Rate Books"]
+    ParticipateDiscussions["Participate in Discussions"]
+
+    User --> ContentInteraction
+    ContentInteraction --> CreatePosts
+    ContentInteraction --> BookmarkContent
+    ContentInteraction --> LikeDislike
+    ContentInteraction --> ViewOwnContent
+    ContentInteraction --> RateBooks
+    ContentInteraction --> ParticipateDiscussions
+
+    style User fill:#666,stroke:#fff,stroke-width:2px,color:#fff
+    style ContentInteraction fill:#333,stroke:#fff,stroke-width:1px,color:#fff
+```
+
