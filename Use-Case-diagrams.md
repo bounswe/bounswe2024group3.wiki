@@ -88,3 +88,51 @@ flowchart TB
     style ContentInteraction fill:#333,stroke:#fff,stroke-width:1px,color:#fff
 ```
 
+
+
+
+## 1.3: Semantic Browsing with Enhanced Book Details Interaction
+```mermaid
+
+flowchart TB
+    SemanticBrowsing["Semantic Browsing"]
+    SearchBooks["Search Books - Users initiate a search"]
+    ViewSearchResults["View Search Results - Display semantically similar books"]
+    ViewBookDetails["View Book Details - Display detailed info"]
+    AdvancedFiltering["Advanced Filtering - Filter by genre, author, etc."]
+    PerformAdvancedSearch["Perform Advanced Search - Use detailed filters"]
+    
+    BookmarkBook["Bookmark Book"]
+    LikeBook["Like Book"]
+    CommentOnBook["Comment on Book"]
+    ShareBook["Share Book"]
+    ViewRelatedBooks["View Related Books"]
+    
+    User --> SemanticBrowsing
+    SemanticBrowsing --> SearchBooks
+    SearchBooks --> ViewSearchResults
+    ViewSearchResults --> ViewBookDetails
+    ViewBookDetails --> BookmarkBook
+    ViewBookDetails --> LikeBook
+    ViewBookDetails --> CommentOnBook
+    ViewBookDetails --> ShareBook
+    ViewBookDetails -. "extend" .-> ViewRelatedBooks
+    
+    ViewRelatedBooks --> ViewSearchResults
+    ViewSearchResults --> AdvancedFiltering
+    AdvancedFiltering -.-> PerformAdvancedSearch
+    PerformAdvancedSearch --> ViewSearchResults
+
+    style User fill:#000,stroke:#fff,stroke-width:2px,color:#fff,opacity:0.8
+    style SemanticBrowsing fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style SearchBooks fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style ViewSearchResults fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style ViewBookDetails fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style AdvancedFiltering fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style PerformAdvancedSearch fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style BookmarkBook fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style LikeBook fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style CommentOnBook fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style ShareBook fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+    style ViewRelatedBooks fill:#000,stroke:#fff,stroke-width:1px,color:#fff,opacity:0.7
+```
