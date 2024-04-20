@@ -26,7 +26,7 @@ flowchart TB
     style AccessFeed fill:#555,stroke:#fff,stroke-width:1px,color:#fff
 ```
 
-## Diagram 1.2.1: Home User Profile Management
+## 1.2.1: Home User Profile Management
 ```mermaid
 flowchart TB
     UserProfile["User Profile"]
