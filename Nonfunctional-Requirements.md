@@ -1,17 +1,16 @@
-Here we specified the nonfunctional requirements for our project. We needed to leave some of the parts for the future constraints, such as 1.1.
 <details>
 <summary>
 1. Performance Requirements
 </summary>
 <ul>
 <li>
- 1.1 The system should handle a minimum of X queries per second to accommodate peak usage times.
+ 1.1 The system should handle a minimum of 1000 queries per second to accommodate peak usage times.
 </li>
 <li>
- 1.2 Response time for fetching data from the Wikidata API and posting new data to the Wikidata API should not exceed Y seconds.
+ 1.2 Response time for fetching data from the Wikidata API and posting new data to the Wikidata API should not exceed 2 seconds.
 </li>
 <li>
-1.3 The system should support Z number of concurrent users without significant performance loss.
+1.3 The system should support 1000 number of concurrent users without significant performance loss.
 </li>
 
 </details>
@@ -42,6 +41,9 @@ Here we specified the nonfunctional requirements for our project. We needed to l
 <li>
  3.3 Regular security audits and updates to ensure protection against new vulnerabilities.
 </li>
+<li>
+3.4 Data transmissions within the system shall exclusively utilize the HTTPS protocol to ensure secure communication.
+</li>
 </ul>
 </details>
 <details>
@@ -63,7 +65,10 @@ Here we specified the nonfunctional requirements for our project. We needed to l
  5.1 The system should have an uptime of at least 99.9% excluding scheduled maintenance.
 </li>
 <li>
- 5.2 Implement failover and redundancy mechanisms to minimize downtime.
+ 5.2 The system shall include failover and redundancy mechanisms to minimize downtime.
+</li>
+<li>
+ 5.3 The application should be available in English.
 </li>
 </ul>
 </details>
@@ -73,13 +78,26 @@ Here we specified the nonfunctional requirements for our project. We needed to l
 </summary>
 <ul>
 <li>
- 6.1 Should be able to integrate additional features or modules without significant refactoring.
+The system architecture should allow for the seamless integration of additional features or modules without necessitating extensive refactoring.
 </li>
 <li>
  6.2 Code should be documented and adhere to best practices so that it can be maintained and future features could be implemented easily.
 </li>
 <li>
  6.3 The system should offer logging and monitoring capabilities to diagnose and address bugs.
+</li>
+</ul>
+</details>
+<details>
+<summary>
+7. Compatibility
+</summary>
+<ul>
+<li>
+7.1 The system should be compatible with commonly used web browsers, namely Chrome, Firefox, Safari, and Edge.
+</li>
+<li>
+7.2 The mobile application should be compatible with Android.
 </li>
 </ul>
 </details>
