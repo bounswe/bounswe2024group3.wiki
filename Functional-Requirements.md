@@ -15,6 +15,10 @@
 - 3.2 Users shall bookmark content for future reference.
 - 3.3 Users shall be able to like or dislike posts in order to voice their feelings.
 - 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
+- 3.4.1 Users shall view posts.
+- 3.4.2 Users shall view bookmarks.
+- 3.4.3 Users shall view likes made by themselves.
+- 3.4.4 Users shall view likes made by other users for a post.
 - 3.5 Users shall rate books.
 - 3.6 Users should be able to participate in community discussions and forums around books, authors, etc.
 
