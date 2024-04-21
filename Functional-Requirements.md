@@ -48,3 +48,8 @@
 - 4.1.2 The system shall implement a search functionality categorized by authors.
 - 4.1.2 The system shall implement a search functionality categorized by new releases.
 - 4.2 The system shall feature advanced filtering options to refine search results, including by user ratings, languages, publication dates, genres, and authors.
+- 4.2.1 The system shall feature advanced filtering with user ratings.
+- 4.2.2 The system shall feature advanced filtering with languages.
+- 4.2.3 The system shall feature advanced filtering with publication dates.
+- 4.2.4 The system shall feature advanced filtering with genres.
+- 4.2.5 The system shall feature advanced filtering with authors.
