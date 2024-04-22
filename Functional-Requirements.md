@@ -12,8 +12,8 @@
 
 **3. Content Interaction**
 - 3.1 Users shall create and publish short posts related to the specified book.
-- 3.2 Users shall bookmark content for future reference.
-- 3.3 Users shall be able to like or dislike posts in order to voice their feelings.
+- 3.2 Users shall bookmark book pages for future reference.
+- 3.3 Users shall be able to like or dislike posts.
 - 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
 - 3.4.1 Users shall view posts.
 - 3.4.2 Users shall view bookmarks.
