@@ -1,3 +1,7 @@
+* Registered User: People uses the platform with an accont and have access to all functions.
+
+* Unregistered User: People uses the platform without an account and can only view the platform and public activities.
+
 * Advanced Filtering: Using multiple criteria to refine search results.
 
 * Author: Writer of a book.
