@@ -7,10 +7,10 @@
  1.1 The system should handle a minimum of 1000 queries per second to accommodate peak usage times.
 </li>
 <li>
- 1.2 Response time for fetching data from the Wikidata API and posting new data to the Wikidata API should not exceed 2 seconds.
+ 1.2 Response time for fetching data from the Wikidata API and posting new data to the Wikidata API should not exceed 2 seconds in total.
 </li>
 <li>
-1.3 The system should support 1000 number of concurrent users without significant performance loss.
+1.3 The system should support 1000 number of concurrent users without exceeding 2 seconds waiting time per request.
 </li>
 
 </details>
@@ -39,10 +39,10 @@
  3.2 The system should implement secure authentication and authorization mechanisms.
 </li>
 <li>
- 3.3 Regular security audits and updates to ensure protection against new vulnerabilities.
+ 3.3 Regular security audits and updates should be made in a monthly basis.
 </li>
 <li>
-3.4 Data transmissions within the system shall exclusively utilize the HTTPS protocol to ensure secure communication.
+3.4 Data transmissions within the system shall exclusively utilize the HTTPS protocol.
 </li>
 </ul>
 </details>
@@ -52,7 +52,7 @@
 </summary>
 <ul>
 <li>
- 4.1 The system architecture should scale to accommodate an increasing number of users and data volume.
+ 4.1 The system architecture should scale in parallel with increasing number of users and data volume.
 </li>
 </ul>
 </details>
@@ -81,10 +81,10 @@
 The system architecture should allow for the seamless integration of additional features or modules without necessitating extensive refactoring.
 </li>
 <li>
- 6.2 Code should be documented and adhere to best practices so that it can be maintained and future features could be implemented easily.
+ 6.2 Code should be documented and adhere to best practices in a way that it can be maintained and future features could be implemented easily.
 </li>
 <li>
- 6.3 The system should offer logging and monitoring capabilities to diagnose and address bugs.
+ 6.3 The system should offer logging and monitoring capabilities of diagnosing and addressing bugs.
 </li>
 </ul>
 </details>
