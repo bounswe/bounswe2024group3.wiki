@@ -1,9 +1,18 @@
 ```mermaid
 classDiagram
     class User{
+            -username: String
+        -email: String
+        -name: String
+        -passwordHash: String
+         - favoriteGenres: List<String>
+        - favoriteAuthors: List<String>
+        - bookLists: List<Book>
         +register(username: String, email: String, password: String) int
         +login(username: String, password: String) int
         +logout() int
+        +updateProfile(email: String, name: String, username: String) int
+
         +viewProfile() UserProfile
         +viewFollowers() List<User>
         +viewFollowing() List<User>
@@ -17,14 +26,7 @@ classDiagram
         +participateInDiscussion(topic: String, content: String) int
     }
     
-    class UserProfile{
-        -username: String
-        -email: String
-        -name: String
-        -profilePicture: Image
-        +updateProfile(email: String, name: String, preferences: Preferences) int
 
-    }
     
     class BookList{
         -books: List~Book~
@@ -51,22 +53,11 @@ classDiagram
         -author: User
         -likes: int
         -dislikes: int
-        -comments: List~Comment~
-        +createComment(content: String, user: User) int
-        +removeComment(comment: Comment) int
         +likePost() int
         +dislikePost() int
     }
     
-    class Comment{
-        -content: String
-        -author: User
-        -likes: int
-        -dislikes: int
-        +likeComment() int
-        +dislikeComment() int
-    }
-    
+
     class ContentManager{
         -posts: List~Post~
         +createPost(content: String, user: User, book: Book) int
@@ -104,13 +95,22 @@ classDiagram
         +createPost(topic: String, content: String, user: User) int
         +viewPostsByTopic(topic: String) List~Post~
     }
+
+    class Rating{
+        -user: String
+        -book: String
+        -rate: int
+    }
     
-    User "1" -- "1" UserProfile : has
+   
     User "1" -- "*" Post : posts
-    User "1" -- "*" Comment : comments
-    Post "*" -- "*" Comment : contains
+    User "1" -- "*" BookList : involves
+    User "1" -- "*" Rating: rates
+    Book "1" -- "*" Rating: has 
     ContentManager "1" -- "*" Post : manages
     SearchEngine "1" -- "*" Book : searches
+    SearchEngine "1" -- "1" SearchOptions : uses
+
     BookList "1" -- "*" Book : involves
     FeedPage "1" -- "*" Post : displays
     User "1" -- "*" CommunityDiscussionForum : participatesIn
