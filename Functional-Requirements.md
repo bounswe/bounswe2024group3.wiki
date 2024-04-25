@@ -9,7 +9,7 @@
 - 2.2 Users shall be able to customize their profiles by adding favorite genres, authors, and book lists.
 - 2.3 Users shall view their followers/following lists.
 - 2.4 Users shall have the capability to follow and unfollow other users. 
-- 2.5 Users shall receive automatic updates and notifications regarding the activities of users they follow. These activities include new posts, updated reading lists, book reviews, and ratings.
+
 
 **3. Content Interaction**
 - 3.1 Users shall create and publish short posts related to the specified book.
