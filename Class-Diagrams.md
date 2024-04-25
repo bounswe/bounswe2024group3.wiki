@@ -1,79 +1,117 @@
 ```mermaid
-
 classDiagram
-    class User {
-        +int ID
-        +string name
-        +string username
-        +string email
-        +string password
+    class User{
+        +register(username: String, email: String, password: String) int
+        +login(username: String, password: String) int
+        +logout() int
+        +viewProfile() UserProfile
+        +viewFollowers() List<User>
+        +viewFollowing() List<User>
+        +followUser(user: User) int
+        +unfollowUser(user: User) int
+        +createPost(content: String, book: Book) int
+        +bookmarkPost(post: Post) int
+        +likePost(post: Post) int
+        +dislikePost(post: Post) int
+        +rateBook(book: Book, rating: int) int
+        +participateInDiscussion(topic: String, content: String) int
     }
-    class UserProfile {
-        +string preferences
-        +list favoriteGenres
-        +list favoriteAuthors
-        +list bookLists
+    
+    class UserProfile{
+        -username: String
+        -email: String
+        -name: String
+        -profilePicture: Image
+        +updateProfile(email: String, name: String, preferences: Preferences) int
+
     }
-    class Post {
-        +int ID
-        +string content
-        +string imageURL
-        +datetime timestamp
+    
+    class BookList{
+        -books: List~Book~
+        +addBook(book: Book) int
+        +removeBook(book: Book) int
+        +getBooks() List~Book~
     }
-    class Book {
-        +string title
-        +string coverURL
-        +int numberOfPages
-        +string author
-        +string description
-        +int publicationYear
-        +string mainSubject
-        +string ISBN
-        +string genre
+    
+    class Book{
+        -title: String
+        -coverUrl: String
+        -authors: List~String~
+        -isbn: String
+        -description: String
+        -publicationYear: int
+        -genres: List~String~
+        -pageCount: int
+        +getDetails() String
     }
-    class Bookmark {
-        +int ID
-        +int userID
-        +int postID
+    
+    class Post{
+        -content: String
+        -book: Book
+        -author: User
+        -likes: int
+        -dislikes: int
+        -comments: List~Comment~
+        +createComment(content: String, user: User) int
+        +removeComment(comment: Comment) int
+        +likePost() int
+        +dislikePost() int
     }
-    class Reaction {
-        +int ID
-        +int postID
-        +int userID
-        +bool type
+    
+    class Comment{
+        -content: String
+        -author: User
+        -likes: int
+        -dislikes: int
+        +likeComment() int
+        +dislikeComment() int
     }
-    class Rating {
-        +int ID
-        +int userID
-        +int bookID
-        +int score
+    
+    class ContentManager{
+        -posts: List~Post~
+        +createPost(content: String, user: User, book: Book) int
+        +bookmarkPost(post: Post, user: User) int
+        +rateBook(book: Book, rating: int) int
+        +viewPostsByBook(book: Book) List~Post~
+        +viewPostsByUser(user: User) List~Post~
     }
-    class Discussion {
-        +int ID
-        +string topic
-        +datetime timestamp
+    
+    class SearchEngine{
+        -searchIndex: Map~String, List~Book~
+        +searchBooks(query: String) List~Book~
+        +advancedSearch(options: SearchOptions) List~Book~
     }
-    class ReadingList {
-        +int ID
-        +string name
-        +list books
-    }
-    class Search {
-        +string query
-        +list results
+    
+    class SearchOptions{
+        -author: String
+        -genre: String
+        -publicationYearFrom: int
+        -publicationYearTo: int
+        -language: String
+        +setOptions(options: Map~String, String~) int
     }
 
-    User "1" --> "1" UserProfile : has
-    User "1" --> "*" Post : creates
-    User "1" --> "*" Bookmark : owns
-    User "1" --> "*" Reaction : has
-    User "1" --> "*" Rating : gives
-    User "1" --> "*" Discussion : participates
-    User "*" --> "*" User : follows
-    Post "1" --> "*" Reaction : receives
-    Book "1" --> "*" Rating : receives
-    Discussion "1" --> "*" Post : includes
-    User "1" --> "*" ReadingList : maintains
-    ReadingList "*" --> "*" Book : includes
-    Search "1" --> "*" Book : finds
-```
+    class FeedPage{
+        -posts: List~Post~
+        +displayFeed() void
+        +refreshFeed() void
+    }
+
+    class CommunityDiscussionForum{
+        -topics: List~String~
+        -posts: Map~String, List~Post~
+        +createTopic(topic: String) int
+        +createPost(topic: String, content: String, user: User) int
+        +viewPostsByTopic(topic: String) List~Post~
+    }
+    
+    User "1" -- "1" UserProfile : has
+    User "1" -- "*" Post : posts
+    User "1" -- "*" Comment : comments
+    Post "*" -- "*" Comment : contains
+    ContentManager "1" -- "*" Post : manages
+    SearchEngine "1" -- "*" Book : searches
+    BookList "1" -- "*" Book : involves
+    FeedPage "1" -- "*" Post : displays
+    User "1" -- "*" CommunityDiscussionForum : participatesIn
+
