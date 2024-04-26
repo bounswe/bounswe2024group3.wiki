@@ -5,11 +5,10 @@
 - 1.2 Registered users shall log in to the system using their username-password or email-password combination.
 
 **2. User Profile Management**
-- 2.1 Users shall view their profile information, including name, username, and email.
+- 2.1 Users shall be able to view their profile information, including name, username, and email.
 - 2.2 Users shall be able to customize their profiles by adding favorite genres, authors, and book lists.
-- 2.3 Users shall view their followers/following lists.
-- 2.4 Users shall have the capability to follow and unfollow other users. 
-
+- 2.3 Users shall be able to view their followers/following lists.
+- 2.4 Users shall be able to follow and unfollow other users. 
 
 **3. Content Interaction**
 - 3.1 Users shall create and publish short posts related to the specified book.
@@ -20,8 +19,7 @@
 - 3.4.2 Users shall view bookmarks.
 - 3.4.3 Users shall view likes made by themselves.
 - 3.4.4 Users shall view likes made by other users for a post.
-- 3.5 Users shall rate books.
-- 3.6 Users should be able to participate in community discussions and forums.
+- 3.5 Users shall be able to rate books.
 
 **4. Semantic Browsing**
 - 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
