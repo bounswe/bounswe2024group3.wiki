@@ -7,10 +7,10 @@
 
 ## 🗣️ Topics Discussed
 
-- More than one use case has been written, it will be reduced to one.
-- Class diagram was edited by looking at the functional requirements.
-- We will add save and login for MVP, it has been decided.
-- We will add save and login for MVP, it has been decided.
+- MWe will review past feedback and make corrections for the upcoming process.Everyone will look at it equally.
+- We decided on the team for mobile backend and frontend.
+- We identified the questions to ask the assistant
+- We assigned tasks for the diagrams. And discussed about how we will proceed in diagrams
 
 
 ## 👥 Attendees
@@ -26,6 +26,6 @@
 
 ## 📈 Outcomes
 
-- We edited Class Diagram by functional requirements.
-- We decided what we will use in Frontend and Backend.
-- We prepared questions to ask to the assistant for is login and sign-up will be enough for mvp.
+- Determined the groups about mobile, backend, frontend.
+- We created roadmap about the diagrams and assigned tasks.
+- We prepared questions to ask to the assistant
