@@ -27,7 +27,7 @@
  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1">Milestone Report 1</a></li>
  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams">Class Diagram</a></li>
 <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram">Use Case Diagram</a></li>
-
+<li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
 
  </ul>
 </details>
