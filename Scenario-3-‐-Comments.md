@@ -7,28 +7,32 @@
 - Interests: Coding, Cooking, Non-fiction, Self-improvement books
 
 ## Story
-Osayi is a software developer who is devoted to his work and loves to work. Osayi spends his time with reading nonfiction and self-improvement books. He loves to discuss with others who have read same books so he writes the comment section of books in app.
+Osayi is a software developer who is devoted to his work and loves to work. Osayi spends his time with reading nonfiction and self-improvement books. He loves to discuss with others who have read same books so he writes the comment section in his posts.
 
 ## Goals
 - Osayi wants to share his thoughts on a book.
-- He wants to receive book recommendations in comment section.
+- He creates a post about the book.
+- He wants to receive book recommendations in comment section of his post.
 
 ## Preconditions
 - Osayi is a registered user.
 - Osayi is logged in.
--
 
 ## Actions
 1. Osayi opens our app.
 2. Osayi navigates to the page of the book he just finished reading.
-3. Osayi opens the comment section and writes his thoughts about book.
-4. He posts his comment,
-5. And Osayi checks back his comment section.
+3. Osayi creates a post the book.
+5. And Osayi checks back his comment section of his post.
 
 ## Acceptance Criteria
-- 3.1.1 Users should be able to post comments on a book’s page.
-- 3.5.1 Users should be able to reply to comments, facilitating a discussion.
-- 3.5.2 The system should notify users when someone replies to their comments.
+
+### System Requirements
+- 1.1 The system shall securely store user registration information and authenticate users during login.
+- 3.1 The system shall support the creation and publication of posts with text, images, and links.
+- 3.4 The system shall enable users to view posts written for a book and by another user from their profile page.
+
+### User Requirements
+- 3.1 Users shall create and publish short posts related to the specified book.
 
 # Tomtom
 <img src="https://github.com/bounswe/bounswe2024group3/assets/73773593/f1f504e2-33bc-4915-bb20-a65b015de406" width="300px" />
@@ -42,26 +46,31 @@ Osayi is a software developer who is devoted to his work and loves to work. Osay
 Tomtom is a graphic designer with a passion for reading books on design, art, and travel. Tomtom regularly engages in the comment sections, both to seek out book recommendations and to share her own favorite reads with others.
 
 ## Goals
-- Tomtom wants to recommend a book she found invaluable in her field.
-- She wants a meaningful discussions about books in the comment section.
+- Tomtom wants to find a post about the book she read.
+- Make a comment under this post.
 
 ## Preconditions
 - Tomtom is a registered user.
 - Tomtom is logged in.
--
 
 ## Actions
 1. Tomtom opens our app.
 2. Tomtom navigates to the page of the book.
-3. Tontom sees Jordan’s comment asking for book recommendations.
-4- Tomtom checks Jordan's profile and likes his taste of books.
-5. She replies to Osayi's comment and recommend a book about self-improvement.
-6. Tomtom check back to Osayi's reply.
+3. Tontom sees Jordan’s post.
+4. She likes the post because she has similar tastes.
+5. She also shares her thoughts in this post's comment section and makes a comment to Osayi's post.
 
 ## Acceptance Criteria
-- 3.6.1 Users shall be able to reply directly to another user’s comment.
-- 3.4.1 Users should be able to see other users page.
 
+### System Requirements
+- 1.1 The system shall securely store user registration information and authenticate users during login.
+- 3.2 The system shall provide functionalities for bookmarking, liking/disliking posts, and rating books.
+- 3.4 The system shall enable users to view posts written for a book and by another user from their profile page.
+
+### User Requirements
+- 3.1 Users shall create and publish short posts related to the specified book.
+- 3.3 Users shall be able to like or dislike posts.
+- 3.6 Users shall be able to comment on other user's posts.
 
 
 ### Author
