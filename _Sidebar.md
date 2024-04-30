@@ -50,7 +50,8 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/04.03.24-Meeting-Notes">Meeting 4 - 04.03.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/14.03.24-Meeting-Notes">Meeting 5 - 14.03.2024</a></li>
    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/17.03.24-Meeting-Notes">Meeting 6 - 17.03.2024</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-7">Meeting 7 - 18.04.2024</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-7">Meeting 7 - 16.04.2024</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-8">Meeting 8 - 25.04.2024</a></li>
   </ul>
 </details>
 
