@@ -55,3 +55,31 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
  | Split functional requirements as user and system | 15 mins | 20 mins |
  | Create mockups | 1 hour | 90 mins |
  | Write weekly effort | NA | 5 mins |
+ * ### Week 6-7-8
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Write weekly effort | NA | 5 mins |
+ * ### Week 9 (Bayram)
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Research diagrams | 1 hour | 1 hour |
+ | Write weekly effort | NA | 5 mins |
+ * ### Week 10
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Attend meeting | 1 hour | 1 hour |
+ | Fix requirement types | 30 mins | 1 hour |
+ | Rewrite communication plan | 30 mins | 20 mins |
+ | Write weekly effort | NA | 5 mins |
+ * ### Week 11
+ | Task | Estimated Duration | Duration | 
+ | ------------- | ------------- | ------------- |
+ | Draw user authentication sequence diagrams | 1 hour | 45 mins |
+ | Attend mobile meeting | 1 hour | 2.5 hours |
+ | Setup for mobile development | 1 hour | 2 hours |
+ | Refactor code | 30 mins | 40 mins |
+ | Connect mobile with endpoints | 2 hours | 4 hours |
+ | Display book search results | 45 mins | 1 hour |
+ | Create apk file for the mobile | 10 mins | 1 hour |
+ | Create pull requests and forgotten issues | 1 hour | 30 mins|
+ | Write weekly effort | NA | 5 mins |
