@@ -91,7 +91,7 @@
 | [Backend]: Endpoints for register and login                                      |Review   |            |             |                |           |          | Contr.         | Contr.       |         |
 | [Frontend]: Skeleton code for React                                             | Contr.   | Contr.     |             |                |           |          |                |              |         |
 | [Wiki]: Sequence Diagram                                                         | Contr.   |            |             |                |           |          |                |              |         |
-| [Wiki]: Create sequence diagram for bookmarking book pages                       |          |            |             |                |           |          |                | Contr.       |         |
+| [Wiki]: Create sequence diagram for bookmarking book pages                       |          |            |             |  Review              |           |          |                | Contr.       |         |
 | [Type]: Take meeting notes for the week of April 25th                           |          |            |             |                |           |   |                |              | Contr.  |
 | Esad/add db models                                                               |          |            |Contr.      |                |           |          |Review      |Review      |         |
 | [Backend]: Write a function that will return books containing a keyword in their title |          |            |             |                |           |          |        | Contr.       |         |
