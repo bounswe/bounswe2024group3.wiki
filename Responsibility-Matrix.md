@@ -111,3 +111,4 @@
 | [Mobile]: Connect the endpoints                                                 |          |            |             |                |           | Contr.   |                |              |         |
 | [Mobile]: Create release apk file                                               |          |            |             |                |Review     | Contr.   |                |              |         |
 | [Wiki]: Draw sequence diagram for editing profile                               |          | Contr.     |             |                |           |          |                |              |         |
+| [Milestone report]: Updating RAM                                |          |      |             |                |Contr.    |          |                |              |Review  |
