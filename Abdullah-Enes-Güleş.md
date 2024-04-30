@@ -18,68 +18,104 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
 * Github - [Abdusshh](https://github.com/Abdusshh)
 * LinkedIn - [My page](https://www.linkedin.com/in/abdullah-enes-g%C3%BCle%C5%9F/)
 ## Personal Effort
- * ### Week 1
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Attend meeting | 1 hour | 1 hour |
- | Study git | NA | 2 hours |
- | Explore and document pandas  | 30 mins | 1 hour |
- | Create home page for wiki  | 15 mins | 30 mins |
- | Write weekly effort| NA | 5 mins |
- * ### Week 2
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Attend meeting | 1 hour | 20 mins |
- | Study git | NA | 1 hour  |
- | Create meeting notes template | 15 mins| 30 mins |
- | Modify personal page | 15 mins | 20 mins |
- | Write weekly effort | NA | 5 mins |
- * ### Week 3
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Attend meeting | 1 hour | 50 mins |
- | Write meeting notes | 30 mins | 30 mins |
- | Research web application development | NA | 1 hour |
- | Write weekly effort | NA | 5 mins |
- * ### Week 4
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Write weekly effort | NA | 5 mins |
- * ### Week 5
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Document web application development | 30 mins | 1 hour |
- | Review requirements and fix minor mistakes | 10 mins | 15 mins |
- | Write scenario | 20 mins | 20 mins |
- | Fix sidebar and home page | 10 mins | 10 mins |
- | Split functional requirements as user and system | 15 mins | 20 mins |
- | Create mockups | 1 hour | 90 mins |
- | Write weekly effort | NA | 5 mins |
- * ### Week 6-7-8
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Write weekly effort | NA | 5 mins |
- * ### Week 9 (Bayram)
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Research diagrams | 1 hour | 1 hour |
- | Write weekly effort | NA | 5 mins |
- * ### Week 10
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Attend meeting | 1 hour | 1 hour |
- | Fix requirement types | 30 mins | 1 hour |
- | Rewrite communication plan | 30 mins | 20 mins |
- | Write weekly effort | NA | 5 mins |
- * ### Week 11
- | Task | Estimated Duration | Duration | 
- | ------------- | ------------- | ------------- |
- | Draw user authentication sequence diagrams | 1 hour | 45 mins |
- | Attend mobile meeting | 1 hour | 2.5 hours |
- | Setup for mobile development | 1 hour | 2 hours |
- | Refactor code | 30 mins | 40 mins |
- | Connect mobile with endpoints | 2 hours | 4 hours |
- | Display book search results | 45 mins | 1 hour |
- | Create apk file for the mobile | 10 mins | 1 hour |
- | Create pull requests and forgotten issues | 1 hour | 30 mins|
- | Write weekly effort | NA | 5 mins |
+<details>
+  <summary>Week 1</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend meeting | 1 hour | 1 hour |
+  | Study git | NA | 2 hours |
+  | Explore and document pandas  | 30 mins | 1 hour |
+  | Create home page for wiki  | 15 mins | 30 mins |
+  | Write weekly effort| NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 2</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend meeting | 1 hour | 20 mins |
+  | Study git | NA | 1 hour  |
+  | Create meeting notes template | 15 mins| 30 mins |
+  | Modify personal page | 15 mins | 20 mins |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 3</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend meeting | 1 hour | 50 mins |
+  | Write meeting notes | 30 mins | 30 mins |
+  | Research web application development | NA | 1 hour |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 4</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 5</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Document web application development | 30 mins | 1 hour |
+  | Review requirements and fix minor mistakes | 10 mins | 15 mins |
+  | Write scenario | 20 mins | 20 mins |
+  | Fix sidebar and home page | 10 mins | 10 mins |
+  | Split functional requirements as user and system | 15 mins | 20 mins |
+  | Create mockups | 1 hour | 90 mins |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 6-7-8</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 9 (Bayram)</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Research diagrams | 1 hour | 1 hour |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 10</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend meeting | 1 hour | 1 hour |
+  | Fix requirement types | 30 mins | 1 hour |
+  | Rewrite communication plan | 30 mins | 20 mins |
+  | Research react-native | 1 hour | 1 hour |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 11</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Draw user authentication sequence diagrams | 1 hour | 45 mins |
+  | Attend mobile meeting | 1 hour | 2.5 hours |
+  | Setup for mobile development | 1 hour | 2 hours |
+  | Refactor code | 30 mins | 40 mins |
+  | Connect mobile with back end endpoints | 2 hours | 4 hours |
+  | Display book search results | 45 mins | 1 hour |
+  | Create apk file for the mobile | 10 mins | 1 hour |
+  | Create pull requests and forgotten issues | 1 hour | 30 mins|
+  | Write weekly effort | NA | 5 mins |
+</details>
