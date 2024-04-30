@@ -69,3 +69,21 @@ sequenceDiagram
         BookList->>+RegisteredUser: failure
     end
 ```
+
+## 2.2 Creating a post
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %create_post
+    U->>S: createPost(title, content, bookID)
+    S->>DB: Check if book exists
+    DB-->>S: Book exists
+    S->>DB: Check user privileges
+    DB-->>S: Privileges confirmed
+    S->>DB: Save post
+    DB-->>S: Post saved
+    S->>U: Post creation successful
+```
