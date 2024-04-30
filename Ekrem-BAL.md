@@ -40,4 +40,18 @@ Computer Enginnering and Mathematics student at Bogazici University.
  | Wrote functional user requirements|2 hours|
  | Wrote about our decisions| 1 hour|
  | Reviewing issues| 20 mins |
+* ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+* ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ | Study React | 1 hour |
+ | Research on design libraries | 1 hour |
+ | Implemented skeleton code | 1 hour |
+ | Reviewing PRs | 1 hour |
+ | Understand and implement csrf  tokens | 4 hours |
+ | Wikidata search display design | 1 hour |
 
