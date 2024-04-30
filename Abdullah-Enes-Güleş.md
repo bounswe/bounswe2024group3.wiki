@@ -117,5 +117,6 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Display book search results | 45 mins | 1 hour |
   | Create apk file for the mobile | 10 mins | 1 hour |
   | Create pull requests and forgotten issues | 1 hour | 30 mins|
+  | Add missing pages to sidebar | 20 mins | 15 mins |
   | Write weekly effort | NA | 5 mins |
 </details>
