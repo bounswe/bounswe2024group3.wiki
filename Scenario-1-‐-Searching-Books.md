@@ -26,9 +26,23 @@ Alex is a high-end dog groomer. He has extensive amounts of time in a day betwee
 - Alex clicks on search and is shown a list of sci-fi books with at least 4 star user rating.
 
 ## Acceptance Criteria
-- 4.1.2 Search shall include browsing capabilities through categorizations like genres, authors, and new releases, facilitating easier discovery of books.
-- 4.1.3 The system should feature advanced filtering options to refine search results, including by user ratings, languages, publication dates, and availability.
-- 4.2.1 Users shall be able to see the title, cover, number of pages, author, description, publication year, main subject, ISBN-13, and genre of the book.
+
+### System Requirements
+- 4.1.1 The system shall implement a search functionality categorized by genres.
+- 4.2.1 The system shall feature advanced filtering with user ratings.
+
+### User Requirements
+
+- 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
+- 4.2.1 Users shall see the title of the book.
+- 4.2.2 Users shall see the cover of the book.
+- 4.2.3 Users shall see the number of pages of the book.
+- 4.2.4 Users shall see the author of the book.
+- 4.2.5 Users shall see the description of the book.
+- 4.2.6 Users shall see the publication year of the book.
+- 4.2.7 Users shall see the main subject of the book.
+- 4.2.8 Users shall see the ISBN-13 of the book.
+- 4.2.9 Users shall see the genre of the book.
 
 ### Author
 [Esad Yusuf Atik](https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik)
