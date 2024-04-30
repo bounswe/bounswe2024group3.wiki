@@ -55,3 +55,17 @@ sequenceDiagram
     DB-->>S: User information updated
     S->>U: Profile edited successfully
 ```
+
+# 2. Content Interaction
+## 2.1 Bookmark Book Pages
+```mermaid
+sequenceDiagram
+    
+        RegisteredUser->>+BookList: addBook(Book)
+        BookList->>+BookList: getBooks()
+    alt addBook successfull
+        BookList->>+RegisteredUser: success
+    else Book already exists
+        BookList->>+RegisteredUser: failure
+    end
+```
