@@ -100,7 +100,7 @@
 | [Web]: Global state for logged in users                                         | Contr.   |            |             |                |           |          |                |              |         |
 | [Web]: CSRF Token managment                                                     | Contr.   |            |             |                |           |          |                |              |         |
 | [Mobile]: Refactor Code                                                         |          |            |             | Review               |           | Contr.   |                |              |         |
-| [Wiki]: Sequence Diagrams for User Authentication                               |          |            |             |                |           | Contr.   |                |              |         |
+| [Wiki]: Sequence Diagrams for User Authentication                               |          |            |             | Review              |           | Contr.   |                |              |         |
 | Burkay/add wikidata client                                                      |          |            |             |                |           |          |Review       |Contr.  |         |
 | Added requests to the requirements.txt                                          |          |            |             |                |           |          |Review         | Contr.       |         |
 | init api app                                                                    |          |            |Contr.     |                |           |          |Review       |              |         |
