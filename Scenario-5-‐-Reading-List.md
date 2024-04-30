@@ -30,11 +30,19 @@ Emily is passionate about literature and enjoys exploring different genres, with
 8. Emily logs out of the app.
 
 ## Acceptance Criteria
-- 4.1.1: The app should allow Emily to search for books based on genre.
-- 4.2.1: The app should display search results with the title, cover, author, and rating of each book.
-- 2.1.2: The app should allow Emily to customize her profile with preferences such as favorite genres.
-- 2.2.2: The app should enable Emily to follow and interact with other users.
-- 3.4.2: The app should update Emily's homepage with the latest posts from followed users.
+
+### User Requirements
+- 1.2 Registered users shall log in to the system using their username-password or email-password combination.
+- 2.4 Users shall be able to follow and unfollow other users. 
+- 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
+
+### System Requirements
+- 2.1 The system shall maintain and update user profile information and preferences.
+- 2.2 The system shall maintain a database of user relationships, tracking who follows whom and there shall be retrieval of followers and following queries in the database.
+- 3.3 The system shall display posts by the following users on the homepage in the order of the last posted first.
+- 4.1.1 The system shall implement a search functionality categorized by genres.
+
+
 
 ### Author
 [Abdullah Enes Güleş](https://github.com/bounswe/bounswe2024group3/wiki/Abdullah-Enes-Güleş)
