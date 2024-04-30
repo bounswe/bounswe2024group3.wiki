@@ -73,17 +73,41 @@
 |Create Personal Wiki Page                                                       |         |           |               |                |                 |                   |              |                  |Contr.               |
 |Create Personal Wiki Page                                                       |         |           |               |                |                 |                   |Contr.             |                  |                |
 |[Milestone Report]: Create Responsibility Matrix                                |Contr.        |           |Contr.              |                |Contr.                |                   |Review             |Contr.                 |Review               |
-
-
-|[Planning]: Fix & Enhance the communication plan                           |       |           |Review              |                |               |Contr.                    |         |                |              |
-|[Deliverable]: Create the milestone 2                           |       |           |             |Contr.                |               |                   |         |                |              |
-|[Organization]: Task Distribution                           |Review      |           |             |Contr.                |               |                   |         |                |              |
-|[Type]: Take meeting notes for the weak of april 17th                           |       |           |             |               |               |                   |Contr.         |                |              |
-|[Organization]: Decide on teams                          |Contr.      |Contr.       |Contr.          |Contr.         |Contr.          |Contr.          |Contr.         |Contr.          |Contr.         |
-|[Wiki]: Draw Use Case Diagrams                          |       |           |             |Contr.          |Contr.         |Contr.            |Contr.  |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
-|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+| [Planning]: Fix & Enhance the communication plan                                |          |Review      |             |                |           | Contr.   |                |              |         |
+| [Organization]: Task Distribution                                              |Review        |     |             | Contr.         |           |          |                |              |         |
+| [Type]: Take meeting notes for the week of April 17th                           |          |            |             |                |           |          | Contr.         |              |         |
+| [Organization]: Decide on teams                                                 | Contr.   |            |             |Contr.          | Contr.    | Contr.   | Contr.         | Contr.       |         |
+| [Wiki]: Draw sequence diagrams                                                  | Contr.   |            |             |                |           |Review       |                | Contr.       |         |
+| [Wiki]: Draw Class diagrams                                                     | Contr.   | Contr.     |Contr.      |                |           |Review      |                | Contr.       |Contr.    |
+| [Wiki]: Draw Use Case Diagrams                                                  |          |            |             |Contr.      | Contr.    | Contr.   | Contr.         |              |         |
+| [Doc Fix]: Glossary                                                             |          |     |             |Review      |Contr.         |          |                |              |         |
+| [Doc Fix]: Requirements General                                                 |          |       |             |  Contr.      |           | Review   |                |              |         |
+| [Doc Fix]: Incorrect Requirement Types                                          |          |            |             | Contr.                |    | Contr.   |                |              |         |
+| [Doc Fix]: Fixing Requirement Format                                            |   |            |             |                |           |          | Contr.         |              |         |
+| [Doc Fix]: Fixing Content Interactions                                          |          |            |             |Review     |           |          |                | Contr.       |         |
+| [Doc Fix]: Miscellaneous Errors                                                 | Contr.   |            |Review     |                |           |          |                |              |         |
+| [Doc Fix]: Nonfunctional Requirements                                           |          |            |     | Contr.           |           |          |                |   | Review |
+| [Doc Fix]: Scenarios                                                             |          |            |Contr.        | Review        |           |          |                |      |         |
+| [Backend]: Endpoints for register and login                                      |Review   |            |             |                |           |          | Contr.         | Contr.       |         |
+| [Frontend]: Skeleton code for React                                             | Contr.   | Contr.     |             |                |           |          |                |              |         |
+| [Wiki]: Sequence Diagram                                                         | Contr.   |            |             |                |           |          |                |              |         |
+| [Wiki]: Create sequence diagram for bookmarking book pages                       |          |            |             |                |           |          |                | Contr.       |         |
+| [Type]: Take meeting notes for the week of April 25th                           |          |            |             |                |           |   |                |              | Contr.  |
+| Esad/add db models                                                               |          |            |Contr.      |                |           |          |Review      |Review      |         |
+| [Backend]: Write a function that will return books containing a keyword in their title |          |            |             |                |           |          |        | Contr.       |         |
+| [Web]: Simple SVG Manager                                                       |Review   | Contr.     |             |                |           |          |                |              |         |
+| [Web]: Implement Form input component                                           |Review     | Contr.     |             |                |           |          | Contr.         |              |         |
+| [Web]: Global state for logged in users                                         | Contr.   |            |             |                |           |          |                |              |         |
+| [Web]: CSRF Token managment                                                     | Contr.   |            |             |                |           |          |                |              |         |
+| [Mobile]: Refactor Code                                                         |          |            |             |                |           | Contr.   |                |              |         |
+| [Wiki]: Sequence Diagrams for User Authentication                               |          |            |             |                |           | Contr.   |                |              |         |
+| Burkay/add wikidata client                                                      |          |            |             |                |           |          |Review       |Contr.  |         |
+| Added requests to the requirements.txt                                          |          |            |             |                |           |          |Review         | Contr.       |         |
+| init api app                                                                    |          |            |Contr.     |                |           |          |Review       |              |         |
+| init django                                                                     |          |            |Contr.          |                |           |          |Review          |              |         |
+| [Development]: Dockerize the application                                        |       |     |Contr.        |                |           |          | Contr.         | Contr.       |      |
+| [Feature Request]: Implement book search                                        | Contr.   |Review    |             |                |           |          |                |              |         |
+| Ekrem/book search                                                               |Contr.    |Review     |             |                |           |          |        |              |         |
+| [Mobile]: Connect the endpoints                                                 |          |            |             |                |           | Contr.   |                |              |         |
+| [Mobile]: Create release apk file                                               |          |            |             |                |Review     | Contr.   |                |              |         |
+| [Wiki]: Draw sequence diagram for editing profile                               |          | Contr.     |             |                |           |          |                |              |         |
