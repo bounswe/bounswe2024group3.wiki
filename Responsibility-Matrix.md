@@ -99,7 +99,7 @@
 | [Web]: Implement Form input component                                           |Review     | Contr.     |             |                |           |          | Contr.         |              |         |
 | [Web]: Global state for logged in users                                         | Contr.   |            |             |                |           |          |                |              |         |
 | [Web]: CSRF Token managment                                                     | Contr.   |            |             |                |           |          |                |              |         |
-| [Mobile]: Refactor Code                                                         |          |            |             |                |           | Contr.   |                |              |         |
+| [Mobile]: Refactor Code                                                         |          |            |             | Review               |           | Contr.   |                |              |         |
 | [Wiki]: Sequence Diagrams for User Authentication                               |          |            |             |                |           | Contr.   |                |              |         |
 | Burkay/add wikidata client                                                      |          |            |             |                |           |          |Review       |Contr.  |         |
 | Added requests to the requirements.txt                                          |          |            |             |                |           |          |Review         | Contr.       |         |
@@ -112,3 +112,5 @@
 | [Mobile]: Create release apk file                                               |          |            |             |                |Review     | Contr.   |                |              |         |
 | [Wiki]: Draw sequence diagram for editing profile                               |          | Contr.     |             |                |           |          |                |              |         |
 | [Milestone report]: Updating RAM                                |          |      |             |                |Contr.    |          |                |              |Review  |
+| [Mobile]: Skeleton Code for Mobile                                |          |      |             | Contr.                |    |          |                |              |  |
+| [Learning]: Learn the basics of React Native                                |          |      |             | Contr.                |    |          |                |              |  |
