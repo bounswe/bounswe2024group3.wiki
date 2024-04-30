@@ -24,14 +24,20 @@ One day, while searching through the books of A Song of Ice and Fire, Tuğçe se
 ## Actions
  
  * Tuğçe opens the app.
- * Tuğçe navigates to a page she would like to bookmark.
+ * Tuğçe navigates to a post she would like to bookmark.
  * Tuğçe bookmarks the page.
  * Tuğçe navigates back to the home page.
- * Tuğçe navigates to her bookmarked pages.
+ * Tuğçe navigates to her bookmarked posts.
 
 ## Acceptance Criteria
- * 1.2.1 Registered users shall be able to log in to the system using their username/email and password.
- * 3.2.1 Users shall be able to bookmark content for future reference.
+
+### User Requirements
+- 3.2 Users shall bookmark book pages.
+- 3.4.2 Users shall view bookmarks.
+
+### System Requirements
+- 3.2 The system shall provide functionalities for bookmarking, liking/disliking posts, and rating books.
+- 3.4 The system shall enable users to view posts written for a book and by another user from their profile page.
 
 
 
