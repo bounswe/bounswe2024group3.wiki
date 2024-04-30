@@ -112,8 +112,9 @@
 | [Mobile]: Create release apk file                                               |          |            |             |                |Review     | Contr.   |                |              |         |
 | [Wiki]: Draw sequence diagram for editing profile                               |          | Contr.     |             |                |           |          |                |              |         |
 | [Milestone report]: Updating RAM                                |          |      |             |                |Contr.    |          |                |              |Review  |
-| [Mobile]: Skeleton Code for Mobile                                |          |      |             | Contr.                |    |          |                |              |  |
+| [Mobile]: Skeleton Code for Mobile                                |          |      |             | Contr.                |    | Review         |                |              |  |
 | [Learning]: Learn the basics of React Native                                |          |      |             | Contr.                |    |          |                |              |  |
+| [Learning]: Learn the basics of React Native                                |          |      |             |              |    | Contr.            |                |              |  |
 | [Backend]: Implement Signup                                |          |      |      Review       | |    |          |     Contr.           |              |  |
 | [Backend]: Implement Csrf protection at backend                                |          |      |  Review           | |    |          |  Contr.             |              |  |
 | [Backend]: Implement Login at backend  and update user model                              |          |      |    Review         | |    |          |  Contr.           |              | Review |
