@@ -108,7 +108,7 @@
 | [Development]: Dockerize the application                                        |       |     |Contr.        |                |           |          | Contr.         | Contr.       |      |
 | [Feature Request]: Implement book search                                        | Contr.   |Review    |             |                |           |          |                |              |         |
 | Ekrem/book search                                                               |Contr.    |Review     |             |                |           |          |        |              |         |
-| [Mobile]: Connect the endpoints                                                 |          |            |             |                |           | Contr.   |                |              |         |
+| [Mobile]: Connect the endpoints                                                 |          |            |             |  Review              |           | Contr.   |                |              |         |
 | [Mobile]: Create release apk file                                               |          |            |             |                |Review     | Contr.   |                |              |         |
 | [Wiki]: Draw sequence diagram for editing profile                               |          | Contr.     |             |                |           |          |                |              |         |
 | [Milestone report]: Updating RAM                                |          |      |             |                |Contr.    |          |                |              |Review  |
