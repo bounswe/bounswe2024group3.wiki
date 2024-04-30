@@ -40,3 +40,18 @@ sequenceDiagram
     DB-->>S: Session updated
     S->>U: Logout successful
 ```
+## 1.4 Edit Profile 
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %edit_profile
+    U->>S: editProfile(username, email, password)
+    S->>DB: Retrieve user information
+    DB-->>S: User information retrieved
+    S->>DB: Update user information
+    DB-->>S: User information updated
+    S->>U: Profile edited successfully
+```
