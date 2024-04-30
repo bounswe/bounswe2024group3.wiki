@@ -40,10 +40,35 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Attending the meeting| 1 hour |
  | Organizing the requirement assignment| 30 min|
  | Writing & revising nonfunctional requirements| 90 min|
- | | 90 min|
  * ### Week 5
  | Task  | Duration |
  | ------------- | ------------- |
  | Attending the class | 1 hour |
  | Contributing the report (1.d and 3)| 1.5 hour |
+ * ### Week 6
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Preparing for the exam | 4 hours |
+ * ### Week 7
+ * ### Week 8 (Bayram Week)
+* ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending PS & Meeting with TA | 1.5 hours |
+ | Splitting workload and documenting issues | 1 hours |
+ | Attending the meeting| 1 hour |
+ | Checking & formatting requirements| 1 hour |
+* ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ | Study React Native | 3 hours |
+ | Developing the base for mobile| 5 hours |
+ | Attending Demonstration| 1 hour |
+ | Preparing Milestone Report | 2 hours |
+
+
+
+
+
 
