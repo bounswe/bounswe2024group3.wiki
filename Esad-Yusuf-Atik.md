@@ -48,3 +48,23 @@ Hi, I'm Esad. I develop blockchain stuff.
  | Adding old issues to GitHub Projects | 1 hour |
  | Writing scenario  | 30 minutes |
  | Creating the responsibility matrix | 1 hour |
+* ### Week 6
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Preparing for the exam | 2 hours |
+ * ### Week 7
+ * ### Week 8 (Bayram Week)
+* ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+* ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ | Study Django | 1 hour |
+ | Writing ORM DB models | 1 hour |
+ | Adding CORS support | 1 hour |
+ | Reviewing PRs | 1 hour |
+ | Dockerizing the codebase with Docker and Docker Compose | 4 hours |
+ | Deploying the project to DigitalOcean | 1 hour |
