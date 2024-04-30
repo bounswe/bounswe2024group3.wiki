@@ -20,6 +20,7 @@
 - 3.4.3 Users shall view likes made by themselves.
 - 3.4.4 Users shall view likes made by other users for a post.
 - 3.5 Users shall be able to rate books.
+- 3.6 Users shall be able to comment on other user's posts.
 
 **4. Semantic Browsing**
 - 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
