@@ -73,3 +73,17 @@
 |Create Personal Wiki Page                                                       |         |           |               |                |                 |                   |              |                  |Contr.               |
 |Create Personal Wiki Page                                                       |         |           |               |                |                 |                   |Contr.             |                  |                |
 |[Milestone Report]: Create Responsibility Matrix                                |Contr.        |           |Contr.              |                |Contr.                |                   |Review             |Contr.                 |Review               |
+
+
+|[Planning]: Fix & Enhance the communication plan                           |       |           |Review              |                |               |Contr.                    |         |                |              |
+|[Deliverable]: Create the milestone 2                           |       |           |             |Contr.                |               |                   |         |                |              |
+|[Organization]: Task Distribution                           |Review      |           |             |Contr.                |               |                   |         |                |              |
+|[Type]: Take meeting notes for the weak of april 17th                           |       |           |             |               |               |                   |Contr.         |                |              |
+|[Organization]: Decide on teams                          |Contr.      |Contr.       |Contr.          |Contr.         |Contr.          |Contr.          |Contr.         |Contr.          |Contr.         |
+|[Wiki]: Draw Use Case Diagrams                          |       |           |             |Contr.          |Contr.         |Contr.            |Contr.  |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
+|[Doc Fix]: Glossary                           |       |           |             |Review          |Contr.          |                   |        |                |              |
