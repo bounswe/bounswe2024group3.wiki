@@ -11,7 +11,7 @@ Osayi is a software developer who is devoted to his work and loves to work. Osay
 
 ## Goals
 - Osayi wants to share his thoughts on a book.
-- He creates a post about the book.
+- He wants to create a post about the book.
 - He wants to receive book recommendations in comment section of his post.
 
 ## Preconditions
@@ -21,7 +21,7 @@ Osayi is a software developer who is devoted to his work and loves to work. Osay
 ## Actions
 1. Osayi opens our app.
 2. Osayi navigates to the page of the book he just finished reading.
-3. Osayi creates a post the book.
+3. Osayi creates a post about the book.
 5. And Osayi checks back his comment section of his post.
 
 ## Acceptance Criteria
