@@ -118,3 +118,4 @@
 | [Backend]: Implement Signup                                |          |      |      Review       | |    |          |     Contr.           |              |  |
 | [Backend]: Implement Csrf protection at backend                                |          |      |  Review           | |    |          |  Contr.             |              |  |
 | [Backend]: Implement Login at backend  and update user model                              |          |      |    Review         | |    |          |  Contr.           |              | Review |
+| [Project]:Create release                                |          |      |             |              |    | Contr.            |                |              |  |
