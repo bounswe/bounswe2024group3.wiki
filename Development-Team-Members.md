@@ -1,4 +1,4 @@
-## Here are the team members for each development team:
+## Here are the members of each development team:
 
 ### Mobile Development Team:
 * Yusuf Suat Polat
