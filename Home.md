@@ -44,6 +44,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Meeting #6 - 17.03.2024](https://github.com/bounswe/bounswe2024group3/wiki/17.03.24-Meeting-Notes)
 - [Meeting #7 - 18.04.2024](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-7)
 - [Meeting #8 - 25.04.2024](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-8)
+- [Meeting #8 - 02.05.2024](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-9)
 
 
 ## 👥 Who We Are
