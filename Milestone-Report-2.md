@@ -162,7 +162,8 @@ I didn’t face any problems in the design phase nor the implementation phase. T
 | [Wiki](https://github.com/bounswe/bounswe2024group3/issues/87) | Contributed to drawing class diagrams. |
 
 ##  Onur Dilsiz
-|-----------------|
+| Contribution | Details |
+|--------------|---------|
 | [Organization: Decide on Teams](https://github.com/bounswe/bounswe2024group3/issues/85) Coordination and decision on team formation. |
 | [ [Wiki]: Draw Class diagrams](https://github.com/bounswe/bounswe2024group3/issues/87)  I prepared a class diagram using mermaid then, we gathered and fixed it together as a group.  |                                                                                                         		 
 | [[Doc Fix]: Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/issues/95)  I added a compatibility part, I have decided the constraints in nonfunctional requirements. Then, I have added some requirements that I found necessary|
@@ -187,8 +188,9 @@ Created a working release of the app described in this issue: https://github.com
 Contributed to creating the milestone report.
 Reviewed issues.
 
-|Batuhan Solmaz| |
-|-----------------|-|
+## Batuhan Solmaz
+| Contribution | Details |
+|--------------|---------|
 | [Report: Take the meeting notes](https://github.com/bounswe/bounswe2024group3/issues/105) I wrote the meeting note and added to the wiki                                                                                                     	|
 | [Report: Contributed to creating the milestone report.]() I wrote the summary of the project and personal effort                                                                                                     	|
 | [Backend: Contributed to Backend.](https://github.com/bounswe/bounswe2024group3) learned django framework
@@ -199,8 +201,9 @@ Reviewed the code in the backend branch that mt friends wrote.
 | [Diagrams: (https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram) Creating first model of the use case diagrams then reviewed the use case diagram that my friends made	|
 | [Requirements: (https://github.com/bounswe/bounswe2024group3/issues/92) Fixed requirement format that were wrong in our first milestone here:|
 
-| Ahmet Burkay Kınık | |
-|-----------------|-|
+##  Ahmet Burkay Kınık
+| Contribution | Details |
+|--------------|---------|
 | [Milestone Report]() | I contributed to the milestone report by writing part of the tools and processes used for the team, challenges encountered by the backend team, and my personal efforts. |
 | [Backend: Contributed to the backend](https://github.com/bounswe/bounswe2024group3) | I learnt Django Framework and SPARQL. I wrote the book/search endpoint using this two. |
 | [Docker](https://github.com/bounswe/bounswe2024group3/issues/127) | I helped Esad dockerize the application by learning the concepts myself and |
