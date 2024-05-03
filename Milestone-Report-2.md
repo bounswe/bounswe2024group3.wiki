@@ -210,8 +210,9 @@ Reviewed the code in the backend branch that mt friends wrote.
 
 
 
-| Yusuf Suat Polat |-|
-|-----------------|-|
+##  Yusuf Suat Polat
+| Contribution | Details |
+|--------------|---------|
 | [Milestone Report]() | I contributed to the milestone report by writing the part about challenges we met in the mobile team especially in IOS, and my personal efforts. |
 | [Mobile](https://github.com/bounswe/bounswe2024group3/issues/140) | I wrote the code for [Version 0.1](https://github.com/bounswe/bounswe2024group3/commit/84f8753ed2e2cfc31245b3a627c5abf1a97e4d09), which involves the main structure of the pages, their designs and the logic. |
 | [Feedbacks](https://github.com/bounswe/bounswe2024group3/issues/83) | I organized and attended the meeting with TA as the communicator of the  team. And then I interpreted, and splitted the workload of fixing the problems among my teammates, documented in issues.  |
