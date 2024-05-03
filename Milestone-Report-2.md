@@ -155,11 +155,7 @@ I didn’t face any problems in the design phase nor the implementation phase. T
 | [Wiki](https://github.com/bounswe/bounswe2024group3/issues/105) |  I wrote the meeting notes 8 and 9 and added to the wiki. |
 | [Doc Fix](https://github.com/bounswe/bounswe2024group3/issues/95) |  I reviewed the non functional requirements update. |
 | [Wiki](https://github.com/bounswe/bounswe2024group3/issues/87) | Contributed to drawing class diagrams. |
-| [Milestone Report] | I wrote the summary of the project together with Batuhan Solmaz and was with the team during the writing process of the Milestone report. |
-| [Backend](https://github.com/bounswe/bounswe2024group3/issues/137) | I coded and gave the login section in the django code to Batuhan and some parts I was with the team, reviewed some code. |
-| [Wiki](https://github.com/bounswe/bounswe2024group3/issues/105) |  I wrote the meeting notes 8 and 9 and added to the wiki. |
-| [Doc Fix](https://github.com/bounswe/bounswe2024group3/issues/95) |  I reviewed the non functional requirements update. |
-| [Wiki](https://github.com/bounswe/bounswe2024group3/issues/87) | Contributed to drawing class diagrams. |
+
 
 ##  Onur Dilsiz
 | Contribution | Details |
