@@ -72,4 +72,5 @@ Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi Univer
  | Task  | Estimated Duration | Duration |
  | ------------- | ------------- | ------------- |
  | Updated RAM | 1 h | 2 h |
+ | Prepared a presentation | 30 mins | 30 mins |
  | Write weekly effort | 5 min | 5 min |
