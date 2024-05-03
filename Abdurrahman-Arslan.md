@@ -53,3 +53,23 @@ Hi, I'm Arslan. I'm currently studying Computer Engineering at Boğaziçi Univer
  | Attend Meeting 6 | 60 min | 60 min |
  | Review Scenarios | 5 min | 5 min |
  | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 9
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting 7 | 60 min | 60 min |
+ | Update the Glossary | 30 min | 20 min |
+ | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 10
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attend Meeting 8 | 60 min | 60 min |
+ | Redraw the Use Case Diagram | 30 min | 20 min |
+ | Write weekly effort | 5 min | 5 min |
+
+ * ### Week 11
+ | Task  | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Updated RAM | 1 h | 2 h |
+ | Write weekly effort | 5 min | 5 min |
