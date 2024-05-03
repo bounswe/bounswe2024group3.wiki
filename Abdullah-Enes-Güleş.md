@@ -1,4 +1,4 @@
-<img align="right" width="300" height="300" src="https://media.licdn.com/dms/image/D4D03AQG8TLSZCJHSJQ/profile-displayphoto-shrink_800_800/0/1698230589693?e=1714608000&v=beta&t=9MYs8A8q0aQ5iPRq7U_5OZT_C2UtZ07mxbN50TbEM7g">
+<img align="right" width="300" height="300" src="https://media.licdn.com/dms/image/D4D03AQG8TLSZCJHSJQ/profile-displayphoto-shrink_200_200/0/1698230589693?e=1720051200&v=beta&t=rFxFM3iDp5er6YAG7qWjJCTc1GrO-o-E4WUGsXcLTLE">
 
 ## About Me
 Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering student at Boğaziçi University. 
