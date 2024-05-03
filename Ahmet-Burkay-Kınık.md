@@ -55,6 +55,33 @@ Hi, I'm Ahmet Burkay Kınık. I am a senior Computer Engineering student at Boğ
  | Write a summary of the project and the overall status | 30 minutes | 45 minutes |
  | Write weekly effort | 10 minutes | 10 minutes |
 
+ * ### Week 6
+ | Task | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Prepared for the exam | 2 hours | 4 hours |
+ | Review Requirements | 30 minutes | 30 minutes |
+ | Write weekly effort | 5 minutes | 5 minutes |
+
+ * ### Week 7
+
+ * ### Week 8 (Bayram Week)
+
+ * ### Week 9
+ | Task | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attended the group meeting | 2 hours | 1 hour |
+ | Fixed Requirements | 30 minutes | 30 minutes |
+
+ * ### Week 10
+ | Task | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Attended the group meeting | 1 hour | 1 hour |
+ | Learned Django | 1 hour | 1 hour |
+ | Contributed to the backend | 3 hours | 5 hours |
+ | Contributed to the dockerization | 4 hours | 4 hours |
+ | Created a sequence diagram | 30 minutes | 30 minutes |
+ | Contributed to the milestone report | 3 hours | 3 hours |
+
 
 
 
