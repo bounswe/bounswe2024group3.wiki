@@ -48,7 +48,7 @@ cd docker-compose
 And then run
 
 ```sh
-docker-compose up –build -d
+docker-compose HOST_URL='0.0.0.0' docker-compose up --build -d
 ```
 to build and run our project.
 
