@@ -120,3 +120,29 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Add missing pages to sidebar | 20 mins | 15 mins |
   | Write weekly effort | NA | 5 mins |
 </details>
+
+<details>
+  <summary>Week 12</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Researching react-native | 1 hour | 1 hour |
+  | Write weekly effort | NA | 5 mins |
+</details>
+
+<details>
+  <summary>Week 13</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Create navbar in mobile | 1 hour | 2 hours |
+  | Create initial profile screen in mobile| 1 hour | 30 mins |
+  | Implement updating profile in mobile | 1 hour | 1 hour |
+  | Implement viewing profile in mobile | 1 hour | 1 hour |
+  | Introduce a new colour palette | 1.5 hours | 1 hour |
+  | Implement initial feed page in mobile | 2 hours | 1 hour |
+  | Post creation screen in mobile | 2 hours | 2.5 hours |
+  | Troubleshooting Android Studio | 30 mins | 3 hours |
+  | Create pull requests and forgotten issues | 1 hour | 30 mins|
+  | Write weekly effort | NA | 5 mins |
+</details>
