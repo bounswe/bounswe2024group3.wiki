@@ -66,6 +66,17 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Developing the base for mobile| 5 hours |
  | Attending Demonstration| 1 hour |
  | Preparing Milestone Report | 2 hours |
+* ### Week 11
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+* ### Week 12
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 2 hours |
+ | Implementing the mobile app | 10 hours |
+ | Attending the Demonstration | 1 hour |
+
 
 
 
