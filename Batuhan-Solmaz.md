@@ -43,5 +43,39 @@
  | Writing system requirements of functional requirements| 1 hour |       
  | Reviewing and closing issues  | 30 minutes |
  | Writing scenario  | 45 minutes |
+
+
+ * ### Week 5
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Organizing & Attending Meetings | 2 hour |
+ | Writing non-functional requirements| 1 hour |
+ | Researching and writing on DevOps  | 30 minutes |        
+ | Reviewing and closing issues  | 30 minutes |
+ | Adding old issues to GitHub Projects | 1 hour |
+ | Writing scenario  | 30 minutes |
+ | Creating the responsibility matrix | 1 hour |
+
+* ### Week 6
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Preparing for the exam | 4 hours |
+ * ### Week 7
+ * ### Week 8 (Bayram Week)
+* ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+* ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ | Study Django | 1 hour |
+ | Writing views functions | 13 hours |
+ | Adding frontend support | 4 hours |
+ | Reviewing PRs | 1 hour |
+ | Creating models | 4 hours |
+ | rewievs from backend | 3 hour |
+
  
  
