@@ -82,6 +82,16 @@ Hi, I'm Ahmet Burkay Kınık. I am a senior Computer Engineering student at Boğ
  | Created a sequence diagram | 30 minutes | 30 minutes |
  | Contributed to the milestone report | 3 hours | 3 hours |
 
+ * ### Week 11
+ | Task | Estimated Duration | Duration |
+ | ------------- | ------------- | ------------- |
+ | Reviewed backend code | 2 hours | 2 hours |
+ | Implemented create_post endpoint | 1 hour | 2 hours |
+ | Implement create_book endpoint | 2 hours | 2 hours |
+ | Fixed bugs | 0 hours | 3 hours |
+ | Contributed to the milestone report | 2 hours | 2 hours |
+
+
 
 
 
