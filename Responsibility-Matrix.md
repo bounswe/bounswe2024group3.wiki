@@ -119,3 +119,44 @@
 | [Backend]: Implement Csrf protection at backend                                |          |      |  Review           | |    |          |  Contr.             |              |  |
 | [Backend]: Implement Login at backend  and update user model                              |          |      |    Review         | |    |          |  Contr.           |              | Review |
 | [Project]:Create release                                |          |      |             |              |    | Contr.            |                |              |  |
+| [Organization]: Backend Task Specification                                      |          |            | Contr.     |Review     |           |          | Contr.        | Contr.      |        |
+| [Organization]: Frontend Task Specification                                     | Contr.   | Contr.     |            |Review      |           |          |               |             | Contr. |
+| [Organization]: Mobile Task Specification                                       |          |            |            | Contr.        | Contr.    | Contr.   |               |             |        |
+| [Meeting Notes]: 9 May 2024                                                     |          |            |            | Contr.        |           |          |               |             |        |
+| [Organization]: Distributing Non-implementation Tasks                           |          |            |            | Contr.        |           |          |               |             |        |
+| [Web]: Implement FeedCard and Feed page                                         |          | Contr.     |            |Review     |           |          |               |             |        |
+| [Web]: Implement creating post pop up                                           |Review | Contr.     |            |           |           |          |               |             |        |
+| [Backend]: implement create_book function                                       |          |            |            |               |           |          | Contr.        | Contr.      | Contr. |
+| [Backend]: create a create_post endpoint                                        |          |            |            |               |           |          |Review  | Contr.      |        |
+| [Backend]: create add_to_book_list endpoint                                     |          |            |            |               |           |          | Contr.        |Review     |        |
+| Burkay/create book                                                              |          |            |            |               |           |          |Review  | Contr.      |        |
+| [Backend]: Added user profile related functionalities, favorite genres, favorite authors, get user profile, update, delete... |          |            |            |               |           |          | Contr.        |             |        |
+| [Backend]: Create Post Model                                                    |          |            |            |               |           |          | Contr.        |             |        |
+| Burkay/create post                                                              |          |            |            |               |           |          |Review    | Contr.      |        |
+| changed the body format                                                         |          |            |            |               |           |          |Review  | Contr.      |        |
+| [Feature]: Post creation                                                        | Contr.   | Contr.     |            |Review    |           |          |               |             |        |
+| [Backend]: Wrote search posts and user profile                                  |          |            |            |               |           |          | Contr.        |             |        |
+| [Backend]: write following and unfollowing features in backend                  |          |            |            |               |           |          | Contr.        |             |        |
+| [Backend]: write get userProfile in backend                                     |          |            |            |               |           |          | Contr.        |             |        |
+| [Backend]: Write user feed functions in backend                                 |          |            |            |               |           |          | Contr.        |             |        |
+| [Web]: Book Specific Page                                                       |          | Contr.     |            |Review     |           |          |               |             |        |
+| [Backend]: Multiple authors/genres                                              |          |            |            |               |           |          |               | Contr.      |        |
+| [Backend]: Wikidata search not working properly                                 |          |            |            |               |           |          |               | Contr.      |        |
+| fixed the uppercase keywords not working issue                                  |          |            |            |               |           |          |               | Contr.      |        |
+| implemented the create_book endpoint                                            |          |            |            |               |           |          |               | Contr.      |        |
+| [Web]: Implement Search User Functionality                                      |          | Contr.     |            |               |           |          |               |             |        |
+| [Web]: Implement booklist creation                                              | Contr.   |            |            |               |           |          |               |             |        |
+| [Web]: implement add to booklist popup                                          | Contr.   |Review     |            |               |           |          |               |             |        |
+| [Web]: Implement post liking                                                    | Contr.   |            |            |               |           |          |               |             |        |
+| fix bug on post                                                                 |          | Contr.     |            |               |           |          |               |             |        |
+| [Mobile]: Create navbar                                                         |          |            |            |Review    |           | Contr.   |               |             |        |
+| [Mobile]: Profile screen: Updating profile                                      |          |            |            |Review           |           | Contr.   |               |             |        |
+| [Mobile]: Profile screen: User viewing his/her profile                          |          |            |            |Review          |           | Contr.   |               |             |        |
+| [Mobile]: New colour palette and UX improvements                                |          |            |            |Review         |           | Contr.   |               |             |        |
+| [Mobile]: Implement initial feed page and creating posts                        |          |            |            |Review         |           | Contr.   |               |             |        |
+| [Web]: Fix book details page                                                    | Contr.   |Review       |            |               |           |          |               |             |        |
+| [Mobile]: Implement functionality of feed page                                  |          |            |            | Contr.        |           |          |               |             |        |
+| [Mobile]: Implement create post functionality                                   |          |            |            | Contr.        |           |          |               |             |        |
+| [Mobile]: User Browsing Functionality                                           |          |            |            | Contr.        |           |          |               |             |        |
+| [Mobile]: Follow Unfollow Functionality                                         |          |            |            | Contr.        |           |          |               |             |        |
+| [Wiki]: Update personal page                                                    |          |            |            | Contr.        |           |          |               |             |        |
