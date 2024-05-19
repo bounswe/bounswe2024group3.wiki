@@ -56,4 +56,34 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
 
 
 
+* ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the meeting| 1 hour |
+* ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ | Study React | 1 hour |
+ | Research on design libraries | 1 hour |
+ | Implemented skeleton code | 1 hour |
+|Drawing sequence diagram | 30 mins|
+ | Reviewing PRs | 1 hour |
+ | Understand and implement csrf  tokens | 4 hours |
+ | Implemented SVG component | 30 mins |
+
+* ### Week 11
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Meeting | 1 hour |
+ |  Implement creating post pop up | 2 hour |
+ | Implement FeedCard and Feed page| 2 hour |
+ | Understand and implement csrf  tokens | 2 hours |
+ |  Implementing book specific page| 3 hour |
+ |  Implementing User Search and UserCard| 1 hour |
+ | Reviewing PRs | 1 hour |
+
+
+
+
 
