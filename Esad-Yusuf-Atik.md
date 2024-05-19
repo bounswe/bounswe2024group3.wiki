@@ -68,3 +68,7 @@ Hi, I'm Esad. I develop blockchain stuff.
  | Reviewing PRs | 1 hour |
  | Dockerizing the codebase with Docker and Docker Compose | 4 hours |
  | Deploying the project to DigitalOcean | 1 hour |
+* ### Week 11
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Server Maintenance | 1 hour |
