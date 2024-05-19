@@ -160,3 +160,4 @@
 | [Mobile]: User Browsing Functionality                                           |          |            |            | Contr.        |           |          |               |             |        |
 | [Mobile]: Follow Unfollow Functionality                                         |          |            |            | Contr.        |           |          |               |             |        |
 | [Wiki]: Update personal page                                                    |          |            |            | Contr.        |           |          |               |             |        |
+| [Milestone report]: Updating RAM                                                |          |            |            |             |           |Contr.   |               |             |        |
