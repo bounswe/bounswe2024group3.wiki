@@ -54,7 +54,7 @@ Communication will be conducted via online meetings. For more information, refer
 
 
 ## 👥 Who We Are
-- [Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)
+- ~~[Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)~~
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik)
 - [Ekrem Bal](https://github.com/bounswe/bounswe2024group3/wiki/Ekrem-BAL)
 - [Enes Sait Besler](https://github.com/bounswe/bounswe2024group3/wiki/Enes-Sait-Besler)
@@ -71,6 +71,3 @@ Communication will be conducted via online meetings. For more information, refer
 
 ## 📝 Meeting Notes
 - [Meeting #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes)
-
-## 📝 Lab Reports
-- [Lab Report 1](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1)
