@@ -85,7 +85,7 @@
 
 <details><summary><b>Meeting Notes</b> 📋</summary>
   <ul>
-    <li><a href="">Weekly Effort Template</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes">24/08/2024 meeting notes</a></li>
   </ul>
 </details>
 
