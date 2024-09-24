@@ -83,6 +83,13 @@
   </ul>
 </details>
 
+<details><summary><b>Meeting Notes</b> 📋</summary>
+  <ul>
+    <li><a href="">Weekly Effort Template</a></li>
+  </ul>
+</details>
+
+
 
 </body>
 </html>
