@@ -1,7 +1,7 @@
 ## About Me
 Hi, i am Ekrem BAL, 
 
-Computer Enginnering and Mathematics student at Bogazici University.
+Computer Enginnering student at Bogazici University.
 
 
 ## Skills
