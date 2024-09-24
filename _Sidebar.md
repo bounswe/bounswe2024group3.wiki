@@ -3,64 +3,64 @@
 
 <h2><a href="https://github.com/bounswe/bounswe2024group3/wiki">Home</a> 🏠</h2>
 
-<details><summary><b>Research</b> 🔍</summary>
+<!-- Archive Section -->
+<details><summary><b>Archive</b> 📂</summary>
  <ul>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System">git as a VMS</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development">API, Use and Development</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development">Web Application Development</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/DevOps">DevOps</a></li>
+  <li><details><summary><b>Research</b> 🔍</summary>
+   <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/git-as-a-Version-Management-System">git as a VMS</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like">Favorite Repositories</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Wikidata">Wikidata</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/API,-Use-and-Development">API, Use and Development</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Application-Development">Mobile Application Development</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Web-Application-Development">Web Application Development</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/DevOps">DevOps</a></li>
+   </ul>
+  </details></li>
 
- </ul>
-</details>
+  <li><details><summary><b>Project</b> 📑</summary>
+   <ul>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Elicitation-Questions">Elicitation Questions</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Glossary">Glossary</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements">Functional Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements">Nonfunctional Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mockups">Mockups</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix">Responsibility Matrix</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1">Milestone Report 1</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-2">Milestone Report 2</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams">Class Diagram</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram">Use Case Diagram</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Development-Team-Members">Development Team Members</a></li>
+   </ul>
+  </details></li>
 
-<details><summary><b>Project</b> 📑</summary>
- <ul>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Elicitation-Questions">Elicitation Questions</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Glossary">Glossary</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements">Functional Requirements</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements">Nonfunctional Requirements</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mockups">Mockups</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix">Responsibility Matrix</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1">Milestone Report 1</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-2">Milestone Report 2</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams">Class Diagram</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram">Use Case Diagram</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
-  <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Development-Team-Members">Development Team Members</a></li>
-
-
- </ul>
-</details>
-
-<details><summary><b>Scenarios</b> 📖</summary>
-  <ul>
+  <li><details><summary><b>Scenarios</b> 📖</summary>
+   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Searching-Books">Scenario 1 - Searching Books</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2-%E2%80%90-Creating-a-bookmark">Scenario 2 - Create Bookmark</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-3-%E2%80%90-Comments">Scenario 3 - Comments</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Favorite%E2%80%90Books">Scenario 4 - Favorite Books</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Reading-List">Scenario 5 - Reading List</a</li>
-  </ul>
-</details>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Reading-List">Scenario 5 - Reading List</a></li>
+   </ul>
+  </details></li>
 
-<details><summary><b>Meeting Notes</b> 📝</summary>
-  <ul>
+  <li><details><summary><b>Meeting Notes</b> 📝</summary>
+   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/18.02.24-Meeting-Notes">Meeting 1 - 18.02.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/26.02.24-Meeting-Notes">Meeting 2 - 26.02.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/29.02.24-Meeting-Notes">Meeting 3 - 29.02.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/04.03.24-Meeting-Notes">Meeting 4 - 04.03.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/14.03.24-Meeting-Notes">Meeting 5 - 14.03.2024</a></li>
-   <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/17.03.24-Meeting-Notes">Meeting 6 - 17.03.2024</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/17.03.24-Meeting-Notes">Meeting 6 - 17.03.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-7">Meeting 7 - 16.04.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-8">Meeting 8 - 25.04.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-9">Meeting 9 - 02.05.2024</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/09.04.24-Meeting-Notes">Meeting 10 - 09.05.2024</a></li>
-
-  </ul>
+   </ul>
+  </details></li>
+ </ul>
 </details>
-
 <details><summary><b>Personal Pages</b> 🧑‍💼</summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat">Yusuf Suat Polat</a></li>
@@ -82,6 +82,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Personal-Information-Template">Personal Page Template</a></li>
   </ul>
 </details>
+
 
 </body>
 </html>
