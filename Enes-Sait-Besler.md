@@ -15,25 +15,13 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  * ### Week 1
  | Task  | Duration |
  | ------------- | ------------- |
- | Attending the Meeting| 1 hour |
- | Studying git | 1 hour  |
- * ### Week 2
- | Task  | Duration |
- | ------------- | ------------- |
- | Reviewing content of the course| 1 hour |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and created the git part for this. | 15 minutes  |
+ | Taking meet notes during the lab | 30 Minutes  |
+ | Contributing the edit new Wiki page | 15 Minutes  |
+ | Renew my Personel wiki page | 10 Minutes  |
 
-* ### Week 3
- | Task | Duration | 
- | ------------- | ------------- |
- | Attend meeting | 50 mins |
- | Research web application development | 1 hour |
 
-* ### Week 4
- | Task  | Duration |
- | ------------- | ------------- |
- | Organizing & Attending Meetings | 3 hour |
- | Writing non-functional requirements| 1 hour |       
- | Reviewing and closing issues  | 45 minutes |
- | Writing scenario  | 150 minutes |
 
 
