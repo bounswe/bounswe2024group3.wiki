@@ -26,3 +26,12 @@ We discussed the domain with the TA and received some instructions from him. One
 ## W3C Standards
 
 We identified that no one in the group had a proper understanding of what W3C standards are, and we pointed this out.
+
+## Role Distribution
+
+We have a member who failed the course and also we have a new member. So we decided on the new members for roles(Backend, Frontend, Mobile).
+
+## Additional Informations From the Lab(Contains the meeting notes section.)
+
+Organized repository, moved old project under '/archive', and created a new issue template. We edited a new Wiki page and we also made an archive part for the Wiki part. Decided on the meeting time and prepared the communication plan. We decided to continue with the same communicator as the group. We created the new milestones. Also, we edited the sidebar for the report and meeting notes.
+
