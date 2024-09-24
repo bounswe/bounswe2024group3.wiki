@@ -1,15 +1,14 @@
-<img align="right" width="300" height="300" src="https://media.licdn.com/dms/image/D4D03AQG8TLSZCJHSJQ/profile-displayphoto-shrink_200_200/0/1698230589693?e=1720051200&v=beta&t=rFxFM3iDp5er6YAG7qWjJCTc1GrO-o-E4WUGsXcLTLE">
+<img align="right" width="300" height="300" src="https://media.licdn.com/dms/image/v2/D4D03AQE-buu1ZUlPdg/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1724225843190?e=1732752000&v=beta&t=_UQx_1OBoDKXIrgWWW_kbDn1lB6q5l3aGdusVb_B0zo">
 
 ## About Me
-Hello! My name is Abdullah Enes Güleş, and I am a junior Computer Engineering student at Boğaziçi University. 
+Hello! My name is Abdullah Enes Güleş, and I am a senior Computer Engineering student at Boğaziçi University. 
 
-I am passionate about data science and game development within the field of computer science. I have interned as a Unity Developer at Mayadem and as a Data Scientist at Simpplr. 
-
-Currently, I am working as a Software Engineer at Architecht. 
+I am passionate about data science and game development within the field of computer science. I have interned as a Unity Developer at Mayadem and as a Data Scientist at Simpplr. I also worked as a Software Engineer at Architecht last semester.
 
 I enjoy playing basketball and listening to American hip hop and R&B. Additionally, I have a keen interest in gastronomy and cuisines from around the world.
 ## Skills
 * Python
+* JavaScript
 * Java
 * C/C++
 * C#
@@ -17,7 +16,8 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
 * Email - abdullah.gules@std.bogazici.edu.tr
 * Github - [Abdusshh](https://github.com/Abdusshh)
 * LinkedIn - [My page](https://www.linkedin.com/in/abdullah-enes-g%C3%BCle%C5%9F/)
-## Personal Effort
+<details>
+<summary> Personal Effort for CmpE352</summary> 
 <details>
   <summary>Week 1</summary>
   
@@ -145,4 +145,15 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Troubleshooting Android Studio | 30 mins | 3 hours |
   | Create pull requests and forgotten issues | 1 hour | 30 mins|
   | Write weekly effort | NA | 5 mins |
+</details>
+</details>
+## Personal Effort for CmpE451
+<details>
+  <summary>Week 1</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend lab | 1 hour | 2 hours |
+  | Review personal page for wiki  | 15 mins | 30 mins |
+  | Write weekly effort| NA | 5 mins |
 </details>
