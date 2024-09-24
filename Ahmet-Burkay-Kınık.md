@@ -7,12 +7,16 @@ Hi, I'm Ahmet Burkay Kınık. I am a senior Computer Engineering student at Boğ
 * Python
 * C/C++
 * CMake
-* Java
 
 ## Contact
 * Email - ahmet.kinik@std.bogazici.edu.tr
 * Github - [burkaykinik](https://github.com/burkaykinik)
 * LinkedIn - [My page](https://www.linkedin.com/in/aburkaykinik/)
+
+<details>
+<summary>
+My weekly effort table of CMPE352
+</summary>
 
 ## Weekly Effort
  * ### Week 1
@@ -92,7 +96,7 @@ Hi, I'm Ahmet Burkay Kınık. I am a senior Computer Engineering student at Boğ
  | Contributed to the milestone report | 2 hours | 2 hours |
 
 
-
+</details>
 
 
 
