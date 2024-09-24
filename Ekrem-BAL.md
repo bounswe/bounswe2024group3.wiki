@@ -16,7 +16,19 @@ Computer Enginnering and Mathematics student at Bogazici University.
 * Personal Page - [ekrembal.com](https://ekrembal.com/)
 
 ## Personal Effort
-## Weekly Effort
+
+## Weekly Efforts
+ * ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the lab| 2 hours |
+ | Move the old repository to archive | 5 minutes  |
+ | Move the old repository to archive  | 5 minutes  |
+
+
+
+
+## Weekly Efforts from last semester:
  * ### Week 1
  | Task  | Duration |
  | ------------- | ------------- |
