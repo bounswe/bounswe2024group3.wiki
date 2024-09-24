@@ -147,6 +147,7 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Write weekly effort | NA | 5 mins |
 </details>
 </details>
+
 ## Personal Effort for CmpE451
 <details>
   <summary>Week 1</summary>
