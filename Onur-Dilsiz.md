@@ -1,6 +1,6 @@
 
 ## About Me
-Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici University, and I had an exchange semester as a Technical Computer Science student at University of Twente. Currently, I am working as a full-stack software engineer at Intertech. 
+Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici University, and I had an exchange semester as a Technical Computer Science student at University of Twente. I had work experiences as full-stack software engineer at Intertech and OBSS.
 
 ## Skills
 * Java
@@ -13,6 +13,13 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
 * Email - onurdilsiz0@gmail.com
 * Github - [https://github.com/onurdilsiz](https://github.com/onurdilsiz)
 * LinkedIn - [Link to my profile](https://www.linkedin.com/in/onurdilsiz/)
+
+
+
+<details>
+<summary>
+My weekly effort table of CMPE352
+</summary>
 ## Weekly Effort
  * ### Week 1
  | Task  | Duration |
@@ -82,6 +89,8 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  |  Implementing book specific page| 3 hour |
  |  Implementing User Search and UserCard| 1 hour |
  | Reviewing PRs | 1 hour |
+
+</details>
 
 
 
