@@ -71,3 +71,6 @@ Communication will be conducted via online meetings. For more information, refer
 
 ## 📝 Meeting Notes
 - [Meeting #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes)
+
+## 📝 Lab Reports
+- [Lab Report 1](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1)
