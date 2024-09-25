@@ -63,6 +63,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Ahmet Burkay Kınık](https://github.com/bounswe/bounswe2024group3/wiki/Ahmet-Burkay-K%C4%B1n%C4%B1k)
 - [Yusuf Suat Polat](https://github.com/bounswe/bounswe2024group3/wiki/Yusuf-Suat-Polat)
 - [Batuhan Solmaz](https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)
+- [Jorge Velázquez Jiménez](https://github.com/bounswe/bounswe2024group3/wiki/Jorge-Velázquez-Jiménez)
 
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
