@@ -93,6 +93,9 @@
 <details><summary><b>Lab Reports</b> 📋</summary>
   <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1">Lab Report 1</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-2">Lab Report 1</a></li>
+
+
   </ul>
 </details>
 
