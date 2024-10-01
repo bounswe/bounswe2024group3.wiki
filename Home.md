@@ -7,8 +7,6 @@
 ## 📌 General Project Info
 Our project Bibliosearch is dedicated to developing a platform that enables users to express their feelings and opinions on books, organize reading lists and discover engaging book-related content through semantic search functionality.
 
-## 🗣️ Weekly Communication Plan
-Communication will be conducted via online meetings. For more information, refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) page.
 
 ## 📚 Research
 - [Favourite Repositories](https://github.com/bounswe/bounswe2024group3/wiki/Research#here-we-list-some-repositories-that-we-like)
@@ -69,6 +67,9 @@ Communication will be conducted via online meetings. For more information, refer
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
 - [Weekly Effort Template](https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template)
 - [Meeting Notes Template](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-Template)
+
+## 🗣️ Weekly Communication Plan
+Communication will be conducted via online meetings. For more information, refer to the [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) page.
 
 ## 📝 Meeting Notes
 - [Meeting #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes)
