@@ -44,6 +44,6 @@ We discussed the details of the posts and users.
 ---
 
 ### A Post Can Be Written For:
-- **Playlist**: (https://open.spotify.com/playlist/3oAH9FsuQGzqP5hAHiEcFD?si=3546c28e3fef43f8) (Every Spotify playlist has a unique ID)
-- **Song**: (https://open.spotify.com/track/3FijoNKGof7pCn7oddecOQ?si=c80ae4c38d9c4159) (Every song has a unique ID)
-- **Concert**: (https://open.spotify.com/concert/0hYOMTsoTyG734ITuKgoEe?si=1067f07afdf54507) (Every concert has a unique ID)
+- **Playlist**: (https://open.spotify.com/playlist/3oAH9FsuQGzqP5hAHiEcFD?si=3546c28e3fef43f8) Every Spotify playlist has a unique ID.
+- **Song**: (https://open.spotify.com/track/3FijoNKGof7pCn7oddecOQ?si=c80ae4c38d9c4159) Every song has a unique ID.
+- **Concert**: (https://open.spotify.com/concert/0hYOMTsoTyG734ITuKgoEe?si=1067f07afdf54507) Every concert has a unique ID
