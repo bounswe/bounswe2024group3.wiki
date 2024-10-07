@@ -50,6 +50,9 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 - [Meeting #10 - 09.05.2024](https://github.com/bounswe/bounswe2024group3/wiki/09.05.24-Meeting-Notes)
 </details>
 
+## 🛠️ Requirements
+- [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
+- [Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)
 
 ## 👥 Who We Are
 - ~~[Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)~~
