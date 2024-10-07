@@ -22,6 +22,14 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Contributing the edit new Wiki page | 15 Minutes  |
  | Renew my Personel wiki page | 10 Minutes  |
 
+ * ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and created the git part for this. | 10 minutes  |
+ | Taking meet notes during the lab | 30 Minutes  |
+
 
 
 
