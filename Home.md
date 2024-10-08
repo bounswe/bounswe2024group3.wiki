@@ -19,7 +19,7 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 
 ## 🚀 Project
 ### 🎯 [Milestone Report 1 ](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-1)
-### 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary)
+### 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary-Archived)
 ### 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements-Archived)
 - [Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements-Archived)
@@ -49,6 +49,8 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 - [Meeting #9 - 02.05.2024](https://github.com/bounswe/bounswe2024group3/wiki/Meeting-Notes-9)
 - [Meeting #10 - 09.05.2024](https://github.com/bounswe/bounswe2024group3/wiki/09.05.24-Meeting-Notes)
 </details>
+
+## 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary)
 
 ## 🛠️ Requirements
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
