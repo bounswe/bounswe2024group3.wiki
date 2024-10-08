@@ -18,8 +18,8 @@ Maya frequently attends music festivals and enjoys sharing her experiences with 
 
 #### Actions
 1. Maya logs in and clicks on the "Create Post" button.
-2. She writes a post about her favorite music songs in latest concert experiences and uploads images.
-3. Maya tags the post with relevant tags like “Song`,” and “event”.
+2. She writes a post about her favorite music songs in the latest concert experiences and uploads images.
+3. Maya tags the post with relevant tags like “Song” and “event”.
 4. She checks comments in her post.
 
 #### Acceptance Criteria
