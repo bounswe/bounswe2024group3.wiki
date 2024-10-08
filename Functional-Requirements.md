@@ -52,12 +52,11 @@
 - **3.4** The system shall provide functionalities for users to share concert or similar event details in their posts.
 
 ## 4. Music Management and Recommendations
-- **4.1** The system shall provide music recommendations based on user preferences and listening habits.
+- **4.1** The system shall provide music recommendations based on user preferences.
 - **4.2** The system shall provide Spotify embed for users to play music.
 
 ## 5. Donation Management
 - **5.1** The system shall implement a secure mechanism for users to donate to artists.
-- **5.2** The system shall provide transaction history for users who make donations.
 
 ## 6. Playlist Sharing
 - **6.1** The system shall allow users share carefully crafted playlists with other users.
