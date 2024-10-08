@@ -22,7 +22,7 @@
    <ul>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Elicitation-Questions">Elicitation Questions</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Glossary">Glossary</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements">Functional Requirements</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements-Archived">Functional Requirements</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements">Nonfunctional Requirements</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Mockups">Mockups</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix">Responsibility Matrix</a></li>
