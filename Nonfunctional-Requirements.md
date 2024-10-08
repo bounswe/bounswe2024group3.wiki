@@ -7,10 +7,7 @@
  1.1 The system should handle a minimum of 1000 queries per second to accommodate peak usage times.
 </li>
 <li>
- 1.2 Response time for fetching data from the Wikidata API and posting new data to the Wikidata API should not exceed 2 seconds in total.
-</li>
-<li>
-1.3 The system should support 1000 number of concurrent users without exceeding 2 seconds waiting time per request.
+1.2 The system should support 1000 number of concurrent users without exceeding 2 seconds waiting time per request.
 </li>
 
 </details>
