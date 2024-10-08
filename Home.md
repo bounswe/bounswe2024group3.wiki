@@ -56,7 +56,7 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 
 ## Scenarios📖
   
-- [Scenario 1 - Content Creation and Interaction ](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Content-Creation-and-Interaction )
+- [Scenario 1 - Content Creation for a Music ](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Content-Creation-for-a-Music )
 - [Scenario 2 - Donation to the Artist ](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2)
 
 ## 👥 Who We Are
