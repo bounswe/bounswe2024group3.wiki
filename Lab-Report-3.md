@@ -2,15 +2,15 @@
 
 ## Participants
 
-Esad Yusuf Atik
-Ekrem Bal
-Enes Sait Besler
-Onur Dilsiz
-Abdullah Enes Güleş
-Ahmet Burkay Kınık
-Yusuf Suat Polat
-Batuhan Solmaz
-Jorge Velázquez Jiménez
+- Esad Yusuf Atik
+- Ekrem Bal
+- Enes Sait Besler
+- Onur Dilsiz
+- Abdullah Enes Güleş
+- Ahmet Burkay Kınık
+- Yusuf Suat Polat
+- Batuhan Solmaz
+- Jorge Velázquez Jiménez
 
 ## Lab Instructions:
 
@@ -48,10 +48,10 @@ During this lab, we focused on planning the foundational components of the appli
   - Set up the initial mobile project framework.
   - Create the navbar for mobile navigation.
   - Build the login page for user authentication on mobile devices.
-  - Build the register page for new user sign-up on mobile devices.
+  - Build the register page for new user sign-ups on mobile devices.
 
 ### Requirements
-Discussed the requirements created beforehand and completed the requirements that were incomplete.
+  - Discussed the requirements created beforehand and completed the requirements that were incomplete.
 ---
 
 
