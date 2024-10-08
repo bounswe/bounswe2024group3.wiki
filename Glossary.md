@@ -1,0 +1,15 @@
+- Advanced Filtering: Tools that allow users to narrow down search results based on  categories (songs, artists, playlists, events, users).
+- Authentication: The process of verifying a user’s identity, typically through login credentials (username and password).
+- Donation: The process through which users can donate to artists.
+- Engagement: User interactions with posts, include liking, disliking, and commenting.
+- Music Playback: The ability for users to play music directly through the platform, via Spotify Embed.
+- Music Recommendations: Suggestions for music and artists provided to users based on their preferences and viewing history.
+- Post Creation: The action of creating and publishing content, which may include text, images, links, and embedded media.
+- Profile Customization: The ability for users to view and update their profile information and preferences.
+- Secure Authentication: Mechanisms in place to ensure that only authorized users can access their accounts.
+- Secure Donations: The process through which users can donate to artists in a safe and secure manner.
+- Tags: Keywords or labels added to posts to enhance discoverability and categorization.
+- Uptime: The amount of time the system is operational and available for users.
+- User Interface (UI): The visual elements of the platform that users interact with.
+- User Registration: The process by which a user creates an account by providing personal information, such as name, username, email, and password.
+- Wallet Address: A digital address used to receive cryptocurrency donations.
