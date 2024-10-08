@@ -1,4 +1,4 @@
-### Scenario 4: Donation to the Artist 
+### Scenario 2: Donation to the Artist 
 
 #### Persona: **Sam Thompson**
 - **Age:** 32
