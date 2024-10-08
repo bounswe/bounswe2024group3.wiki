@@ -5,12 +5,15 @@
 ### 1.1 Registration
 
 **1.1.1** Users shall register for an account by providing necessary information, including **name**, **username**, **email**, and **password**.
+
 **1.1.2** Users shall choose their user categories.
 
 ### 1.2 Authentication
 
 **1.2.1** Users shall log in to the system using their **username** and **password**.
+
 **1.2.2** Users shall be able to securely **reset their passwords**.
+
 **1.2.3** Users shall be able to log out.
 
 
@@ -23,6 +26,7 @@
 ### 2.2 Following System
 
 **2.2.1** Users shall be able to **follow** and **unfollow** other users.
+
 **2.2.2** Users shall be able to **view their list of followers** and the users they are **following**.
 
 ## 3. Content Creation and Interaction
@@ -30,16 +34,23 @@
 ### 3.1 Post Creation
 
 **3.1.1**  Users shall be able to **create and publish posts** containing text, images, links, and embedded Spotify playlists.
+
 3.1.1.1 Users shall be able to create event posts.
+
 3.1.1.2 Users shall be able to create artist posts.
+
 3.1.1.3 Users shall be able to create song posts.
+
 3.1.1.4 Users shall be able to create playlist posts.
+
 **3.1.2** Users shall be able to **tag their posts** with relevant tags for better discoverability.
 
 ### 3.2 Engagement
 
 **3.2.1** Users shall be able to **like** or **dislike** posts.
+
 **3.2.2** Users shall be able to **comment** on posts made by other users.
+
 **3.2.3** Users shall be able to **view posts**, **likes**, and **comments** made by themselves and other users.
 
 ## 4. Music Management and Recommendations
