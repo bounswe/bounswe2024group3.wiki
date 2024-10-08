@@ -19,7 +19,6 @@
 * Creating scenario mockups.
 * Create a lab report under your wikis reporting what you've done in this lab.
 
-—
 
 ## Discussion
 
