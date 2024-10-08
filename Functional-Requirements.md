@@ -60,7 +60,7 @@
 - **5.2** The system shall provide transaction history for users who make donations.
 
 ## 6. Playlist Sharing
-- **6.1** The system shall allow users to create and share carefully crafted playlists with other users.
+- **6.1** The system shall allow users share carefully crafted playlists with other users.
 - **6.2** The system shall enable embedding of playlists into posts for easy sharing.
 
 ## 7. Event Sharing
