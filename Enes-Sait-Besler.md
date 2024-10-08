@@ -29,6 +29,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Attending the Lab| 2 hours |
  | Helped to create Lab Report and created the git part for this. | 10 minutes  |
  | Taking meet notes during the lab | 30 Minutes  |
+ | Added some functional requirements and changed URLs for archived requirements before the Lab. | 20 Minutes  |
 
 
 
