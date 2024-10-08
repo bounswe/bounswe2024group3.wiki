@@ -1,38 +1,82 @@
-### User Requirements:
+# User Requirements
 
-**1. User Registration and Authentication**
-- 1.1 Users shall register for an account by providing necessary information, which are name, username, email, and password.
-- 1.2 Registered users shall log in to the system using their username-password or email-password combination.
+## 1. User Registration and Authentication
 
-**2. User Profile Management**
-- 2.1 Users shall be able to view their profile information, including name, username, and email.
-- 2.2 Users shall be able to customize their profiles by adding favorite genres, authors, and book lists.
-- 2.3 Users shall be able to view their followers/following lists.
-- 2.4 Users shall be able to follow and unfollow other users. 
+### 1.1 Registration
 
-**3. Content Interaction**
-- 3.1 Users shall create and publish short posts related to the specified book.
-- 3.2 Users shall bookmark book pages.
-- 3.3 Users shall be able to like or dislike posts.
-- 3.4 Users shall view posts, bookmarks, and likes made by themselves and other users.
-- 3.4.1 Users shall view posts.
-- 3.4.2 Users shall view bookmarks.
-- 3.4.3 Users shall view likes made by themselves.
-- 3.4.4 Users shall view likes made by other users for a post.
-- 3.5 Users shall be able to rate books.
-- 3.6 Users shall be able to comment on other user's posts.
+**1.1.1** Users shall register for an account by providing necessary information, including **name**, **username**, **email**, and **password**.
+**1.1.2** Users shall choose their user categories.
 
-**4. Semantic Browsing**
-- 4.1 Users shall search for a book from a search bar. This search shall return a list of semantically similar book results.
-- 4.2.1 Users shall see the title of the book.
-- 4.2.2 Users shall see the cover of the book.
-- 4.2.3 Users shall see the number of pages of the book.
-- 4.2.4 Users shall see the author of the book.
-- 4.2.5 Users shall see the description of the book.
-- 4.2.6 Users shall see the publication year of the book.
-- 4.2.7 Users shall see the main subject of the book.
-- 4.2.8 Users shall see the ISBN-13 of the book.
-- 4.2.9 Users shall see the genre of the book.
+### 1.2 Authentication
+
+**1.2.1** Users shall log in to the system using their **username** and **password**.
+**1.2.2** Users shall be able to securely **reset their passwords**.
+**1.2.3** Users shall be able to log out.
+
+
+## 2. User Profile Management
+
+### 2.1 Profile Customization
+
+**2.1.1** Users shall be able to **view** and **update** their profile information, including their name, username, email, and selected user categories.
+
+### 2.2 Following System
+
+**2.2.1** Users shall be able to **follow** and **unfollow** other users.
+**2.2.2** Users shall be able to **view their list of followers** and the users they are **following**.
+
+## 3. Content Creation and Interaction
+
+### 3.1 Post Creation
+
+**3.1.1**  Users shall be able to **create and publish posts** containing text, images, links, and embedded Spotify playlists.
+3.1.1.1 Users shall be able to create event posts.
+3.1.1.2 Users shall be able to create artist posts.
+3.1.1.3 Users shall be able to create song posts.
+3.1.1.4 Users shall be able to create playlist posts.
+**3.1.2** Users shall be able to **tag their posts** with relevant tags for better discoverability.
+
+### 3.2 Engagement
+
+**3.2.1** Users shall be able to **like** or **dislike** posts.
+**3.2.2** Users shall be able to **comment** on posts made by other users.
+**3.2.3** Users shall be able to **view posts**, **likes**, and **comments** made by themselves and other users.
+
+## 4. Music Management and Recommendations
+
+### 4.1 Music and Artist Recommendations
+
+**4.1.1** Users shall see **music and artist recommendations** based on the music or artist they are viewing.
+
+### 4.2 Music Playback
+
+**4.1.2** Users shall be able to **play music** directly through embedded Spotify players within the platform.
+
+## 5. Donation Management
+
+### 5.1 Secure Donations
+
+**5.1.1** Users shall be able to securely **donate to artists** through the platform.
+**5.1.2** Users shall be able to enter their wallet addresses
+
+
+## 6. Semantic Browsing
+
+### 6.1 Genre and Style Search
+
+**6.1.1** Users shall be able to **search for music** categorized by genres and music styles.
+
+### 6.2 User and Artist Search
+
+**6.2.1** Users shall be able to **search for artists and other users** to connect with them.
+
+### 6.3 Advanced Filtering
+
+**6.3.1** Users shall be able to **filter content** based on categories (**songs**, **artists**, **playlists**, **events**, **users** ).
+
+### 6.4 Tag and Popularity Filters
+
+**6.4.1** Users shall be able to apply advanced filters using **tags** and **popularity metrics**.
 
 
 # System Requirements
