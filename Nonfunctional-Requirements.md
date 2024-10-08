@@ -20,7 +20,7 @@
  2.1 The user interface should be intuitive and easy to navigate for users with different levels of technical knowledge.
 </li>
 <li>
- 2.2 The system should provide clear, readable, and concise information extracted from Wikidata.
+ 2.2 The system should provide clear, readable, and concise information extracted from Spotify.
 </li>
 </ul>
 </details>
