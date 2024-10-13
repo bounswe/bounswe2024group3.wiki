@@ -39,7 +39,8 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Helped to create Lab Report and added it to the git. | 10 minutes  |
  | Taking meet notes during the lab and creating action items | 30 Minutes  |
  | For the mobile team I communicated with my teammate and created some issues for the roadplan. | 20 Minutes  |
- | Created a mockup scenario and adjusted requirements for this scenario. | 20 Minutes  |
+ | Created and edited a mockup scenario and adjusted requirements for this scenario. | 30 Minutes  |
+ | Created another mockup scenario and adjusted requirements for this scenario. | 40 Minutes  |
 
 
 
