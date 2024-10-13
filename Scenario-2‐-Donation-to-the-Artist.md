@@ -30,8 +30,6 @@ Sam is a music teacher who enjoys discovering indie artists. He often donates to
 
 #### Mockups
 
-![Main Page](https://github.com/user-attachments/assets/20c13b61-13ac-433d-abd6-becf834fdeb7)
-
 ![Main Page Logged](https://github.com/user-attachments/assets/cbd2ad50-a5f5-4388-a96c-875116b015fd)
 
 ![Searched Artist](https://github.com/user-attachments/assets/888b95e4-0162-4336-9997-66ddcb022e62)
