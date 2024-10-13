@@ -1,5 +1,3 @@
-### Scenario 1: Content Creation for a Music
-
 <img src="https://github.com/user-attachments/assets/ac972673-cb71-4fd5-b9b1-7e2557f58471" width="300px" />
 
 #### Persona: **Maya Lopez**
