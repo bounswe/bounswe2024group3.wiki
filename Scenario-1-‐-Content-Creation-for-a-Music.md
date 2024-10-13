@@ -1,4 +1,4 @@
-### Scenario 3: Content Creation for a Music
+### Scenario 1: Content Creation for a Music
 
 <img src="https://github.com/user-attachments/assets/ac972673-cb71-4fd5-b9b1-7e2557f58471" width="300px" />
 
@@ -12,7 +12,7 @@ Maya frequently attends music festivals and enjoys sharing her experiences with 
 
 #### Goals
 - Maya wants to create posts about a Music song.
--.Maya loves some specific genres so she wants to add tags and images to her posts
+- Maya loves some specific genres so she wants to add tags and images to her posts
 
 #### Preconditions
 - Maya is registered and logged into the platform.
