@@ -27,3 +27,14 @@ Emma is a music enthusiast and a graphic designer who loves to share music playl
 
 - **User Requirements:**
 - Users shall be ablo to register and login to the system securely.
+
+### Mockups
+![Main Page](https://github.com/user-attachments/assets/73cb9399-329e-4cbc-a6a6-c82792f7f7b5)
+
+![LoginOrRegisterMenu](https://github.com/user-attachments/assets/d2ef5d4f-97ea-437c-b5c6-a4dc7066da0d)
+
+![RegisterMenu](https://github.com/user-attachments/assets/dc24ac72-3345-42d5-b448-472b12d06765)
+
+![LoginMenu](https://github.com/user-attachments/assets/f0eb542c-25c5-4453-8b29-15fc1b06efb8)
+
+![Main Page Logged](https://github.com/user-attachments/assets/377d9bf9-82fd-469d-8acc-e768bad8445b)
