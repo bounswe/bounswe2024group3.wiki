@@ -31,6 +31,16 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Taking meet notes during the lab | 30 Minutes  |
  | Added some functional requirements and changed URLs for archived requirements before the Lab. | 20 Minutes  |
 
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and added it to the git. | 10 minutes  |
+ | Taking meet notes during the lab and creating action items | 30 Minutes  |
+ | For the mobile team I communicated with my teammate and created some issues for the roadplan. | 20 Minutes  |
+ | Created a mockup scenario and adjusted requirements for this scenario. | 20 Minutes  |
+
 
 
 
