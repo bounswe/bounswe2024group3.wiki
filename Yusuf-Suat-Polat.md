@@ -9,22 +9,45 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
 * SQL
 ## Contact
 * Email - yusuf.polat1@std.bogazici.edu.tr
-* Github - [YSP](https://github.com/carmend)
+* Github - [YSP](https://github.com/yspolatt)
 * LinkedIn - [My page](https://www.linkedin.com/in/yusufsuatp/)
-## Personal Effort
-## Weekly Effort
- * ### Week 1
+# Personal Efforts
+* ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attend Class| 1 hour |
+ | Attend Lab | 2 hours  |
+* ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attended class| 1 hour |
+ | Attended lab | 2 hours  |
+ | Contributed to requirements | 1 hours  |
+ | Wrote glossary and helped wiki organization | 1 hours  |
+* ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attended class| 1 hour |
+ | Attended lab | 2 hours  |
+ | Renewed personal page & efforts | 30 minutes  |
+<details>
+<summary> Personal Effort for CmpE352</summary>
+
+* ### Week 1
  | Task  | Duration |
  | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
  | Studying git | 1 hour  |
  | Contributing the Wiki Section (Meeting Notes, Personal Page, Sidebar...) | 2 hours  |
+
  * ### Week 2
  | Task  | Duration |
  | ------------- | ------------- |
  | Attending the class| 2 hours |
  | Creating the issue template | 1 hour |
  | Reviewing past content of the course| 2 hours |
+ 
+
  * ### Week 3
  | Task  | Duration |
  | ------------- | ------------- |
@@ -76,8 +99,8 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Attending Meeting | 2 hours |
  | Implementing the mobile app | 10 hours |
  | Attending the Demonstration | 1 hour |
-
-
+</details>
+</details>
 
 
 
