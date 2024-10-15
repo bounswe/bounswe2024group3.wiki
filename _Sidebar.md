@@ -30,7 +30,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Milestone-Report-2">Milestone Report 2</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams">Class Diagram</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram">Use Case Diagram</a></li>
-    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams">Sequence Diagrams</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams-Archive">Sequence Diagrams</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Development-Team-Members">Development Team Members</a></li>
    </ul>
   </details></li>
