@@ -101,3 +101,22 @@ sequenceDiagram
     DB-->>S: Post saved
     S->>U: Post creation successful
 ```
+
+## 2.2 Liking a post
+```mermaid
+
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %like_post
+    U->>S: likePost(postId)
+    S->>DB: Check if post exists
+    DB-->>S: Post exists
+    S->>DB: Check if user has already liked the post
+    DB-->>S: User has not liked the post
+    S->>DB: Register the like
+    DB-->>S: Like registered
+    S->>U: Post liked successfully
+```
