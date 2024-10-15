@@ -120,3 +120,41 @@ sequenceDiagram
     DB-->>S: Like registered
     S->>U: Post liked successfully
 ```
+
+# 3. User Interaction
+## 3.1 Follow User
+```mermaid
+
+ sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %follow_user
+    U->>S: followUser(targetUserId)
+    S->>DB: Check if target user exists
+    DB-->>S: Target user exists
+    S->>DB: Check if already following
+    DB-->>S: Not following
+    S->>DB: Save follow relationship
+    DB-->>S: Follow relationship saved
+    S->>U: Follow successful
+```
+
+## 3.2 Unfollow User
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %unfollow_user
+    U->>S: unfollowUser(targetUserId)
+    S->>DB: Check if target user exists
+    DB-->>S: Target user exists
+    S->>DB: Check if currently following
+    DB-->>S: Following
+    S->>DB: Remove follow relationship
+    DB-->>S: Follow relationship removed
+    S->>U: Unfollow successful
+```
