@@ -56,6 +56,9 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 - [Functional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Functional-Requirements)
 - [Nonfunctional Requirements](https://github.com/bounswe/bounswe2024group3/wiki/Nonfunctional-Requirements)
 
+## Design Diagrams
+- [Sequence Diagrams ](https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams)
+
 ## Scenarios📖
   
 - [Scenario 1 - Content Creation for a Music ](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-1-%E2%80%90-Content-Creation-for-a-Music )
