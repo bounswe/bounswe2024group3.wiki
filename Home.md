@@ -89,7 +89,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Meeting #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes)
 - [Meeting #2 - 01.10.2024](https://github.com/bounswe/bounswe2024group3/wiki/01.10.24-Meeting-Notes)
 - [Meeting #3 - 08.10.2024](https://github.com/bounswe/bounswe2024group3/wiki/08.10.24-Meeting-Notes)
-- [Meeting #3 - 15.10.2024](https://github.com/bounswe/bounswe2024group3/wiki/15.10.24-Meeting-Notes)
+- [Meeting #4 - 15.10.2024](https://github.com/bounswe/bounswe2024group3/wiki/15.10.24-Meeting-Notes)
 
 ## 📝 Lab Reports
 - [Lab Report 1](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1)
