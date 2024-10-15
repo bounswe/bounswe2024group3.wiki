@@ -88,6 +88,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes">24/09/2024 meeting notes</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/01.10.24-Meeting-Notes">01/10/2024 meeting notes</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/08.10.24-Meeting-Notes">08/10/2024 meeting notes</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/15.10.24-Meeting-Notes">15/10/2024 meeting notes</a></li>
   </ul>
 </details>
 
@@ -96,6 +97,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1">Lab Report 1</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-2">Lab Report 2</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-3">Lab Report 3</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-4">Lab Report 4</a></li>
 
 
   </ul>
