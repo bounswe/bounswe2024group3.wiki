@@ -38,6 +38,6 @@
 * Discussed the implementation deadline of the backend team so that the frontend and mobile teams can allocate their time accordingly.
 
 Created issues for diagrams:
- [[Wiki]: Draw use case diagram #285](https://github.com/bounswe/bounswe2024group3/issues/285)
- [[Wiki]: Create Sequence Diagrams #283](https://github.com/bounswe/bounswe2024group3/issues/283)
- [[Wiki]: Draw Class diagram #286](https://github.com/bounswe/bounswe2024group3/issues/286)
+* [[Wiki]: Draw use case diagram #285](https://github.com/bounswe/bounswe2024group3/issues/285)
+* [[Wiki]: Create Sequence Diagrams #283](https://github.com/bounswe/bounswe2024group3/issues/283)
+* [[Wiki]: Draw Class diagram #286](https://github.com/bounswe/bounswe2024group3/issues/286)
