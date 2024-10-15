@@ -55,6 +55,34 @@ sequenceDiagram
     DB-->>S: User information updated
     S->>U: Profile edited successfully
 ```
+
+## 1.5 Forget Password 
+```mermaid
+
+
+
+
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+    participant M as Mail Server
+
+    %forget_password
+    U->>S: forgetPassword(email)
+    S->>DB: Check if email exists
+    DB-->>S: Email found
+    S->>M: Send password reset link to email
+    M-->>U: Password reset link sent
+
+    Note over U: User clicks on the reset link
+    U->>S: resetPassword(newPassword, token)
+    S->>DB: Validate reset token
+    DB-->>S: Token valid
+    S->>DB: Update password
+    DB-->>S: Password updated
+    S->>U: Password reset successful
+```
 # 2. Content Interaction
 ## 2.1 Creating a post
 ```mermaid
