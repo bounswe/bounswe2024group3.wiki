@@ -65,6 +65,7 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 - [Scenario 2 - Donation to the Artist ](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-2%E2%80%90-Donation-to-the-Artist)
 - [Scenario 3 - Login and Register ](https://github.com/bounswe/bounswe2024group3/wiki/Scenerio-3)
 - [Scenario 4 - Follows Artists and Users to Enhance the Music Experience](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-4-%E2%80%90-Follows-Artists-and-Users-to-Enhance-the-Music-Experience)
+- [Scenario 5 - Content Filtering and Interaction](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Content-Filtering-and-Interaction)
 ## 👥 Who We Are
 - ~~[Abdurrahman Aslan](https://github.com/bounswe/bounswe2024group3/wiki/Abdurrahman-Arslan)~~
 - [Esad Yusuf Atik](https://github.com/bounswe/bounswe2024group3/wiki/Esad-Yusuf-Atik)
