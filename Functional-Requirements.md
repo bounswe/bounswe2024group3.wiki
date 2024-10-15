@@ -68,6 +68,7 @@
 ### 5.1 Secure Donations
 
 **5.1.1** Users shall be able to securely **donate to artists** through the platform.
+
 **5.1.2** Users shall be able to enter their wallet addresses
 
 
