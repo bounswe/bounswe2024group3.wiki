@@ -55,3 +55,21 @@ sequenceDiagram
     DB-->>S: User information updated
     S->>U: Profile edited successfully
 ```
+# 2. Content Interaction
+## 2.1 Creating a post
+```mermaid
+sequenceDiagram
+    actor U as User
+    participant S as System
+    participant DB as Database
+
+    %create_post
+    U->>S: createPost()
+    S->>DB: Check if  exists
+    DB-->>S: * exists
+    S->>DB: Check user privileges
+    DB-->>S: Privileges confirmed
+    S->>DB: Save post
+    DB-->>S: Post saved
+    S->>U: Post creation successful
+```
