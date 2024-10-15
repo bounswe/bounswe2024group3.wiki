@@ -25,7 +25,7 @@
 ## Discussion
 
 
-* Discussed the project’s specifics and finalized the general structure so we can start with the diagrams and implementation.
+* Discussed the project’s specifics and finalized the general structure so we could start with the diagrams and implementation.
  
 * Discussed whether to have nested comments. After noticing how hard it would be for the frontend team, we decided not to.
 
