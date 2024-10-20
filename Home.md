@@ -58,6 +58,7 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 
 ## Design Diagrams
 - [Sequence Diagrams ](https://github.com/bounswe/bounswe2024group3/wiki/Sequence-Diagrams)
+- [Class Diagrams ](https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams)
 
 ## Scenarios📖
   
