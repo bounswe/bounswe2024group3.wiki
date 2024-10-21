@@ -42,6 +42,14 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Created and edited a mockup scenario and adjusted requirements for this scenario. | 30 Minutes  |
  | Created another mockup scenario and adjusted requirements for this scenario. | 40 Minutes  |
 
+ * ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and added it to the git. | 10 minutes  |
+ | Taking meet notes during the lab and creating action items | 30 Minutes  |
+
 
 
 
