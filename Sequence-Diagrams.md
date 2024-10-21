@@ -87,17 +87,27 @@ sequenceDiagram
 ## 2.1 Creating a post
 ```mermaid
 sequenceDiagram
-    actor U as User
-    participant S as System
-    participant DB as Database
+    actor User
+    participant System
+    participant Database
 
-    %create_post
-    U->>S: createPost(content, images[], links[], tags[], id, Date)
-    S->>DB: Check user privileges
-    DB-->>S: Privileges confirmed
-    S->>DB: Save post
-    DB-->>S: Post saved
-    S->>U: Post creation successful
+    %% Create Post Process
+    User->>+System: createPost(content, images[], links[], tags[])
+    System->>+Database: CheckUserPrivileges(userId)
+    Database-->>-System: PrivilegesConfirmed
+    alt Privileges Not Confirmed
+        System-->>-User: Error - Insufficient Privileges
+    else Privileges Confirmed
+        System->>+Database: SavePost(content, images[], links[], tags[], userId, timestamp)
+        alt Save Successful
+            Database-->>-System: PostSaved(postId)
+            System-->>-User: Success - Post Created (postId)
+        else Save Failed
+            Database-->>-System: Error - Save Failed
+            System-->>-User: Error - Post Creation Failed
+        end
+    end
+
 ```
 
 ## 2.2 Liking a post
@@ -122,13 +132,18 @@ sequenceDiagram
 ## 2.3 Bookmark Posts
 ```mermaid
 sequenceDiagram
-    
-        RegisteredUser->>+Post: addPost(Post)
-        Post->>+Post: getPost()
-    alt addPost successful
-        PostList->>+RegisteredUser: success
-    else Post already exists
-        Post->>+RegisteredUser: failure
+    participant RegisteredUser
+    participant BookmarkService
+    participant Post
+
+    RegisteredUser->>+BookmarkService: bookmarkPost(postId)
+    BookmarkService->>+Post: getPost(postId)
+    alt Post exists
+        Post-->>-BookmarkService: postDetails
+        BookmarkService->>+BookmarkService: addBookmark(userId, postId)
+        BookmarkService-->>-RegisteredUser: success
+    else Post does not exist
+        BookmarkService-->>-RegisteredUser: failure (Post not found)
     end
 ```
 
