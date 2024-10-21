@@ -119,6 +119,19 @@ sequenceDiagram
     S->>U: Post liked successfully
 ```
 
+## 2.3 Bookmark Posts
+```mermaid
+sequenceDiagram
+    
+        RegisteredUser->>+Post: addPost(Post)
+        Post->>+Post: getPost()
+    alt addPost successful
+        PostList->>+RegisteredUser: success
+    else Post already exists
+        Post->>+RegisteredUser: failure
+    end
+```
+
 # 3. User Interaction
 ## 3.1 Follow User
 ```mermaid
