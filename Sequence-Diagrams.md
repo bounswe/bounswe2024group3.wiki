@@ -92,21 +92,24 @@ sequenceDiagram
     participant Database
 
     %% Create Post Process
-    User->>+System: createPost(content, images[], links[], tags[])
-    System->>+Database: CheckUserPrivileges(userId)
-    Database-->>-System: PrivilegesConfirmed
+    User->>System: createPost(content, images[], links[], tags[])
+    activate System
+    System->>Database: CheckUserPrivileges(userId)
+    activate Database
+    Database-->>System: PrivilegesConfirmed
+    deactivate Database
     alt Privileges Not Confirmed
-        System-->>-User: Error - Insufficient Privileges
+        System-->>User: Error - Insufficient Privileges
+        deactivate System
     else Privileges Confirmed
-        System->>+Database: SavePost(content, images[], links[], tags[], userId, timestamp)
-        alt Save Successful
-            Database-->>-System: PostSaved(postId)
-            System-->>-User: Success - Post Created (postId)
-        else Save Failed
-            Database-->>-System: Error - Save Failed
-            System-->>-User: Error - Post Creation Failed
-        end
+        System->>Database: SavePost(content, images[], links[], tags[], userId, timestamp)
+        activate Database
+        Database-->>System: PostSaved(postId)
+        deactivate Database
+        System-->>User: Success - Post Created (postId)
+        deactivate System
     end
+
 
 ```
 
