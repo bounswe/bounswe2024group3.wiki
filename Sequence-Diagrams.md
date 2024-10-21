@@ -87,28 +87,17 @@ sequenceDiagram
 ## 2.1 Creating a post
 ```mermaid
 sequenceDiagram
-    actor User
-    participant System
-    participant Database
+    actor U as User
+    participant S as System
+    participant DB as Database
 
-    %% Create Post Process
-    User->>System: createPost(content, images[], links[], tags[])
-    activate System
-    System->>Database: CheckUserPrivileges(userId)
-    activate Database
-    Database-->>System: PrivilegesConfirmed
-    deactivate Database
-    alt Privileges Not Confirmed
-        System-->>User: Error - Insufficient Privileges
-        deactivate System
-    else Privileges Confirmed
-        System->>Database: SavePost(content, images[], links[], tags[], userId, timestamp)
-        activate Database
-        Database-->>System: PostSaved(postId)
-        deactivate Database
-        System-->>User: Success - Post Created (postId)
-        deactivate System
-    end
+    %create_post
+    U->>S: createPost(content, images[], links[], tags[], id, Date)
+    S->>DB: Check user privileges
+    DB-->>S: Privileges confirmed
+    S->>DB: Save post
+    DB-->>S: Post saved
+    S->>U: Post creation successful
 
 
 ```
