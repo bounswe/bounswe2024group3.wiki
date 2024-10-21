@@ -47,8 +47,9 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | ------------- | ------------- |
  | Attending the Lecture| 1 hour |
  | Attending the Lab| 2 hours |
- | Helped to create Lab Report and added it to the git. | 10 minutes  |
+ | Helped to create Lab Report and added it to the git. | 20 minutes  |
  | Taking meet notes during the lab and creating action items | 30 Minutes  |
+ | Created sequence diagrams about creating a post, and bookmarking, | 30 Minutes  |
  | Initialized the mobile project with the Expo and Made implementations on added App.tsx, post card component, Spotify embed component, post page, mock posts. Added react-native-webview package and updated package.json file. | 7 hours |
 
 
