@@ -92,9 +92,7 @@ sequenceDiagram
     participant DB as Database
 
     %create_post
-    U->>S: createPost()
-    S->>DB: Check if  exists
-    DB-->>S: * exists
+    U->>S: createPost(content, images[], links[], tags[], id, Date)
     S->>DB: Check user privileges
     DB-->>S: Privileges confirmed
     S->>DB: Save post
