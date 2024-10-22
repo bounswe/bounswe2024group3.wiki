@@ -32,3 +32,19 @@ Maya frequently attends music festivals and enjoys sharing her experiences with 
   - 1.2.1 Users shall log in to the system using their username and password.
   - 3.1.1.3 Users shall be able to create song posts.
   - 3.2.2 Users shall be able to comment on posts made by other users.
+
+#### Mockups
+![Main Page](https://github.com/user-attachments/assets/9ff4ccec-c242-4693-9cc8-ff5b846e1e79)
+
+![LoginMenu](https://github.com/user-attachments/assets/07a22fff-40a8-4ddd-8c34-1d397409c9bf)
+
+![Main Page Logged (1)](https://github.com/user-attachments/assets/d242cb58-2246-4b8f-b275-0922dc6442c0)
+
+![New Post](https://github.com/user-attachments/assets/45fad45e-a4e0-4f05-9ff8-d8d8900f2a37)
+
+![New Post Example](https://github.com/user-attachments/assets/40d0b6e6-5636-4d7b-adb3-23ec705734e0)
+
+![Post](https://github.com/user-attachments/assets/f25cb82f-dff0-464e-81df-ca8f97e081e5)
+
+
+
