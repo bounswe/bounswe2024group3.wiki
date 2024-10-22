@@ -34,7 +34,7 @@ Sam is a music teacher who enjoys discovering indie artists. He often donates to
 
 ![Searched Artist](https://github.com/user-attachments/assets/888b95e4-0162-4336-9997-66ddcb022e62)
 
-![Artist Profile](https://github.com/user-attachments/assets/25d3d0e9-9de8-418c-ba33-fe183b54b433)
+![Artist Profile (2)](https://github.com/user-attachments/assets/e930f060-b7d9-4dc8-80c7-9d2dc0a15926)
 
 ![Donation Confirmed](https://github.com/user-attachments/assets/ce75cbc1-7719-481d-9a53-4016af7e9240)
 
