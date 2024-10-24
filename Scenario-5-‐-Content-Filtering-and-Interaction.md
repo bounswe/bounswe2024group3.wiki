@@ -36,3 +36,19 @@ Emre loves exploring new music and interacting with other music enthusiasts. He 
   - 3.2.2 Users shall be able to comment on posts made by other users.
   - 6.3.1 Users shall be able to filter content based on categories (songs, artists, playlists, events, users ).
   - 6.4.1 Users shall be able to apply advanced filters using tags and popularity metrics.
+
+### Mockups
+![Main Page Logged (2)](https://github.com/user-attachments/assets/2b5a7f54-36fc-436b-bf5e-df5daea72f51)
+
+![Feed Page](https://github.com/user-attachments/assets/99dcf4cd-796d-41ac-b16b-8537e81ff3c7)
+
+![Feed With filters Page](https://github.com/user-attachments/assets/932cda37-172d-4266-bd74-8d3b63a7f729)
+
+![Post (1)](https://github.com/user-attachments/assets/2c1a3155-4870-4245-a661-106d8d96c61b)
+
+![PostLikked](https://github.com/user-attachments/assets/7d895e9c-c446-4000-967e-398f510746f9)
+
+![New Comment](https://github.com/user-attachments/assets/7ce759d6-c3c6-4666-a595-9009d95347e5)
+
+![PostCommented](https://github.com/user-attachments/assets/887d60a0-4d3b-4544-912a-41b85def0378)
+
