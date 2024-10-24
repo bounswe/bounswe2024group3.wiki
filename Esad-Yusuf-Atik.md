@@ -21,6 +21,28 @@ Hi, I'm Esad. I develop blockchain stuff.
  * ### Week 1
  | Task  | Duration |
  | ------------- | ------------- |
+
+ * ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Lab | 2 hour |
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Lab | 2 hour |
+* ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending Lab | 2 hour |
+ | [Docker support and CORS](https://github.com/bounswe/bounswe2024group3/pull/320) | 1 hour |
+ | [Reset password](https://github.com/bounswe/bounswe2024group3/pull/346) | 1 hour |
+ | Deployment | 1 hour |
+
+## Personal Effort From CMPE 352
+## Weekly Effort
+ * ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
  | Organizing & Attending the Meeting| 1 hour |
  | Studying git | 1 hour  |
  | Contributing the Wiki Section (Meeting Notes, Resarch Page, Sidebar...) | 1 hours  |
