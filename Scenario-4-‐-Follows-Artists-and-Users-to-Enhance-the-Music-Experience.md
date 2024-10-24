@@ -40,3 +40,24 @@ Nicolas loves discovering emerging artists and connecting with other music enthu
   - 3.1.1.3 Users shall be able to create song posts.
   - 3.2.2 Users shall be able to comment on posts made by other users.
   - 8.2 The system shall implement a search functionality for artists and users.
+
+### Mockups
+![Main Page Logged (1)](https://github.com/user-attachments/assets/55d6642b-f490-4004-b5f6-e89348dacb30)
+
+![Searched Artist](https://github.com/user-attachments/assets/5312188e-6474-439f-a575-1e2903626a9e)
+
+![Artist Profile (2)](https://github.com/user-attachments/assets/5b3034d6-99bc-4a5f-8fa7-f2c1c2d0330b)
+
+![Artist Profile Following](https://github.com/user-attachments/assets/9ddc299e-2cbf-4313-bb7e-79016e70cb68)
+
+![Main Page Logged (2)](https://github.com/user-attachments/assets/85a00057-cfb7-4f58-9dff-d87ecc4ba223)
+
+![Feed Page](https://github.com/user-attachments/assets/963bdbb8-85ad-466d-8e44-414f7947b74c)
+
+![User Profile](https://github.com/user-attachments/assets/65c8cbfa-5556-464d-9ec5-875ea08d77b9)
+
+![User Profile (1)](https://github.com/user-attachments/assets/9a8bbd9b-2937-401e-af40-dddb0ef3df87)
+
+![Following Page](https://github.com/user-attachments/assets/f4c01fa2-d31c-46ac-aa37-fb808b7ef9e9)
+
+
