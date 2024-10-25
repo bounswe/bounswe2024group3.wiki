@@ -106,4 +106,3 @@ Communication will be conducted via online meetings. For more information, refer
 ## Milestone Review Reports
 - [Milestone 1](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
 - [RAM](https://github.com/bounswe/bounswe2024group3/wiki/RAM)
-- [RAM2](https://github.com/bounswe/bounswe2024group3/wiki/RAM2)
