@@ -13,6 +13,7 @@
 |[Test]: Add "name" to urls.||||Contr.||||||
 |[Test]: Add "name" to urls.||||Contr.||||||
 |[Wiki]: Scenario Generation.||||Author||||||
+|[Deliverable]: Contribute Milestone Report||||Author||||||
 |[Mobile]: Create Spotify Embed Component.|||||||||Contr|
 |[Mobile]: Create Post Page.|||||||||Contr|
 |[Wiki]: Taking meeting notes|||||||||Contr|
