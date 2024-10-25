@@ -27,7 +27,7 @@
     - [Lab Report 2](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-2)
     - [Lab Report 3](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-3)
     - [Lab Report 4](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-4)
-- Milestone Review (this report)
+- Milestone Review [Report](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
 - Individual Contributions (down below)
 - A pre-release version of our software [Pre-release](https://github.com/bounswe/bounswe2024group3/releases/tag/customer-milestone-1) 
 
@@ -178,6 +178,8 @@ For this milestone, I was responsible for frontend of the web application
 - Add spotify embed feature #301
 - Add basic routing #302
 - fix docker compose for deployment #352
+- Enes/post page and spotify embed #348
+- Add axios as dependancy #330
 
 
 
@@ -206,7 +208,7 @@ Enes Sait Besler
 - Created Spotify Embed component for our mobile app.[#344](https://github.com/bounswe/bounswe2024group3/issues/344)
 - We decided to the Mobile development roadmap with Abdullah Enes. [#272](https://github.com/bounswe/bounswe2024group3/issues/272)
 ### Non-Code Related Significant Issues
-- Draw Content Interaction Sequence Diagrams
+
 - Decide on the name 
 - Create Sequence Diagrams 
 - Scenario Generation
@@ -217,7 +219,9 @@ Enes Sait Besler
 - Review home page 
 - Organize General Plan
 - Write a new communication plan
-- I take the report meeting notes and detecting what we have done and what should be our 
+- I take the report meeting notes and detecting what we have done and what should be our action items. I created lots of issues. So I will list them:
+
+- 
 ### Pull Requests
 #### Created
 - Created the initial mobile application with using expo. [#339](https://github.com/bounswe/bounswe2024group3/pull/339)
