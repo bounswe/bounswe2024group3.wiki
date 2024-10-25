@@ -50,6 +50,9 @@ Our project Bibliosearch is dedicated to developing a platform that enables user
 - [Meeting #10 - 09.05.2024](https://github.com/bounswe/bounswe2024group3/wiki/09.05.24-Meeting-Notes)
 </details>
 
+## 📌 General Project Info
+Our project SpotOn is dedicated to developing a platform that enables users to express their feelings and opinions on music, find concert events and discover engaging music-related content through semantic search and recommendation functionality.
+
 ## 📕 [Glossary](https://github.com/bounswe/bounswe2024group3/wiki/Glossary)
 
 ## 🛠️ Requirements
