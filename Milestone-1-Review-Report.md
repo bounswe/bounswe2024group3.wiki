@@ -29,7 +29,13 @@
     - [Lab Report 4](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-4)
 - Milestone Review [Report](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
 - Individual Contributions (down below)
-- A pre-release version of our software [Pre-release](https://github.com/bounswe/bounswe2024group3/releases/tag/customer-milestone-1) 
+- A pre-release version of our software [Pre-release](https://github.com/bounswe/bounswe2024group3/releases/tag/customer-milestone-1)
+## Summary of the project status and any changes that are planned for moving forward.
+ Status of the project is as we planned. We completed the design part, we initialized the backend, web and mobile projects. We implemented the authorization and follow/unfollow functionality. We used mock data for our presentation. We will be focusing on implementation of remaining functionality to cover all the requirements. Our plan and strategy is subject to changes but this is our current status.
+## Summary of the customer feedback and reflections.
+ The main point in customer feedback was that our project idea was a bit wide. We were told to revise our idea in a way that we only cover music domain, rather than albums, events, artists etc. 
+## Evaluation of the status of deliverables and its impact on your project plan (reflection).
+ As mentioned earlier, we covered the basic functionality such as authorization and follow/unfollow functionality. We planned to express the main idea of our project in the first milestone, which led us reconsider some of the requirements according to the feedback that we got from the customer presentation.
 ## The requirements addressed in this milestone
 
 ## User Requirements
@@ -390,7 +396,7 @@ For this milestone, I focused on design, documentation and integrating my new te
 - Created the sequence diagrams: [#283](https://github.com/bounswe/bounswe2024group3/issues/283)
 - Created & updated the Glossary: [#261](https://github.com/bounswe/bounswe2024group3/issues/261)
 - Wrote the system requirements: [#254](https://github.com/bounswe/bounswe2024group3/issues/254)
-
+- Contribute the RAM: [#365](https://github.com/bounswe/bounswe2024group3/issues/365)
 ### Pull Requests
 #### Created
 - Not a PR but committed Unit Tests. [#324](https://github.com/bounswe/bounswe2024group3/commit/6971f3657a5954490573feb58cf3cc1ee5251f41)
