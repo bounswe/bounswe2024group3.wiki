@@ -47,3 +47,14 @@
 | [Web]: resolve the bug of logging out. |           | Contr. |                  |                  |                        |                    |                |                    |                  |
 | [Web]: create a navbar component    |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
 | [Web]: implement password reset functionality. |           | Contr. |                  |                  |                        |                    |                |                    |                  |
+[Mobile]: Create register page | | | | | | Contr. | | | |
+[Mobile]: Create login page | | | | | | Contr. | | | |
+[Mobile]: Create navbar component | | | | | | Contr. | | | |
+[Mobile]: Init mobile project (reviewed) | | | | | | Contr. | | | |
+[Non-Code]: Milestone planning issues | | | | | | Contr. | | | |
+[Non-Code]: Creating scenario for content filtering | | | | | | Contr. | | | |
+[Non-Code]: Discussing and creating mobile development roadmap | | | | | | Contr. | | | |
+[Non-Code]: Jorge personal page (reviewed) | | | | | | Contr. | | | |
+[Non-Code]: Add issues to tracking issue | | | | | | Contr. | | | |
+[Non-Code]: Help writing and reviewing user requirements | | | | | | Contr. | | | |
+[Non-Code]: Deciding on project name with other members | | | | | | Contr. | | | |
