@@ -157,7 +157,9 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Attend lab | 1 hour | 2 hours |
   | Review personal page for wiki  | 15 mins | 30 mins |
   | Write weekly effort| NA | 5 mins |
+</details>
 
+<details>
  <summary>Week 2</summary>
   
   | Task | Estimated Duration | Duration | 
@@ -166,7 +168,9 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Brainstorm ideas and research project | NA | 2 hours |
   | Write user requirements| 1 hour | 2 hours |
   | Write weekly effort| NA | 5 mins |
+</details>
 
+<details>
  <summary>Week 3</summary>
   
   | Task | Estimated Duration | Duration | 
@@ -176,7 +180,9 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Research WC3 Standards| 1 hour | 30 mins |
   | Research domain| 1 hour | 1 hour and 30 mins |
   | Write weekly effort| NA | 5 mins |
+</details>
 
+<details>
  <summary>Week 4</summary>
   
   | Task | Estimated Duration | Duration | 
@@ -185,7 +191,9 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Create tracking issues | 10 mins | 30 mins |
   | Create mobile roadmap | 1 hour | 30 mins |
   | Write weekly effort| NA | 5 mins |
+</details>
 
+<details>
  <summary>Week 5</summary>
   
   | Task | Estimated Duration | Duration | 
