@@ -14,5 +14,13 @@
 |[Test]: Add "name" to urls.||||Contr.||||||
 |[Wiki]: Scenario Generation.||||Author||||||
 |[Mobile]: Create Spotify Embed Component.|||||||||Contr|
-|[Mobile]: Create Spotify Embed Component.|||||||||Contr|
-|[Mobile]: Create Spotify Embed Component.|||||||||Contr|
+|[Mobile]: Create Post Page.|||||||||Contr|
+|[Wiki]: Taking meeting notes|||||||||Contr|
+|[Wiki]: Draw Content Interaction Sequence Diagrams|||||||||Contr|
+|[Wiki]: Write lab report|||||||||Contr|
+|[Project]: Decide on the name|||||||||Contr|
+|[Wiki]: Create Sequence Diagrams|||||||||Contr|
+|[Wiki]: Scenario Generation|||||||||Contr|
+|[Mobile]: Set up the mobile project |||||||||Contr|
+|[Wiki]: Scenario Generation|||||||||Contr|
+|[Mobile]: Create mobile development roadmap|||||||||Contr|
