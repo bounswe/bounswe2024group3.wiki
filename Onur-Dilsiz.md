@@ -14,6 +14,45 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
 * Github - [https://github.com/onurdilsiz](https://github.com/onurdilsiz)
 * LinkedIn - [Link to my profile](https://www.linkedin.com/in/onurdilsiz/)
 
+## Weekly Effort
+ * ### Week 1
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and created the git part for this. | 15 minutes  |
+ | Created a new communication plan. | 15 Minutes  |
+ | Renew my Personel wiki page | 10 Minutes  |
+
+ * ### Week 2
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report  | 10 minutes  |
+ | Wrote system requirements. | 30 Minutes  |
+
+
+ * ### Week 3
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report. | 20 minutes  |
+ | For the web team I communicated with my teammates for roadmap plannig. | 20 Minutes  |
+ | Created and edited a mockup scenario and adjusted requirements for this scenario. | 30 Minutes  |
+
+ * ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Helped to create Lab Report and added it to the git. | 20 minutes  |
+ | Taking meet notes during the lab and creating action items | 30 Minutes  |
+ | Created sequence diagrams about user authentication, and bookmarking, | 30 Minutes  |
+ | Worked on web diagram . | 8 hours |
+
+
 
 
 <details>
