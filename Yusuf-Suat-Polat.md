@@ -30,6 +30,13 @@ Hi! I am Yusuf Suat Polat and I am a computer engineering student at Boğaziçi 
  | Attended class| 1 hour |
  | Attended lab | 2 hours  |
  | Renewed personal page & efforts | 30 minutes  |
+* ### Week 4
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attended class| 1 hour |
+ | Attended presentations | 2 hours  |
+ | Implemented unit tests | 2 hours  |
+ | Contributed to Milestone Report | 2.5 hours  |
 <details>
 <summary> Personal Effort for CmpE352</summary>
 
