@@ -50,7 +50,7 @@ Hi! I am Onur Dilsiz and. I am a senior Computer Engineering student at Bogazici
  | Helped to create Lab Report and added it to the git. | 20 minutes  |
  | Taking meet notes during the lab and creating action items | 30 Minutes  |
  | Created sequence diagrams about user authentication, and bookmarking, | 30 Minutes  |
- | Worked on web diagram . | 8 hours |
+ | Worked on web development. | 8 hours |
 
 
 
