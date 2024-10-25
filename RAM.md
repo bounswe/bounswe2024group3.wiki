@@ -14,3 +14,5 @@
 |[Test]: Add "name" to urls.||||Contr.||||||
 |[Wiki]: Scenario Generation.||||Author||||||
 |[Mobile]: Create Spotify Embed Component.|||||||||Contr|
+|[Mobile]: Create Spotify Embed Component.|||||||||Contr|
+|[Mobile]: Create Spotify Embed Component.|||||||||Contr|
