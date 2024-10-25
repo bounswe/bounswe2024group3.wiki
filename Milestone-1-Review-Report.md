@@ -17,7 +17,7 @@
     - [Scenario 5 - Content Filtering and Interaction](https://github.com/bounswe/bounswe2024group3/wiki/Scenario-5-%E2%80%90-Content-Filtering-and-Interaction)
 - Project Plan, Communication Plan, Responsibility Assignment Matrix
     - [Communication Plan](https://github.com/bounswe/bounswe2024group3/wiki/Communication-Plan) 
-    - 
+    - [RAM](https://github.com/bounswe/bounswe2024group3/wiki/Responsibility-Matrix)
 - Weekly reports and any additional meeting notes
     - [Meeting #1 - 24.09.2024](https://github.com/bounswe/bounswe2024group3/wiki/24.09.24-Meeting-Notes)
     - [Meeting #2 - 01.10.2024](https://github.com/bounswe/bounswe2024group3/wiki/01.10.24-Meeting-Notes)
