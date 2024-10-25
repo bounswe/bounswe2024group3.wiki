@@ -25,4 +25,12 @@
 |[Mobile]: Set up the mobile project |||||||||Contr|
 |[Wiki]: Scenario Generation|||||||||Contr|
 |[Mobile]: Create mobile development roadmap|||||||||Contr|
-|[Mobile]: Create mobile development roadmap|||||||||Contr|
+|[Organization]: Taking Meeting Notes|||||||||Contr|
+|[Wiki]: Write lab report|||||||||Contr|
+|[Wiki]: Functional Requirements: System Requirements |||||||||Contr|
+|[Wiki]: Write lab report |||||||||Contr|
+|[Organization]: Taking Meeting Notes |||||||||Contr|
+|[Wiki]: Edit Wiki Page to Add Report Part |||||||||Contr|
+|[Wiki]: Review Personal Page|||||||||Contr|
+|[Wiki]: Review home page|||||||||Contr|
+|[Organization]: Taking Meeting Notes|||||||||Contr|
