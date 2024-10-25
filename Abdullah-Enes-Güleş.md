@@ -157,4 +157,43 @@ I enjoy playing basketball and listening to American hip hop and R&B. Additional
   | Attend lab | 1 hour | 2 hours |
   | Review personal page for wiki  | 15 mins | 30 mins |
   | Write weekly effort| NA | 5 mins |
+
+ <summary>Week 2</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend lab | 2 hours | 2 hours |
+  | Brainstorm ideas and research project | NA | 2 hours |
+  | Write user requirements| 1 hour | 2 hours |
+  | Write weekly effort| NA | 5 mins |
+
+ <summary>Week 3</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend lab | 2 hours | 2 hours |
+  | Create scenario| 15 mins | 30 mins |
+  | Research WC3 Standards| 1 hour | 30 mins |
+  | Research domain| 1 hour | 1 hour and 30 mins |
+  | Write weekly effort| NA | 5 mins |
+
+ <summary>Week 4</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Attend lab | 2 hours | 2 hours |
+  | Create tracking issues | 10 mins | 30 mins |
+  | Create mobile roadmap | 1 hour | 30 mins |
+  | Write weekly effort| NA | 5 mins |
+
+ <summary>Week 5</summary>
+  
+  | Task | Estimated Duration | Duration | 
+  | ------------- | ------------- | ------------- |
+  | Read Enes's code| 1 hour | 2 hours |
+  | Create login page| 30 mins | 45 mins |
+  | Create register page| 30 mins | 45 mins |
+  | Create placeholder profile and search pages| 20 mins | 30 mins |
+  | Create navbar component| 1 hour | 1 hour |
+  | Write weekly effort| NA | 5 mins |
 </details>
