@@ -34,3 +34,16 @@
 |[Wiki]: Review Personal Page|||||||||Contr|
 |[Wiki]: Review home page|||||||||Contr|
 |[Organization]: Taking Meeting Notes|||||||||Contr|
+| [Mobile]: Create register page                                                   |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Mobile]: Create login page                                                      |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Mobile]: Create navbar component                                                 |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Mobile]: Create mobile development roadmap                                        |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: create Input form component                                        |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]:  create the login page.               |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: created a register page |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: add layout and routes for better navigation.                         |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: I fixed the structure of directories to improve organization.            |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: I added an axios request handler to manage API requests effectively.     |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Bug]: I resolved the bug of logging out when clicked to recommendations, ensuring a smoother user experience. |           | Contr. |                  |                  |                        |                    |                |                    |                  |
+| [Code]: I created a navbar component to enhance navigation across the web app.   |           | Contr.      |                  |                  |                        |                    |                |                    |                  |
+| [Code]: I implemented password reset functionality to improve user account security. |           | Contr. |                  |                  |                        |                    |                |                    |                  |
