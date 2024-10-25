@@ -30,12 +30,18 @@
 - Milestone Review [Report](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
 - Individual Contributions (down below)
 - A pre-release version of our software [Pre-release](https://github.com/bounswe/bounswe2024group3/releases/tag/customer-milestone-1)
-## Summary of the project status and any changes that are planned for moving forward.
- Status of the project is as we planned. We completed the design part, we initialized the backend, web and mobile projects. We implemented the authorization and follow/unfollow functionality. We used mock data for our presentation. We will be focusing on implementation of remaining functionality to cover all the requirements. Our plan and strategy is subject to changes but this is our current status.
-## Summary of the customer feedback and reflections.
- The main point in customer feedback was that our project idea was a bit wide. We were told to revise our idea in a way that we only cover music domain, rather than albums, events, artists etc. 
-## Evaluation of the status of deliverables and its impact on your project plan (reflection).
- As mentioned earlier, we covered the basic functionality such as authorization and follow/unfollow functionality. We planned to express the main idea of our project in the first milestone, which led us reconsider some of the requirements according to the feedback that we got from the customer presentation.
+## Project Status Summary and Planned Changes
+
+The project is progressing as planned. We’ve completed the design phase and have initialized the backend, web, and mobile projects. Key functionalities such as authorization and follow/unfollow features have been implemented, with mock data used during our recent presentation. Moving forward, our focus will be on implementing the remaining functionalities to meet all project requirements. While our plan and strategy may adapt as needed, this represents our current status.
+
+## Customer Feedback Summary and Insights
+
+The primary feedback from the customer centered on the project’s scope, which was seen as overly broad. We were advised to narrow the focus specifically to the music domain, excluding other areas like albums, events, and artists. This feedback suggests a need to refine our project direction to better align with customer expectations.
+
+## Deliverables Status Evaluation and Project Plan Impact
+
+As outlined, we’ve implemented foundational features, including authorization and follow/unfollow capabilities. Our aim in this first milestone was to convey the core idea of our project, which has led us to revisit certain requirements in response to customer feedback. This input will guide us in refining the scope and adjusting our project plan accordingly.
+
 ## The requirements addressed in this milestone
 
 ## User Requirements
