@@ -1,0 +1,71 @@
+| Issue Number | Issue Title                                                        | Assignees                                                                                                       |
+|--------------|--------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|
+| 366          | [Test]: Add "name" to urls.                                        | yspolatt                                                                                                        |
+| 365          | [Milestone]: Create Responsibility Assignment Matrix               | Unassigned                                                                                                      |
+| 364          | [Milestone]: Create Milestone Review Report                        | Unassigned                                                                                                      |
+| 360          | [Mobile]: Styling screens                                          | Abdusshh                                                                                                        |
+| 356          | [Milestone] Create pre-release                                     | ekrembal                                                                                                        |
+| 354          | [Web]: Fix the bug of logging out                                  | onurdilsiz                                                                                                      |
+| 353          | [Backend]: Check if username or email is registered                | Unassigned                                                                                                      |
+| 347          | [Frontend]: Password reset functionality                           | onurdilsiz                                                                                                      |
+| 345          | [Backend]: Forget password feature                                 | eyusufatik                                                                                                      |
+| 344          | [Mobile]: Create Spotify Embed Component                           | Enestst                                                                                                         |
+| 343          | [Mobile]: Create Post Page                                         | Enestst                                                                                                         |
+| 341          | [Test]: Implement tests for follow/unfollow functions              | yspolatt                                                                                                        |
+| 340          | [Code]: Implement Unit Tests for Auth Functions                    | yspolatt                                                                                                        |
+| 338          | [Web]: Create post on feed                                         | Unassigned                                                                                                      |
+| 337          | [Web]: Logged in user differences                                  | Unassigned                                                                                                      |
+| 336          | [Web]: Improve the design of posts                                 | Unassigned                                                                                                      |
+| 335          | [Web]: Loading animation                                           | Unassigned                                                                                                      |
+| 334          | [Web]: Create user profile page                                    | Unassigned                                                                                                      |
+| 329          | [Web]: Improve post page and feed                                  | ekrembal                                                                                                        |
+| 328          | [Web]: Multiple spotify embeds in a page                           | ekrembal                                                                                                        |
+| 327          | [Web]: Axios is not added as a dependency                          | Unassigned                                                                                                      |
+| 326          | [Docker]: https://backend is not working                           | eyusufatik                                                                                                      |
+| 323          | [Backend]: Add 127.0.0.1 to allowed hosts                          | burkaykinik                                                                                                     |
+| 322          | [Web]: Add axios request handler                                   | onurdilsiz                                                                                                      |
+| 321          | [Backend]: Tracking issue                                          | Unassigned                                                                                                      |
+| 319          | [Backend]: Add CORS rules                                          | eyusufatik                                                                                                      |
+| 318          | [Backend]: Backend only docker                                     | eyusufatik                                                                                                      |
+| 317          | [Project]: Dockerize project                                       | eyusufatik                                                                                                      |
+| 316          | [Web]: Recommandation bar on the right side of the post page       | Unassigned                                                                                                      |
+| 314          | [Web]: Fix the structure of directories                            | onurdilsiz                                                                                                      |
+| 313          | [Web]: Create a Post card                                          | jorgeveji112                                                                                                    |
+| 311          | [Web]: Add layout and routes                                       | onurdilsiz                                                                                                      |
+| 310          | [Code]: Create user model                                          | batuhansolmaz                                                                                                   |
+| 309          | [Code]: Write basic register, login                                | batuhansolmaz                                                                                                   |
+| 308          | [Code]: Inıtıalize django project                                  | batuhansolmaz                                                                                                   |
+| 304          | [Web]: Create Input form component                                 | onurdilsiz                                                                                                      |
+| 299          | [Web]: Return 404 for incorrect spotify ids                        | Unassigned                                                                                                      |
+| 298          | [Web]: Create routing                                              | ekrembal                                                                                                        |
+| 297          | [Web]: Create spotify embed component                              | ekrembal                                                                                                        |
+| 296          | [Wiki]: Draw a Seguence Diagram about Follow/Unfollow              | onurdilsiz                                                                                                      |
+| 295          | [Wiki]: Taking meeting notes                                       | Enestst                                                                                                         |
+| 294          | [Wiki]: Draw a Seguence Diagram about Liking a Post                | onurdilsiz                                                                                                      |
+| 293          | [Wiki]: Create Sequence Diagrams for User Authentication           | onurdilsiz                                                                                                      |
+| 292          | [Wiki]: Draw Content Interaction Sequence Diagrams                 | Enestst                                                                                                         |
+| 291          | [Scenerios]: Create scenerio 3                                     | batuhansolmaz                                                                                                   |
+| 290          | [Wiki]: Update Glossary                                            | yspolatt                                                                                                        |
+| 289          | [Wiki]: Write lab report                                           | burkaykinik, Enestst                                                                                            |
+| 288          | [Project]: Decide on the name                                      | eyusufatik, burkaykinik, ekrembal, yspolatt, Enestst, onurdilsiz, Abdusshh, batuhansolmaz, jorgeveji112         |
+| 287          | [Wiki]: Draw Sequence diagrams                                     | Unassigned                                                                                                      |
+| 286          | [Wiki]: Draw Class diagram                                         | burkaykinik, yspolatt                                                                                            |
+| 285          | [Wiki]: Draw use case diagram                                      | ekrembal                                                                                                        |
+| 284          | [Wiki]: Create scenario for content filtering and interaction      | Abdusshh                                                                                                        |
+| 283          | [Wiki]: Create Sequence Diagrams                                   | yspolatt, Enestst, onurdilsiz                                                                                   |
+| 282          | [Wiki]: Scenario Generation                                        | Enestst                                                                                                         |
+| 281          | [Mobile]: Implement Secure Auth Token Storage for Persistent Login | Unassigned                                                                                                      |
+| 280          | [Mobile]: Tracking Issue                                           | Unassigned                                                                                                      |
+| 279          | [Mobile]: Create register page                                     | Unassigned                                                                                                      |
+| 278          | [Mobile]: Create login page                                        | Unassigned                                                                                                      |
+| 277          | [Mobile]: Create navbar component                                  | Unassigned                                                                                                      |
+| 276          | [Mobile]: Set up the mobile project                                | Enestst                                                                                                         |
+| 275          | [Wiki]: Mockups creation for Scenarios                             | jorgeveji112                                                                                                    |
+| 274          | [Wiki]: Scenario Generation                                        | Enestst                                                                                                         |
+| 273          | [Wiki]: Scenario Generation                                        | onurdilsiz                                                                                                      |
+| 272          | [Mobile]: Create mobile development roadmap                        | Enestst, Abdusshh                                                                                               |
+| 271          | [Backend]: Dockerization and deployment                            | eyusufatik, burkaykinik, yspolatt, batuhansolmaz                                                                |
+| 270          | [Backend]: Db design                                               | batuhansolmaz                                                                                                   |
+| 269          | [Backend]: Initialize django project                               | batuhansolmaz                                                                                                   |
+| 268          | [Backend]: Create login and registers                              | batuhansolmaz                                                                                                   |
+| 267          | [Web]: Store auth token in cache                                   | Unassigned                                                                                                      |
