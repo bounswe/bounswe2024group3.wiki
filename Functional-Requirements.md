@@ -29,6 +29,7 @@
 
 **2.2.2** Users shall be able to **view their list of followers** and the users they are **following**.
 
+
 ## 3. Content Creation and Interaction
 
 ### 3.1 Post Creation
@@ -89,6 +90,10 @@
 ### 6.4 Tag and Popularity Filters
 
 **6.4.1** Users shall be able to apply advanced filters using **tags** and **popularity metrics**.
+
+## 7. Accessibility
+### 7.1 Screen Reader Compatibility
+**7.1.1** As a visually impaired user, I want the platform to be compatible with screen reading software so that I can access and navigate all features independently.
 
 
 # System Requirements
