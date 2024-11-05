@@ -7,7 +7,7 @@
  1.1 The system should handle a minimum of 1000 queries per second to accommodate peak usage times.
 </li>
 <li>
-1.2 The system should support 1000 number of concurrent users without exceeding 2 seconds waiting time per request.
+1.2 The system should support 1000 number of concurrent users without exceeding 5 seconds waiting time per request.
 </li>
 
 </details>
@@ -21,6 +21,9 @@
 </li>
 <li>
  2.2 The system should provide clear, readable, and concise information extracted from Spotify.
+</li>
+<li>
+ 2.3 The system should provide screen reading functionality for people with visual impairment who are willing to use our platform.
 </li>
 </ul>
 </details>
