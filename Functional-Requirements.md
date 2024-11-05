@@ -93,7 +93,7 @@
 
 ## 7. Accessibility
 ### 7.1 Screen Reader Compatibility
-**7.1.1** As a visually impaired user, I want the platform to be compatible with screen reading software so that I can access and navigate all features independently.
+**7.1.1** Users shall visually access and navigate all features independently with the platform to be compatible with screen reading software.
 
 
 # System Requirements
