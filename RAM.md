@@ -3,9 +3,9 @@
 |[Organization]: Write a new communication plan|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|
 |[Organization]: Organize General Plan|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|
 |[Wiki]: Renew Personal Page||||Contr.||||||
-|[Wiki]: Functional Requirements: System Requirements||Contr.||Contr.|||||Contr.|
+|[Wiki]: Functional Requirements: System Requirements||Contr.||Contr.|||Contr.||Contr.|
 |[Documentation]: Glossary||Reviewer||Contr.||||||
-|[Wiki]: Create Sequence Diagrams||Contr.||Contr.|||||Contr.|
+|[Wiki]: Create Sequence Diagrams||Contr.||Contr.|||Contr.||Contr.|
 |[Wiki]: Draw Class diagram||||Contr.||||Contr.||
 |[Project]: Decide on the name|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|Contr.|
 |[Code]: Implement Unit Tests for Auth Functions||||Contr.||||||
@@ -27,7 +27,7 @@
 |[Mobile]: Create mobile development roadmap|||||||||Contr|
 |[Organization]: Taking Meeting Notes|||||||||Contr|
 |[Wiki]: Write lab report|||||||||Contr|
-|[Wiki]: Functional Requirements: System Requirements |||||||||Contr|
+|[Wiki]: Functional Requirements: System Requirements |||||||Contr.||Contr|
 |[Wiki]: Write lab report |||||||||Contr|
 |[Organization]: Taking Meeting Notes |||||||||Contr|
 |[Wiki]: Edit Wiki Page to Add Report Part |||||||||Contr|
