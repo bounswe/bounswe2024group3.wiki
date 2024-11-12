@@ -90,6 +90,7 @@
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/08.10.24-Meeting-Notes">08/10/2024 meeting notes</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/15.10.24-Meeting-Notes">15/10/2024 meeting notes</a></li>
     <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/5.11.24-Meeting-Notes">5/11/2024 meeting notes</a></li>
+    <li><a href="https://github.com/bounswe/bounswe2024group3/wiki/12.11.24-Meeting-Notes">12/11/2024 meeting notes</a></li>
   </ul>
 </details>
 
