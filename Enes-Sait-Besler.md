@@ -75,9 +75,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Task  | Duration |
  | ------------- | ------------- |
  | Attended the demo and helped with the presentation. | 1 hours |
- | Taking meet notes during the lab and creating action items | 15 Minutes  |
- | Created sequence diagrams about creating a post, and bookmarking, | 30 Minutes  |
- | Made implementations on the mobile app. Created a submenu for recommendations on the mobile app. Implemented unit tests for mobile app. Implemented like and dislike buttons. For the milestone report, I wrote a part for the planning and team process part and my individual efforts. Took APK release for the milestone demo. | 9 hours |
+ | Made implementations on the mobile app. Created a submenu for recommendations on the mobile app. Implemented unit tests for mobile app. Implemented like and dislike buttons. For the milestone report, I wrote a part for the planning and team process part and my individual efforts. Took APK release for the milestone demo. | 10 hours |
 
 
 
