@@ -60,7 +60,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Taking meet notes during the lab and creating action items | 15 Minutes  |
  | Deciding on the standard and changed user requirements according to standard.  | 20 Minutes  |
 
- * ### Week 6
+ * ### Week 7
  | Task  | Duration |
  | ------------- | ------------- |
  | Attending the Lecture| 1 hour |
@@ -71,7 +71,7 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Added change theme utility to mobile app. | 50 Minutes  |
 
 
- * ### Week 7
+ * ### Week 8
  | Task  | Duration |
  | ------------- | ------------- |
  | Attended the demo and helped with the presentation. | 1 hours |
