@@ -87,6 +87,9 @@ Our project SpotOn is dedicated to developing a platform that enables users to e
 - [Batuhan Solmaz](https://github.com/bounswe/bounswe2024group3/wiki/Batuhan-Solmaz)
 - [Jorge Velázquez Jiménez](https://github.com/bounswe/bounswe2024group3/wiki/Jorge-Velázquez-Jiménez)
 
+## 📚 API Documentation
+[API Docs](https://github.com/bounswe/bounswe2024group3/wiki/API-Documentation)
+
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
 - [Weekly Effort Template](https://github.com/bounswe/bounswe2024group3/wiki/Weekly-Effort-Template)
