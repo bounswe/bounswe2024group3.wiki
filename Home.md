@@ -91,7 +91,7 @@ Our project SpotOn is dedicated to developing a platform that enables users to e
 [API Docs](https://github.com/bounswe/bounswe2024group3/wiki/API-Documentation)
 
 ## 📚 Testing Strategies
-[Backend Testing Strategies](https://github.com/bounswe/bounswe2024group3/wiki/Backend Testing Strategies)
+[Backend Testing Strategies](https://github.com/bounswe/bounswe2024group3/wiki/Backend-Testing-Strategies)
 
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
