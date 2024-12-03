@@ -1,5 +1,3 @@
-# API Documenatation
-
 ## Login
 
 Let's an existing user login by sending its username and password. Attaches auth cookies to the response.
