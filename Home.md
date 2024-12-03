@@ -103,6 +103,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Meeting #5 - 5.11.2024](https://github.com/bounswe/bounswe2024group3/wiki/5.11.24-Meeting-Notes)
 - [Meeting #6 - 12.11.2024](https://github.com/bounswe/bounswe2024group3/wiki/12.11.24-Meeting-Notes)
 - [Meeting #7 - 19.11.2024](https://github.com/bounswe/bounswe2024group3/wiki/19.11.24-Meeting-Notes)
+- [Meeting #8 - 03.12.2024](https://github.com/bounswe/bounswe2024group3/wiki/03.12.24-Meeting-Notes)
 
 ## 📝 Lab Reports
 - [Lab Report 1](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-1)
