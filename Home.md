@@ -92,6 +92,7 @@ Our project SpotOn is dedicated to developing a platform that enables users to e
 
 ## 📚 Testing Strategies
 [Backend Testing Strategies](https://github.com/bounswe/bounswe2024group3/wiki/Backend-Testing-Strategies)
+[Mobile App Testing Strategies](https://github.com/bounswe/bounswe2024group3/wiki/Mobile-Testing-Strategies)
 
 ## 📄 Templates
 - [Personal Page Template](https://github.com/bounswe/bounswe2024group3/wiki/Personal-Page-Template)
