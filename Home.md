@@ -64,8 +64,9 @@ Our project SpotOn is dedicated to developing a platform that enables users to e
 - [Class Diagrams ](https://github.com/bounswe/bounswe2024group3/wiki/Class-Diagrams)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2024group3/wiki/Use-Case-Diagram)
 
-## [Accessibility Standards](https://github.com/bounswe/bounswe2024group3/wiki/Accessibility-Standards)
-- [WAI-ARIA]()
+## Standards
+- [Accessibility Standards](https://github.com/bounswe/bounswe2024group3/wiki/Accessibility-Standards)
+- [WAI-ARIA](https://github.com/bounswe/bounswe2024group3/wiki/WAI‐ARIA-Documentation)
 
 ## 📚 User Stories
 - [User Story 1](https://github.com/bounswe/bounswe2024group3/wiki/User-Story-1)
