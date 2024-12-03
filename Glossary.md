@@ -13,3 +13,4 @@
 - User Interface (UI): The visual elements of the platform that users interact with.
 - User Registration: The process by which a user creates an account by providing personal information, such as name, username, email, and password.
 - Wallet Address: A digital address used to receive cryptocurrency donations.
+- Users: There are no guest users, all the users after login are registered users.
