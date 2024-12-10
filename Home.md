@@ -122,6 +122,7 @@ Communication will be conducted via online meetings. For more information, refer
 - [Lab Report 2](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-2)
 - [Lab Report 3](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-3)
 - [Lab Report 4](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-4)
+- [Lab Report 10.12.2024](https://github.com/bounswe/bounswe2024group3/wiki/Lab-Report-10-12-2024)
 
 ## Milestone Review Reports
 - [Milestone 1](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
