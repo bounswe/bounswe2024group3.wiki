@@ -59,6 +59,10 @@ In our final presentation, we will demonstrate how the **web and mobile interfac
     - Mood.
     - Artist.
 
+#### 9. **AI Features**
+- On the **web interface**:
+  - Showcase artificial generation capabilities of the app.
+
 ---
 
 ### **Closing (2-3 minutes)**
