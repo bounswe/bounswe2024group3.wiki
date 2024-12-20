@@ -552,7 +552,8 @@ GET api/search?search=&page=&page_size=
 
 ```json
 {
-    "total_results": "",
+    "content_results_count": "",
+    "profile_results_count": "",
     "page": "",
     "page_size": "",
     "contents": [
@@ -561,8 +562,26 @@ GET api/search?search=&page=&page_size=
             "link": "",
             "description": "",
             "content_type": "",
+            "artist_names": [""],
+            "playlist_name": "",
+            "album_name": "",
+            "song_name": "",
+            "genres": [""],
+            "ai_description": "",
+            "lyrics": ""
         }
-    ]
+    ],
+    "profiles": [
+        {
+            "id": "",
+            "user_id": "",
+            "name": "",
+            "surname": "",
+            "labels": [""],
+            "username": "",
+        }
+    ],
+
 }
 ```
 
