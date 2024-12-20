@@ -77,6 +77,22 @@ Hi I am Enes Sait Besler. I am a computer engineering student who loves programm
  | Attended the demo and helped with the presentation. | 1 hours |
  | Made implementations on the mobile app. Created a submenu for recommendations on the mobile app. Implemented unit tests for mobile app. Implemented like and dislike buttons. For the milestone report, I wrote a part for the planning and team process part and my individual efforts. Took APK release for the milestone demo. | 10 hours |
 
+ * ### Week 9
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Taking meet notes during the lab and creating action items | 20 Minutes  |
+ | Created Testing Strategies for the mobile app to help create the  Lab report. | 20 Minutes  |
+ | Create a post feature on the mobile app. | 2 Hours |
 
-
+ * ### Week 10
+ | Task  | Duration |
+ | ------------- | ------------- |
+ | Attending the Lecture| 1 hour |
+ | Attending the Lab| 2 hours |
+ | Taking meet notes during the lab and creating action items | 20 Minutes  |
+ | Creating Final Report Presentation for Lab Report | 25 Minutes  |
+ | Discussed and decided to user stories and wrote User Story 1. | 35 Minutes  |
+ | Made implementations on the mobile app. Created the most Listed and most shared nearby features. Implemented unit tests for my implementations. Implemented song lyrics screen. Create a dynamic user profile page for the mobile app. Added profile post sections. Add the following posts section on the Home page. For the milestone report, I wrote some important parts of the report and my individual efforts. Took APK release for the milestone demo. | 20 hours |
 
