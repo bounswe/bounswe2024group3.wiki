@@ -127,3 +127,4 @@ Communication will be conducted via online meetings. For more information, refer
 ## Milestone Review Reports
 - [Milestone 1](https://github.com/bounswe/bounswe2024group3/wiki/Milestone-1-Review-Report)
 - [RAM](https://github.com/bounswe/bounswe2024group3/wiki/RAM)
+![WhatsApp Image 2024-12-20 at 20 46 14](https://github.com/user-attachments/assets/249217d4-8360-45fb-af57-6a958ccec66b)
